@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generated": true,
-  "tune_count": 198,
+  "tune_count": 199,
   "tunes": [
     {
       "title": "Carol of the Bells",
@@ -1785,6 +1785,34 @@
       ],
       "svg": "tunes/Classical/KV331_3_RondoAllaTurca-1.svg",
       "midi": "tunes/Classical/KV331_3_RondoAllaTurca.midi"
+    },
+    {
+      "title": "Galop infernal (Can-Can)",
+      "composer": "Offenbach",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Offenbach_Orphee-aux-Enfers_Galop-Infernal",
+      "variants": [
+        {
+          "filename": "Offenbach_Can-Can_Violin-I.ly",
+          "stem": "Offenbach_Can-Can_Violin-I"
+        }
+      ],
+      "svg_files": [],
+      "midi_files": []
     },
     {
       "title": "Canon in D",
