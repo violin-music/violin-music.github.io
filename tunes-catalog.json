@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generated": true,
-  "tune_count": 199,
+  "tune_count": 200,
   "tunes": [
     {
       "title": "Carol of the Bells",
@@ -2175,6 +2175,44 @@
       ],
       "svg": "tunes/Classical/Giacomo-Puccini-Nessun-dorma.svg",
       "midi": "tunes/Classical/Giacomo-Puccini-Nessun-dorma.midi"
+    },
+    {
+      "title": "Ma mère l'Oye",
+      "composer": "Ravel",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Ravel_Ma-Mere-l-Oye",
+      "variants": [
+        {
+          "filename": "Ravel_Ma-Mere-l-Oye_5.ly",
+          "stem": "Ravel_Ma-Mere-l-Oye_5"
+        },
+        {
+          "filename": "Ravel_Ma-Mere-l-Oye_4.ly",
+          "stem": "Ravel_Ma-Mere-l-Oye_4"
+        }
+      ],
+      "svg_files": [
+        "Ravel_Ma-Mere-l-Oye_4-1.svg",
+        "Ravel_Ma-Mere-l-Oye_4-2.svg",
+        "Ravel_Ma-Mere-l-Oye_5-1.svg",
+        "Ravel_Ma-Mere-l-Oye_5-2.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Ravel_Ma-Mere-l-Oye_4-1.svg"
     },
     {
       "title": "Scheherazade Mvt 2 Theme",
