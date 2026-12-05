@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generated": true,
-  "tune_count": 200,
+  "tune_count": 211,
   "tunes": [
     {
       "title": "Carol of the Bells",
@@ -834,6 +834,47 @@
       "midi": "tunes/Classical/Ode-to-Joy.midi"
     },
     {
+      "title": "Violin Concerto",
+      "composer": "Beethoven",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Beethoven_Violin_Concerto",
+      "variants": [
+        {
+          "filename": "Beethoven_Violin_Concerto.ly",
+          "stem": "Beethoven_Violin_Concerto"
+        }
+      ],
+      "svg_files": [
+        "Beethoven_Violin_Concerto-1.svg",
+        "Beethoven_Violin_Concerto-2.svg",
+        "Beethoven_Violin_Concerto-3.svg",
+        "Beethoven_Violin_Concerto-4.svg",
+        "Beethoven_Violin_Concerto-5.svg",
+        "Beethoven_Violin_Concerto-6.svg",
+        "Beethoven_Violin_Concerto-7.svg",
+        "Beethoven_Violin_Concerto-8.svg",
+        "Beethoven_Violin_Concerto-9.svg",
+        "Beethoven_Violin_Concerto-10.svg",
+        "Beethoven_Violin_Concerto-11.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Beethoven_Violin_Concerto-1.svg"
+    },
+    {
       "title": "Berceuse",
       "composer": "Brahms",
       "country": "",
@@ -915,6 +956,68 @@
       ],
       "svg": "tunes/Classical/Brahms-Hungarian-Dance-4%20_%28Dm%29.svg",
       "midi": "tunes/Classical/Brahms-Hungarian-Dance-4%20_%28Dm%29.midi"
+    },
+    {
+      "title": "Symphony No. 1, Op. 68",
+      "composer": "Brahms",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Brahms_Symphony-1",
+      "variants": [
+        {
+          "filename": "Brahms_Symphony-1.ly",
+          "stem": "Brahms_Symphony-1"
+        }
+      ],
+      "svg_files": [
+        "Brahms_Symphony-1.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Brahms_Symphony-1.svg"
+    },
+    {
+      "title": "Symphony No. 4, Op. 98",
+      "composer": "Brahms",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Brahms_Symphony-4",
+      "variants": [
+        {
+          "filename": "Brahms_Symphony-4.ly",
+          "stem": "Brahms_Symphony-4"
+        }
+      ],
+      "svg_files": [
+        "Brahms_Symphony-4.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Brahms_Symphony-4.svg"
     },
     {
       "title": "Siciliano",
@@ -1405,6 +1508,37 @@
       "midi": "tunes/Classical/Franck_Violin_Sonata.midi"
     },
     {
+      "title": "Symphony No. 103 in E-flat major",
+      "composer": "Haydn",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Haydn_Symphony-103",
+      "variants": [
+        {
+          "filename": "Haydn_Symphony-103.ly",
+          "stem": "Haydn_Symphony-103"
+        }
+      ],
+      "svg_files": [
+        "Haydn_Symphony-103.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Haydn_Symphony-103.svg"
+    },
+    {
       "title": "Reflections",
       "composer": "Hinata",
       "country": "",
@@ -1616,6 +1750,37 @@
       "midi": "tunes/Classical/La-Campanella.midi"
     },
     {
+      "title": "Symphony No. 1",
+      "composer": "Mahler",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Mahler_Symphony-1",
+      "variants": [
+        {
+          "filename": "Mahler_Symphony-1.ly",
+          "stem": "Mahler_Symphony-1"
+        }
+      ],
+      "svg_files": [
+        "Mahler_Symphony-1.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Mahler_Symphony-1.svg"
+    },
+    {
       "title": "Sérénade",
       "composer": "Mel Bonis",
       "country": "France",
@@ -1650,6 +1815,38 @@
       ],
       "svg": "tunes/Classical/Mel-BONIS-Serenade.svg",
       "midi": "tunes/Classical/Mel-BONIS-Serenade.mid"
+    },
+    {
+      "title": "A Midsummer Night's Dream, Op. 61",
+      "composer": "Mendelssohn",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Mendelssohn_Midsummer-Nights-Dream",
+      "variants": [
+        {
+          "filename": "Mendelssohn_Midsummer-Nights-Dream.ly",
+          "stem": "Mendelssohn_Midsummer-Nights-Dream"
+        }
+      ],
+      "svg_files": [
+        "Mendelssohn_Midsummer-Nights-Dream-1.svg",
+        "Mendelssohn_Midsummer-Nights-Dream-2.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Mendelssohn_Midsummer-Nights-Dream-1.svg"
     },
     {
       "title": "Csardas",
@@ -2323,6 +2520,38 @@
       "midi": "tunes/Classical/Rondo-Veneziano_Odissea-veneziana.midi"
     },
     {
+      "title": "Chamber Symphony No. 1, Op. 9",
+      "composer": "Schoenberg",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Schoenberg_Chamber-Symphony-1",
+      "variants": [
+        {
+          "filename": "Schoenberg_Chamber-Symphony-1.ly",
+          "stem": "Schoenberg_Chamber-Symphony-1"
+        }
+      ],
+      "svg_files": [
+        "Schoenberg_Chamber-Symphony-1-1.svg",
+        "Schoenberg_Chamber-Symphony-1-2.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Schoenberg_Chamber-Symphony-1-1.svg"
+    },
+    {
       "title": "Serenade",
       "composer": "Schubert",
       "country": "",
@@ -2370,6 +2599,38 @@
       "midi": "tunes/Classical/Serenade_Overlay_Fingerings.midi"
     },
     {
+      "title": "Symphony No. 2, Op. 61",
+      "composer": "Schumann",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Schumann_Symphony-2",
+      "variants": [
+        {
+          "filename": "Schumann_Symphony-2.ly",
+          "stem": "Schumann_Symphony-2"
+        }
+      ],
+      "svg_files": [
+        "Schumann_Symphony-2-1.svg",
+        "Schumann_Symphony-2-2.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Schumann_Symphony-2-1.svg"
+    },
+    {
       "title": "Waltz 2",
       "composer": "Shostakovich",
       "country": "",
@@ -2408,6 +2669,38 @@
       "midi": "tunes/Classical/Shostakovich-Waltz-2.mid"
     },
     {
+      "title": "Don Juan, Op. 20",
+      "composer": "Richard Strauss",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Strauss-R_Don-Juan",
+      "variants": [
+        {
+          "filename": "Strauss-R_Don-Juan.ly",
+          "stem": "Strauss-R_Don-Juan"
+        }
+      ],
+      "svg_files": [
+        "Strauss-R_Don-Juan-1.svg",
+        "Strauss-R_Don-Juan-2.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Strauss-R_Don-Juan-1.svg"
+    },
+    {
       "title": "Tambourin",
       "composer": "André Grétry",
       "country": "Belgium",
@@ -2443,6 +2736,80 @@
       ],
       "svg": "tunes/Classical/Tambourin_Gretry-1.svg",
       "midi": "tunes/Classical/Tambourin_Gretry.midi"
+    },
+    {
+      "title": "Swan Lake Suite, Op. 20a",
+      "composer": "Tchaikovsky",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Tchaikovsky_Swan-Lake",
+      "variants": [
+        {
+          "filename": "Tchaikovsky_Swan-Lake.ly",
+          "stem": "Tchaikovsky_Swan-Lake"
+        }
+      ],
+      "svg_files": [
+        "Tchaikovsky_Swan-Lake-1.svg",
+        "Tchaikovsky_Swan-Lake-2.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Tchaikovsky_Swan-Lake-1.svg"
+    },
+    {
+      "title": "Violin Concerto, Op. 35",
+      "composer": "Tchaikovsky",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Tchaikovsky_Violin_Concerto",
+      "variants": [
+        {
+          "filename": "Tchaikovsky_Violin_Concerto.ly",
+          "stem": "Tchaikovsky_Violin_Concerto"
+        }
+      ],
+      "svg_files": [
+        "Tchaikovsky_Violin_Concerto-1.svg",
+        "Tchaikovsky_Violin_Concerto-2.svg",
+        "Tchaikovsky_Violin_Concerto-3.svg",
+        "Tchaikovsky_Violin_Concerto-4.svg",
+        "Tchaikovsky_Violin_Concerto-5.svg",
+        "Tchaikovsky_Violin_Concerto-6.svg",
+        "Tchaikovsky_Violin_Concerto-7.svg",
+        "Tchaikovsky_Violin_Concerto-8.svg",
+        "Tchaikovsky_Violin_Concerto-9.svg",
+        "Tchaikovsky_Violin_Concerto-10.svg",
+        "Tchaikovsky_Violin_Concerto-11.svg",
+        "Tchaikovsky_Violin_Concerto-12.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Tchaikovsky_Violin_Concerto-1.svg"
     },
     {
       "title": "The Lark Ascending",
