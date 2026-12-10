@@ -804,3 +804,110 @@ tbody tr td.links button {
 h1 {
     text-rendering: optimizeLegibility;
 }
+
+/* Composer filter: a select with the composers' portraits (composer-picker.js) */
+.composer-picker {
+    position: relative;
+    min-width: 260px;
+}
+
+.composer-picker .cp-button {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0.4rem 1rem 0.4rem 0.5rem;
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-family: 'Work Sans', sans-serif;
+    background: var(--bg-input);
+    color: var(--text-primary);
+    cursor: pointer;
+    text-align: left;
+}
+
+.composer-picker .cp-button:focus {
+    outline: none;
+    border-color: var(--ocean-bright);
+    box-shadow: 0 0 0 3px rgba(77, 184, 212, 0.15);
+}
+
+.composer-picker .cp-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex: 1;
+    min-width: 0;
+}
+
+.composer-picker .cp-name {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.composer-picker .cp-count {
+    opacity: 0.55;
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.composer-picker .cp-chevron {
+    margin-left: 0.6rem;
+    opacity: 0.6;
+}
+
+.composer-picker .cp-face {
+    flex: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 18%;
+    background: var(--border-color);
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.composer-picker .cp-list {
+    position: absolute;
+    z-index: 50;
+    left: 0;
+    right: 0;
+    top: calc(100% + 4px);
+    min-width: 300px;
+    max-height: min(60vh, 440px);
+    overflow-y: auto;
+    padding: 6px;
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.composer-picker .cp-option {
+    padding: 0.35rem 0.6rem;
+    border-radius: 8px;
+    cursor: pointer;
+    outline: none;
+}
+
+.composer-picker .cp-option:hover,
+.composer-picker .cp-option:focus {
+    background: rgba(77, 184, 212, 0.15);
+}
+
+.composer-picker .cp-option[aria-selected="true"] {
+    background: rgba(77, 184, 212, 0.25);
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .composer-picker { min-width: 100%; }
+}

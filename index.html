@@ -44,6 +44,7 @@
     <script src="https://unpkg.com/@tonejs/midi"></script>
     <!-- Tune detail view support -->
     <script src="tune-detail-view.js"></script>
+    <script src="composer-picker.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -320,15 +321,8 @@
                 });
             populateSelectWithLabels('country-filter', countriesWithFlags);
 
-            // Composers with counts
-            const composerCounts = allTunes.reduce((acc, t) => {
-                if (t.composer) acc[t.composer] = (acc[t.composer] || 0) + 1;
-                return acc;
-            }, {});
-            const composersWithCounts = [...new Set(allTunes.map(t => t.composer).filter(Boolean))]
-                .sort()
-                .map(composer => ({ value: composer, label: `${composer} (${composerCounts[composer]})` }));
-            populateSelectWithLabels('composer-filter', composersWithCounts);
+            // Composers as IMSLP's Clara names them, with their portraits (composer-picker.js)
+            paintComposerPicker = ComposerPicker.attach(document.getElementById('composer-filter'), allTunes, filterItems);
 
             // Tags
             const tags = [...new Set(allTunes.flatMap(t => t.tags || []))].sort();
@@ -377,7 +371,7 @@
         function updateStats() {
             const total = allTunes.length;
             const categories = new Set(allTunes.map(t => t.category).filter(Boolean)).size;
-            const composers = new Set(allTunes.map(t => t.composer).filter(Boolean)).size;
+            const composers = new Set(allTunes.map(t => ComposerPicker.idOf(t)).filter(Boolean)).size;
             const countries = new Set(allTunes.map(t => t.country).filter(Boolean)).size;
             const withSvg = allTunes.filter(t => t.svg).length;
             const withMidi = allTunes.filter(t => t.midi).length;
@@ -393,7 +387,10 @@
         // ============================================
         // Filtering
         // ============================================
+        let paintComposerPicker = () => {};
+
         function filterItems() {
+            paintComposerPicker();
             const searchInput = document.getElementById('search').value.toLowerCase();
             const categoryFilter = document.getElementById('category-filter').value;
             const countryFilter = document.getElementById('country-filter').value;
@@ -435,6 +432,7 @@
                     const searchFields = [
                         tune.title,
                         tune.composer,
+                        ComposerPicker.composerOf(tune)?.name || '',
                         tune.country,
                         tune.genre,
                         tune.subgenre,
@@ -470,7 +468,7 @@
                 if (moodFilter && !(tune.moods || []).includes(moodFilter)) return false;
 
                 // Composer
-                if (composerFilter && tune.composer !== composerFilter) return false;
+                if (composerFilter && ComposerPicker.idOf(tune) !== composerFilter) return false;
 
                 return true;
             });
@@ -790,6 +788,7 @@
             document.getElementById('subgenre-filter').value = '';
             document.getElementById('mood-filter').value = '';
             document.getElementById('composer-filter').value = '';
+            paintComposerPicker();
 
             if (updateUI) {
                 document.querySelectorAll('.quick-filter-btn').forEach(btn => btn.classList.remove('active'));
@@ -842,7 +841,7 @@
             if (params.has('genre')) document.getElementById('genre-filter').value = params.get('genre');
             if (params.has('subgenre')) document.getElementById('subgenre-filter').value = params.get('subgenre');
             if (params.has('mood')) document.getElementById('mood-filter').value = params.get('mood');
-            if (params.has('composer')) document.getElementById('composer-filter').value = params.get('composer');
+            if (params.has('composer')) document.getElementById('composer-filter').value = ComposerPicker.fromParam(params.get('composer'));
 
             if (params.toString()) {
                 filterItems();
