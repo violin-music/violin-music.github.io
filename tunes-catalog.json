@@ -835,7 +835,7 @@
     },
     {
       "title": "Violin Concerto",
-      "composer": "Beethoven",
+      "composer": "Ludwig van Beethoven",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -959,7 +959,7 @@
     },
     {
       "title": "Symphony No. 1, Op. 68",
-      "composer": "Brahms",
+      "composer": "Johannes Brahms",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -990,7 +990,7 @@
     },
     {
       "title": "Symphony No. 4, Op. 98",
-      "composer": "Brahms",
+      "composer": "Johannes Brahms",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1509,7 +1509,7 @@
     },
     {
       "title": "Symphony No. 103 in E-flat major",
-      "composer": "Haydn",
+      "composer": "Joseph Haydn",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1751,7 +1751,7 @@
     },
     {
       "title": "Symphony No. 1",
-      "composer": "Mahler",
+      "composer": "Gustav Mahler",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1818,7 +1818,7 @@
     },
     {
       "title": "A Midsummer Night's Dream, Op. 61",
-      "composer": "Mendelssohn",
+      "composer": "Felix Mendelssohn",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1985,7 +1985,7 @@
     },
     {
       "title": "Galop infernal (Can-Can)",
-      "composer": "Offenbach",
+      "composer": "Jacques Offenbach",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2375,7 +2375,7 @@
     },
     {
       "title": "Ma mère l'Oye",
-      "composer": "Ravel",
+      "composer": "Maurice Ravel",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2521,7 +2521,7 @@
     },
     {
       "title": "Chamber Symphony No. 1, Op. 9",
-      "composer": "Schoenberg",
+      "composer": "Arnold Schoenberg",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2600,7 +2600,7 @@
     },
     {
       "title": "Symphony No. 2, Op. 61",
-      "composer": "Schumann",
+      "composer": "Robert Schumann",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2739,7 +2739,7 @@
     },
     {
       "title": "Swan Lake Suite, Op. 20a",
-      "composer": "Tchaikovsky",
+      "composer": "Pyotr Ilyich Tchaikovsky",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2771,7 +2771,7 @@
     },
     {
       "title": "Violin Concerto, Op. 35",
-      "composer": "Tchaikovsky",
+      "composer": "Pyotr Ilyich Tchaikovsky",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
