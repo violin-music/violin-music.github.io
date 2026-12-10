@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generated": true,
-  "tune_count": 213,
+  "tune_count": 218,
   "tunes": [
     {
       "title": "Carol of the Bells",
@@ -1936,6 +1936,34 @@
       "midi": "tunes/Classical/Monti-Csardas_%5BViolin%5D.midi"
     },
     {
+      "title": "Don Giovanni",
+      "composer": "Wolfgang Amadeus Mozart",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Mozart_Don-Giovanni",
+      "variants": [
+        {
+          "filename": "Mozart_Don-Giovanni_La-ci-darem_Violin-I.ly",
+          "stem": "Mozart_Don-Giovanni_La-ci-darem_Violin-I"
+        }
+      ],
+      "svg_files": [],
+      "midi_files": []
+    },
+    {
       "title": "Eine Kleine Nachtmusik",
       "composer": "Wolfgang Amadeus Mozart",
       "country": "",
@@ -2556,6 +2584,34 @@
       "midi": "tunes/Classical/Rondo-Veneziano_Odissea-veneziana.midi"
     },
     {
+      "title": "Il barbiere di Siviglia",
+      "composer": "Gioachino Rossini",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Rossini_Il-Barbiere-di-Siviglia",
+      "variants": [
+        {
+          "filename": "Rossini_Il-Barbiere-di-Siviglia_Una-voce_Violin-I.ly",
+          "stem": "Rossini_Il-Barbiere-di-Siviglia_Una-voce_Violin-I"
+        }
+      ],
+      "svg_files": [],
+      "midi_files": []
+    },
+    {
       "title": "L'Italiana in Algeri",
       "composer": "Gioachino Rossini",
       "country": "",
@@ -2590,6 +2646,38 @@
       ],
       "svg_files": [],
       "midi_files": []
+    },
+    {
+      "title": "Mon cœur s'ouvre à ta voix",
+      "composer": "Camille Saint-Saëns",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Saint-Saens_Samson-et-Dalila_Mon-Coeur",
+      "variants": [
+        {
+          "filename": "Saint-Saens_Samson-et-Dalila_Mon-Coeur.ly",
+          "stem": "Saint-Saens_Samson-et-Dalila_Mon-Coeur"
+        }
+      ],
+      "svg_files": [
+        "Saint-Saens_Samson-et-Dalila_Mon-Coeur-1.svg",
+        "Saint-Saens_Samson-et-Dalila_Mon-Coeur-2.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Saint-Saens_Samson-et-Dalila_Mon-Coeur-1.svg"
     },
     {
       "title": "Chamber Symphony No. 1, Op. 9",
@@ -2773,6 +2861,38 @@
       "svg": "tunes/Classical/Strauss-R_Don-Juan-1.svg"
     },
     {
+      "title": "Kaiserwalzer, op. 437",
+      "composer": "Johann Strauss II",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Strauss_Kaiserwalzer",
+      "variants": [
+        {
+          "filename": "Strauss_Kaiserwalzer.ly",
+          "stem": "Strauss_Kaiserwalzer"
+        }
+      ],
+      "svg_files": [
+        "Strauss_Kaiserwalzer-1.svg",
+        "Strauss_Kaiserwalzer-2.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Strauss_Kaiserwalzer-1.svg"
+    },
+    {
       "title": "Tambourin",
       "composer": "André Grétry",
       "country": "Belgium",
@@ -2808,6 +2928,34 @@
       ],
       "svg": "tunes/Classical/Tambourin_Gretry-1.svg",
       "midi": "tunes/Classical/Tambourin_Gretry.midi"
+    },
+    {
+      "title": "Eugene Onegin",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Tchaikovsky_Eugene-Onegin",
+      "variants": [
+        {
+          "filename": "Tchaikovsky_Eugene-Onegin_Gremin-Aria_Violin-I.ly",
+          "stem": "Tchaikovsky_Eugene-Onegin_Gremin-Aria_Violin-I"
+        }
+      ],
+      "svg_files": [],
+      "midi_files": []
     },
     {
       "title": "Swan Lake Suite, Op. 20a",
