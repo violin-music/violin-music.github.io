@@ -389,6 +389,13 @@
         // ============================================
         let paintComposerPicker = () => {};
 
+        // A composer as IMSLP's Clara writes names, surname first ("Bach, Johann
+        // Sebastian"); traditional music keeps its region ("Traditional Irish").
+        function composerName(tune) {
+            const c = ComposerPicker.composerOf(tune);
+            return c && c.id !== 'traditional' ? c.name : tune.composer;
+        }
+
         function filterItems() {
             paintComposerPicker();
             const searchInput = document.getElementById('search').value.toLowerCase();
@@ -573,7 +580,7 @@
                         ${tune.subgenre ? `<br><small style="color: #7f8c8d;">${escapeHtml(tune.subgenre)}</small>` : ''}
                         ${buildVariantsHtml(tune)}
                     </td>
-                    <td>${escapeHtml(tune.composer || '—')}</td>
+                    <td>${escapeHtml(composerName(tune) || '—')}</td>
                     <td>${tune.country ? `${tune.country_flag || '🌍'} ${escapeHtml(tune.country)}` : '—'}</td>
                     <td>${tune.genre ? escapeHtml(tune.genre) : '—'}${tune.subgenre ? `<br><small style="color: #7f8c8d;">${escapeHtml(tune.subgenre)}</small>` : ''}</td>
                     <td>${escapeHtml(tune.key || '—')}</td>
@@ -619,7 +626,7 @@
                     ${thumbnailHtml}
                     <div class="card-content">
                         <h3 class="card-title">${escapeHtml(tune.title)}</h3>
-                        <div class="card-composer">${escapeHtml(tune.composer || 'Unknown')}</div>
+                        <div class="card-composer">${escapeHtml(composerName(tune) || 'Unknown')}</div>
                         <div class="card-country">${tune.country_flag || '🌍'} ${escapeHtml(tune.country || 'Unknown')}</div>
                         <div class="card-meta">
                             ${tune.category ? `<span class="card-tag">${escapeHtml(tune.category)}</span>` : ''}
@@ -685,8 +692,9 @@
                     return sortAscending ? aVal - bVal : bVal - aVal;
                 }
 
-                aVal = a[key] || '';
-                bVal = b[key] || '';
+                // Composers sort by surname, as they are shown.
+                aVal = (key === 'composer' ? composerName(a) : a[key]) || '';
+                bVal = (key === 'composer' ? composerName(b) : b[key]) || '';
                 const result = aVal.localeCompare(bVal);
                 return sortAscending ? result : -result;
             });
@@ -991,7 +999,7 @@
                 </div>
 
                 <div class="metadata-grid">
-                    <div><strong>Composer:</strong><br>${escapeHtml(tune.composer || '—')}</div>
+                    <div><strong>Composer:</strong><br>${escapeHtml(composerName(tune) || '—')}</div>
                     <div><strong>Country:</strong><br>${tune.country_flag || '🌍'} ${escapeHtml(tune.country || '—')}</div>
                     <div><strong>Genre:</strong><br>${escapeHtml(tune.genre || '—')}${tune.subgenre ? `<br><small style="color: var(--text-secondary);">${escapeHtml(tune.subgenre)}</small>` : ''}</div>
                     <div><strong>Difficulty:</strong><br>${stars || '⭐⭐⭐'}</div>

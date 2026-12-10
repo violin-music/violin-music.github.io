@@ -543,7 +543,7 @@
     },
     {
       "title": "Adagio",
-      "composer": "Albinoni",
+      "composer": "Remo Giazotto",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -641,7 +641,7 @@
     },
     {
       "title": "Bourrée in E minor",
-      "composer": "Bach",
+      "composer": "Johann Sebastian Bach",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -676,7 +676,7 @@
     },
     {
       "title": "Violin Sonata No.1 bwv 1001 4 Presto",
-      "composer": "Bach",
+      "composer": "Johann Sebastian Bach",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -764,7 +764,7 @@
     },
     {
       "title": "Badinerie",
-      "composer": "Bach",
+      "composer": "Johann Sebastian Bach",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -800,7 +800,7 @@
     },
     {
       "title": "Ode to Joy",
-      "composer": "Beethoven",
+      "composer": "Ludwig van Beethoven",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -876,7 +876,7 @@
     },
     {
       "title": "Berceuse",
-      "composer": "Brahms",
+      "composer": "Johannes Brahms",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -913,7 +913,7 @@
     },
     {
       "title": "Hungarian Dance 4",
-      "composer": "Brahms",
+      "composer": "Johannes Brahms",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1021,7 +1021,7 @@
     },
     {
       "title": "Siciliano",
-      "composer": "Carcassi",
+      "composer": "Matteo Carcassi",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1134,7 +1134,7 @@
     },
     {
       "title": "Can She Excuse My Wrongs",
-      "composer": "Dowland",
+      "composer": "John Dowland",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1169,7 +1169,7 @@
     },
     {
       "title": "Humoresque",
-      "composer": "Dvorak",
+      "composer": "Antonín Dvořák",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1209,7 +1209,7 @@
     },
     {
       "title": "The Mad Lover",
-      "composer": "Eccles",
+      "composer": "John Eccles",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1296,8 +1296,8 @@
       "midi": "tunes/Classical/The-Mad-Lover_%28Em%29_Full-Score.midi"
     },
     {
-      "title": "Satie Gymnopédie",
-      "composer": "Erik",
+      "title": "Gymnopédie No. 1",
+      "composer": "Erik Satie",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1402,7 +1402,7 @@
     },
     {
       "title": "Folia",
-      "composer": "Unknown",
+      "composer": "Traditional",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1474,7 +1474,7 @@
     },
     {
       "title": "Violin Sonata",
-      "composer": "Franck",
+      "composer": "César Franck",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1540,7 +1540,7 @@
     },
     {
       "title": "Reflections",
-      "composer": "Hinata",
+      "composer": "Toshifumi Hinata",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1617,7 +1617,7 @@
     },
     {
       "title": "Liebesleid Love's Sorrow",
-      "composer": "Kreisler",
+      "composer": "Fritz Kreisler",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1659,7 +1659,7 @@
     },
     {
       "title": "Praeludium",
-      "composer": "Kreisler",
+      "composer": "Fritz Kreisler",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1850,7 +1850,7 @@
     },
     {
       "title": "Csardas",
-      "composer": "Monti",
+      "composer": "Vittorio Monti",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1901,7 +1901,7 @@
     },
     {
       "title": "Eine Kleine Nachtmusik",
-      "composer": "Mozart",
+      "composer": "Wolfgang Amadeus Mozart",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -1937,7 +1937,7 @@
     },
     {
       "title": "Rondo Alla Turca",
-      "composer": "Mozart",
+      "composer": "Wolfgang Amadeus Mozart",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2013,7 +2013,7 @@
     },
     {
       "title": "Canon in D",
-      "composer": "Pachelbel",
+      "composer": "Johann Pachelbel",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2076,7 +2076,7 @@
     },
     {
       "title": "Centone di Sonate",
-      "composer": "Paganini",
+      "composer": "Niccolò Paganini",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2111,7 +2111,7 @@
     },
     {
       "title": "Concerto 4",
-      "composer": "Paganini",
+      "composer": "Niccolò Paganini",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2149,7 +2149,7 @@
     },
     {
       "title": "Io ti penso amore",
-      "composer": "Paganini",
+      "composer": "Niccolò Paganini",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2184,7 +2184,7 @@
     },
     {
       "title": "Sicilienne",
-      "composer": "Paradis",
+      "composer": "Maria-Theresia von Paradis",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2219,7 +2219,7 @@
     },
     {
       "title": "Passacaglia for Violin and Viola Halvorsen",
-      "composer": "Unknown",
+      "composer": "Johan Halvorsen",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2265,7 +2265,7 @@
     },
     {
       "title": "Russian Fantasia 2",
-      "composer": "Portnoff",
+      "composer": "Leo Portnoff",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2305,7 +2305,7 @@
     },
     {
       "title": "Symphony5",
-      "composer": "Prokofieff",
+      "composer": "Sergei Prokofiev",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2340,7 +2340,7 @@
     },
     {
       "title": "Nessun Dorma",
-      "composer": "Puccini",
+      "composer": "Giacomo Puccini",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2485,7 +2485,7 @@
     },
     {
       "title": "Rondo Veneziano",
-      "composer": "Unknown",
+      "composer": "Gian Piero Reverberi",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2553,7 +2553,7 @@
     },
     {
       "title": "Serenade",
-      "composer": "Schubert",
+      "composer": "Franz Schubert",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2632,7 +2632,7 @@
     },
     {
       "title": "Waltz 2",
-      "composer": "Shostakovich",
+      "composer": "Dmitri Shostakovich",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2813,7 +2813,7 @@
     },
     {
       "title": "The Lark Ascending",
-      "composer": "Unknown",
+      "composer": "Ralph Vaughan Williams",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2849,7 +2849,7 @@
     },
     {
       "title": "Vivaldi Style Rosalia",
-      "composer": "Unknown",
+      "composer": "Marc Mouries",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -2883,7 +2883,7 @@
     },
     {
       "title": "Vivaldi Summer Presto",
-      "composer": "Unknown",
+      "composer": "Antonio Vivaldi",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -3056,7 +3056,7 @@
     },
     {
       "title": "Concerto Sol Minor rv316",
-      "composer": "Vivaldi",
+      "composer": "Antonio Vivaldi",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -3091,7 +3091,7 @@
     },
     {
       "title": "Sol Minor rv316",
-      "composer": "Vivaldi",
+      "composer": "Antonio Vivaldi",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -3126,8 +3126,8 @@
       "midi": "tunes/Classical/vivaldi_Sol-Minor-rv316.mid"
     },
     {
-      "title": "Rachmaninoff",
-      "composer": "Vocalise",
+      "title": "Vocalise",
+      "composer": "Sergei Rachmaninoff",
       "country": "",
       "country_flag": "🌍",
       "genre": "Classical",
@@ -4773,7 +4773,7 @@
     },
     {
       "title": "The Gift of Falling",
-      "composer": "Contemporary",
+      "composer": "Liz Knowles",
       "country": "Ireland",
       "country_flag": "🇮🇪",
       "genre": "Folk",
@@ -7436,7 +7436,7 @@
     },
     {
       "title": "Swing Licks",
-      "composer": "Various",
+      "composer": "Marc Mouries",
       "country": "France",
       "country_flag": "🇫🇷",
       "genre": "Gypsy-Jazz",
