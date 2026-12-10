@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generated": true,
-  "tune_count": 211,
+  "tune_count": 213,
   "tunes": [
     {
       "title": "Carol of the Bells",
@@ -854,8 +854,8 @@
       "tune_folder": "Beethoven_Violin_Concerto",
       "variants": [
         {
-          "filename": "Beethoven_Violin_Concerto.ly",
-          "stem": "Beethoven_Violin_Concerto"
+          "filename": "Beethoven_Violin_Concerto_(Auer).ly",
+          "stem": "Beethoven_Violin_Concerto_(Auer)"
         }
       ],
       "svg_files": [
@@ -873,6 +873,42 @@
       ],
       "midi_files": [],
       "svg": "tunes/Classical/Beethoven_Violin_Concerto-1.svg"
+    },
+    {
+      "title": "Carmen",
+      "composer": "Georges Bizet",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Bizet_Carmen",
+      "variants": [
+        {
+          "filename": "Bizet_Carmen_Votre-toast_Violin-I.ly",
+          "stem": "Bizet_Carmen_Votre-toast_Violin-I"
+        },
+        {
+          "filename": "Bizet_Carmen_Suite-1_Violin-I.ly",
+          "stem": "Bizet_Carmen_Suite-1_Violin-I"
+        },
+        {
+          "filename": "Bizet_Carmen_Habanera_Violin-I.ly",
+          "stem": "Bizet_Carmen_Habanera_Violin-I"
+        }
+      ],
+      "svg_files": [],
+      "midi_files": []
     },
     {
       "title": "Berceuse",
@@ -2518,6 +2554,42 @@
       ],
       "svg": "tunes/Classical/Rondo-Veneziano_Odissea-veneziana-1.svg",
       "midi": "tunes/Classical/Rondo-Veneziano_Odissea-veneziana.midi"
+    },
+    {
+      "title": "L'Italiana in Algeri",
+      "composer": "Gioachino Rossini",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Rossini_L-Italiana-in-Algeri",
+      "variants": [
+        {
+          "filename": "Rossini_L-Italiana-in-Algeri_Overture_Violin-I.ly",
+          "stem": "Rossini_L-Italiana-in-Algeri_Overture_Violin-I"
+        },
+        {
+          "filename": "Rossini_L-Italiana-in-Algeri_O-che-muso_Violin-I.ly",
+          "stem": "Rossini_L-Italiana-in-Algeri_O-che-muso_Violin-I"
+        },
+        {
+          "filename": "Rossini_L-Italiana-in-Algeri_Cruda-Sorte_Violin-I.ly",
+          "stem": "Rossini_L-Italiana-in-Algeri_Cruda-Sorte_Violin-I"
+        }
+      ],
+      "svg_files": [],
+      "midi_files": []
     },
     {
       "title": "Chamber Symphony No. 1, Op. 9",
