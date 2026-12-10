@@ -10,15 +10,17 @@
  * value, a composer's id; over it, lilyJS's composer picker: the portraits,
  * and a field to type a name in.
  */
-import { composerOfTune, libraryComposers } from '../../lilyJS/src/music-practice-ui/composers'
+import { composerOfTune, composersOfTune, libraryComposers } from '../../lilyJS/src/music-practice-ui/composers'
 import { attachComposerPicker } from '../../lilyJS/src/music-practice-ui/composerPicker'
 
-type Tune = { composer?: string }
+type Tune = { composer?: string; title?: string }
 const idOf = (t: Tune) => composerOfTune({ id: '', file: '', composer: t.composer })?.id ?? ''
+/** Whether a tune is filed under composer `id`: its composer, or one it is attributed to (Albinoni's Adagio). */
+const has = (t: Tune, id: string) => composersOfTune({ id: '', file: '', composer: t.composer, title: t.title }).some((c) => c.id === id)
 
 /** Fill the hidden select with the catalogue's composers and draw the picker (lilyJS composerPicker.ts); returns its repaint. */
 function attach(select: HTMLSelectElement, tunes: Tune[], onChange: () => void): () => void {
-  const composers = libraryComposers(tunes.map((t, i) => ({ id: String(i), file: '', composer: t.composer })))
+  const composers = libraryComposers(tunes.map((t, i) => ({ id: String(i), file: '', composer: t.composer, title: t.title })))
   for (const { composer, count } of composers) {
     const o = document.createElement('option')
     o.value = composer.id
@@ -38,4 +40,4 @@ function attach(select: HTMLSelectElement, tunes: Tune[], onChange: () => void):
 /** A link's `?composer=` written before the ids (a name: "Bach") read as its composer's id. */
 const fromParam = (value: string) => (value && !value.includes(' ') && value === value.toLowerCase() ? value : idOf({ composer: value }))
 
-;(window as unknown as Record<string, unknown>).ComposerPicker = { attach, idOf, fromParam, composerOf: (t: Tune) => composerOfTune({ id: '', file: '', composer: t.composer }) }
+;(window as unknown as Record<string, unknown>).ComposerPicker = { attach, idOf, has, fromParam, composerOf: (t: Tune) => composerOfTune({ id: '', file: '', composer: t.composer }) }

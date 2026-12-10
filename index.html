@@ -475,7 +475,7 @@
                 if (moodFilter && !(tune.moods || []).includes(moodFilter)) return false;
 
                 // Composer
-                if (composerFilter && ComposerPicker.idOf(tune) !== composerFilter) return false;
+                if (composerFilter && !ComposerPicker.has(tune, composerFilter)) return false;
 
                 return true;
             });
