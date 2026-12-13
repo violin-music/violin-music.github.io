@@ -942,7 +942,13 @@
         "Brahms-Berceuse-3.svg"
       ],
       "midi_files": [
-        "Brahms-Berceuse.midi"
+        "Brahms-Berceuse.midi",
+        "Brahms-Berceuse-1.midi",
+        "Brahms-Berceuse-2.midi",
+        "Brahms-Berceuse-3.midi",
+        "Brahms-Berceuse-4.midi",
+        "Brahms-Berceuse-5.midi",
+        "Brahms-Berceuse-6.midi"
       ],
       "svg": "tunes/Classical/Brahms-Berceuse-1.svg",
       "midi": "tunes/Classical/Brahms-Berceuse.midi"
@@ -3476,7 +3482,8 @@
       ],
       "midi_files": [
         "L-Air-Mignonne-full.midi",
-        "L-Air-Mignonne.midi"
+        "L-Air-Mignonne.midi",
+        "L-Air-Mignonne-1.midi"
       ],
       "svg": "tunes/Folk_Canada/L-Air-Mignonne.svg",
       "midi": "tunes/Folk_Canada/L-Air-Mignonne-full.midi"
@@ -5393,7 +5400,8 @@
       ],
       "midi_files": [
         "Tarantella-Napoletana.midi",
-        "Tarantella-Napoletana_(Dm).midi"
+        "Tarantella-Napoletana_(Dm).midi",
+        "Tarantella-Napoletana_(Dm)-1.midi"
       ],
       "svg": "tunes/Folk_Italy/Tarantella-Napoletana_page_1.svg",
       "midi": "tunes/Folk_Italy/Tarantella-Napoletana.midi"
