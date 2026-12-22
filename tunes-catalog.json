@@ -24,18 +24,23 @@
       "tune_folder": "Carol-of-the-bells",
       "variants": [
         {
-          "filename": "Carol-of-the-bells_SATB.ly",
-          "stem": "Carol-of-the-bells_SATB"
+          "filename": "Carol-of-the-bells_Violin_(Gm).ly",
+          "stem": "Carol-of-the-bells_Violin_(Gm)",
+          "key_variant": "Gm"
         },
         {
-          "filename": "Carol-of-the-bells_Violin_(Dm).ly",
-          "stem": "Carol-of-the-bells_Violin_(Dm)",
-          "key_variant": "Dm"
+          "filename": "Carol-of-the-bells_SATB.ly",
+          "stem": "Carol-of-the-bells_SATB"
         },
         {
           "filename": "Carol-of-the-bells_Violin_(Am).ly",
           "stem": "Carol-of-the-bells_Violin_(Am)",
           "key_variant": "Am"
+        },
+        {
+          "filename": "Carol-of-the-bells_Violin_(Dm).ly",
+          "stem": "Carol-of-the-bells_Violin_(Dm)",
+          "key_variant": "Dm"
         },
         {
           "filename": "Carol-of-the-bells_Violin_(Em).ly",
@@ -45,11 +50,6 @@
         {
           "filename": "Practice-Carol-of-the-Bells.ly",
           "stem": "Practice-Carol-of-the-Bells"
-        },
-        {
-          "filename": "Carol-of-the-bells_Violin_(Gm).ly",
-          "stem": "Carol-of-the-bells_Violin_(Gm)",
-          "key_variant": "Gm"
         }
       ],
       "svg_files": [
@@ -309,14 +309,14 @@
       "tune_folder": "Let-It-Snow",
       "variants": [
         {
-          "filename": "Let-It-Snow_(F).ly",
-          "stem": "Let-It-Snow_(F)",
-          "key_variant": "F"
-        },
-        {
           "filename": "Let-It-Snow_(G).ly",
           "stem": "Let-It-Snow_(G)",
           "key_variant": "G"
+        },
+        {
+          "filename": "Let-It-Snow_(F).ly",
+          "stem": "Let-It-Snow_(F)",
+          "key_variant": "F"
         }
       ],
       "svg_files": [
@@ -420,13 +420,9 @@
       "tune_folder": "Silent-Night",
       "variants": [
         {
-          "filename": "Silent-Night_(A).ly",
-          "stem": "Silent-Night_(A)",
-          "key_variant": "A"
-        },
-        {
-          "filename": "Silent-Night.ly",
-          "stem": "Silent-Night"
+          "filename": "Silent-Night_(E).ly",
+          "stem": "Silent-Night_(E)",
+          "key_variant": "E"
         },
         {
           "filename": "Silent-Night_(G).ly",
@@ -434,14 +430,18 @@
           "key_variant": "G"
         },
         {
-          "filename": "Silent-Night_(E).ly",
-          "stem": "Silent-Night_(E)",
-          "key_variant": "E"
+          "filename": "Silent-Night.ly",
+          "stem": "Silent-Night"
         },
         {
           "filename": "Silent-Night_(D).ly",
           "stem": "Silent-Night_(D)",
           "key_variant": "D"
+        },
+        {
+          "filename": "Silent-Night_(A).ly",
+          "stem": "Silent-Night_(A)",
+          "key_variant": "A"
         }
       ],
       "svg_files": [
@@ -562,13 +562,13 @@
       "tune_folder": "Albinoni_Adagio",
       "variants": [
         {
-          "filename": "Tomaso-Giovanni-Albinoni-Adagio-in-Sol-minore.ly",
-          "stem": "Tomaso-Giovanni-Albinoni-Adagio-in-Sol-minore"
-        },
-        {
           "filename": "Tomaso-Giovanni-Albinoni-Adagio-in-Sol-minore_[Practice].ly",
           "stem": "Tomaso-Giovanni-Albinoni-Adagio-in-Sol-minore_[Practice]",
           "arrangement": "Practice"
+        },
+        {
+          "filename": "Tomaso-Giovanni-Albinoni-Adagio-in-Sol-minore.ly",
+          "stem": "Tomaso-Giovanni-Albinoni-Adagio-in-Sol-minore"
         }
       ],
       "svg_files": [
@@ -614,13 +614,13 @@
       "tune_folder": "Bach_BWV-0156_Arioso",
       "variants": [
         {
-          "filename": "Bach_Arioso.ly",
-          "stem": "Bach_Arioso"
-        },
-        {
           "filename": "Bach_Arioso_[Violin].ly",
           "stem": "Bach_Arioso_[Violin]",
           "arrangement": "Violin"
+        },
+        {
+          "filename": "Bach_Arioso.ly",
+          "stem": "Bach_Arioso"
         },
         {
           "filename": "mutopia_Bach_Arioso-BWV-1056_cello.ly",
@@ -695,8 +695,17 @@
       "tune_folder": "Bach_BWV-1001_Violin-Sonata-No.1_4_Presto",
       "variants": [
         {
-          "filename": "bwv1001-presto-practice-sections-v3.ly",
-          "stem": "bwv1001-presto-practice-sections-v3"
+          "filename": "Bach_Violin-Sonata-No.1_4_Presto_[Practice].ly",
+          "stem": "Bach_Violin-Sonata-No.1_4_Presto_[Practice]",
+          "arrangement": "Practice"
+        },
+        {
+          "filename": "bwv1001-presto-practice-sections-untagged.ly",
+          "stem": "bwv1001-presto-practice-sections-untagged"
+        },
+        {
+          "filename": "bwv1001-presto-practice-sections.ly",
+          "stem": "bwv1001-presto-practice-sections"
         },
         {
           "filename": "Annotation-Styles-Example.ly",
@@ -707,22 +716,13 @@
           "stem": "Bach_Violin-Sonata-No.1_4_Presto"
         },
         {
-          "filename": "Bach_Violin-Sonata-No.1_4_Presto_[Practice].ly",
-          "stem": "Bach_Violin-Sonata-No.1_4_Presto_[Practice]",
-          "arrangement": "Practice"
-        },
-        {
           "filename": "Bach_Violin-Sonata-No.1_4_Presto_[Fingered].ly",
           "stem": "Bach_Violin-Sonata-No.1_4_Presto_[Fingered]",
           "arrangement": "Fingered"
         },
         {
-          "filename": "bwv1001-presto-practice-sections-untagged.ly",
-          "stem": "bwv1001-presto-practice-sections-untagged"
-        },
-        {
-          "filename": "bwv1001-presto-practice-sections.ly",
-          "stem": "bwv1001-presto-practice-sections"
+          "filename": "bwv1001-presto-practice-sections-v3.ly",
+          "stem": "bwv1001-presto-practice-sections-v3"
         }
       ],
       "svg_files": [
@@ -899,12 +899,12 @@
           "stem": "Bizet_Carmen_Votre-toast_Violin-I"
         },
         {
-          "filename": "Bizet_Carmen_Suite-1_Violin-I.ly",
-          "stem": "Bizet_Carmen_Suite-1_Violin-I"
-        },
-        {
           "filename": "Bizet_Carmen_Habanera_Violin-I.ly",
           "stem": "Bizet_Carmen_Habanera_Violin-I"
+        },
+        {
+          "filename": "Bizet_Carmen_Suite-1_Violin-I.ly",
+          "stem": "Bizet_Carmen_Suite-1_Violin-I"
         }
       ],
       "svg_files": [],
@@ -1270,16 +1270,12 @@
       "tune_folder": "Eccles_The-Mad-Lover",
       "variants": [
         {
-          "filename": "The-Mad-Lover_part_Viola.ly",
-          "stem": "The-Mad-Lover_part_Viola"
-        },
-        {
-          "filename": "The-Mad-Lover_(Em)_part_Bass.ly",
-          "stem": "The-Mad-Lover_(Em)_part_Bass"
-        },
-        {
           "filename": "The-Mad-Lover_part_Violin.ly",
           "stem": "The-Mad-Lover_part_Violin"
+        },
+        {
+          "filename": "The-Mad-Lover_part_Viola.ly",
+          "stem": "The-Mad-Lover_part_Viola"
         },
         {
           "filename": "The-Mad-Lover_part_Bass.ly",
@@ -1290,12 +1286,16 @@
           "stem": "The-Mad-Lover_(Em)_part_Violin"
         },
         {
+          "filename": "The-Mad-Lover_(Em)_Full-Score.ly",
+          "stem": "The-Mad-Lover_(Em)_Full-Score"
+        },
+        {
           "filename": "The-Mad-Lover_(Em)_part_Viola.ly",
           "stem": "The-Mad-Lover_(Em)_part_Viola"
         },
         {
-          "filename": "The-Mad-Lover_(Em)_Full-Score.ly",
-          "stem": "The-Mad-Lover_(Em)_Full-Score"
+          "filename": "The-Mad-Lover_(Em)_part_Bass.ly",
+          "stem": "The-Mad-Lover_(Em)_part_Bass"
         }
       ],
       "svg_files": [
@@ -1358,16 +1358,16 @@
       "tune_folder": "Erik_Satie_Gymnopédie",
       "variants": [
         {
+          "filename": "gymnopedie_v2.ly",
+          "stem": "gymnopedie_v2"
+        },
+        {
           "filename": "gymnopedie_1_Violin.ly",
           "stem": "gymnopedie_1_Violin"
         },
         {
           "filename": "gymnopedie.ly",
           "stem": "gymnopedie"
-        },
-        {
-          "filename": "gymnopedie_v2.ly",
-          "stem": "gymnopedie_v2"
         }
       ],
       "svg_files": [
@@ -1420,12 +1420,12 @@
       "tune_folder": "Faure_Berceuse",
       "variants": [
         {
-          "filename": "Berceuse_Opus_16_Piano-Part.ly",
-          "stem": "Berceuse_Opus_16_Piano-Part"
-        },
-        {
           "filename": "Berceuse_Opus_16_Violin.ly",
           "stem": "Berceuse_Opus_16_Violin"
+        },
+        {
+          "filename": "Berceuse_Opus_16_Piano-Part.ly",
+          "stem": "Berceuse_Opus_16_Piano-Part"
         }
       ],
       "svg_files": [
@@ -1463,14 +1463,18 @@
       "tune_folder": "Folia",
       "variants": [
         {
+          "filename": "Variazioni-sulla-follia-di-Spagna.ly",
+          "stem": "Variazioni-sulla-follia-di-Spagna"
+        },
+        {
+          "filename": "Opening-of-Folias_[Lopez-Nogueira].ly",
+          "stem": "Opening-of-Folias_[Lopez-Nogueira]",
+          "arrangement": "Lopez-Nogueira"
+        },
+        {
           "filename": "Folia_[Corelli].ly",
           "stem": "Folia_[Corelli]",
           "arrangement": "Corelli"
-        },
-        {
-          "filename": "Folia_[Vivaldi-RV63].ly",
-          "stem": "Folia_[Vivaldi-RV63]",
-          "arrangement": "Vivaldi-RV63"
         },
         {
           "filename": "Folia.ly",
@@ -1482,13 +1486,9 @@
           "key_variant": "Dm"
         },
         {
-          "filename": "Opening-of-Folias_[Lopez-Nogueira].ly",
-          "stem": "Opening-of-Folias_[Lopez-Nogueira]",
-          "arrangement": "Lopez-Nogueira"
-        },
-        {
-          "filename": "Variazioni-sulla-follia-di-Spagna.ly",
-          "stem": "Variazioni-sulla-follia-di-Spagna"
+          "filename": "Folia_[Vivaldi-RV63].ly",
+          "stem": "Folia_[Vivaldi-RV63]",
+          "arrangement": "Vivaldi-RV63"
         }
       ],
       "svg_files": [
@@ -1678,12 +1678,12 @@
       "tune_folder": "Kreisler_Liebesleid_Love's-Sorrow",
       "variants": [
         {
-          "filename": "Liebesleid-(Love‘s-Sorrow).ly",
-          "stem": "Liebesleid-(Love‘s-Sorrow)"
-        },
-        {
           "filename": "Liebesleid_MuseScore_Violon+Piano.ly",
           "stem": "Liebesleid_MuseScore_Violon+Piano"
+        },
+        {
+          "filename": "Liebesleid-(Love‘s-Sorrow).ly",
+          "stem": "Liebesleid-(Love‘s-Sorrow)"
         }
       ],
       "svg_files": [
@@ -1720,12 +1720,12 @@
       "tune_folder": "Kreisler_Praeludium",
       "variants": [
         {
-          "filename": "Practice-Praeludium.ly",
-          "stem": "Practice-Praeludium"
-        },
-        {
           "filename": "Kreisler_Praeludium-&-Allegro.ly",
           "stem": "Kreisler_Praeludium-&-Allegro"
+        },
+        {
+          "filename": "Practice-Praeludium.ly",
+          "stem": "Practice-Praeludium"
         }
       ],
       "svg_files": [
@@ -1911,14 +1911,14 @@
       "tune_folder": "Monti_Csardas",
       "variants": [
         {
-          "filename": "Monti_Csardas_[Quartet].ly",
-          "stem": "Monti_Csardas_[Quartet]",
-          "arrangement": "Quartet"
-        },
-        {
           "filename": "Monti-Csardas_[Violin].ly",
           "stem": "Monti-Csardas_[Violin]",
           "arrangement": "Violin"
+        },
+        {
+          "filename": "Monti_Csardas_[Quartet].ly",
+          "stem": "Monti_Csardas_[Quartet]",
+          "arrangement": "Quartet"
         }
       ],
       "svg_files": [
@@ -2026,12 +2026,12 @@
       "tune_folder": "Mozart_Rondo-Alla-Turca",
       "variants": [
         {
-          "filename": "KV331_3_RondoAllaTurca.ly",
-          "stem": "KV331_3_RondoAllaTurca"
-        },
-        {
           "filename": "KV331_3_RondoAllaTurca-Violin.ly",
           "stem": "KV331_3_RondoAllaTurca-Violin"
+        },
+        {
+          "filename": "KV331_3_RondoAllaTurca.ly",
+          "stem": "KV331_3_RondoAllaTurca"
         }
       ],
       "svg_files": [
@@ -2102,20 +2102,20 @@
       "tune_folder": "Pachelbel_Canon-in-D",
       "variants": [
         {
-          "filename": "canon-in-D-Violin-I._-NEW-relative.ly",
-          "stem": "canon-in-D-Violin-I._-NEW-relative"
-        },
-        {
-          "filename": "canon-in-D-Duet-2.ly",
-          "stem": "canon-in-D-Duet-2"
-        },
-        {
           "filename": "template-Duet.ly",
           "stem": "template-Duet"
         },
         {
+          "filename": "canon-in-D-Violin-I._-NEW-relative.ly",
+          "stem": "canon-in-D-Violin-I._-NEW-relative"
+        },
+        {
           "filename": "Pachelbel-Canon-in-D.ly",
           "stem": "Pachelbel-Canon-in-D"
+        },
+        {
+          "filename": "canon-in-D-Duet-2.ly",
+          "stem": "canon-in-D-Duet-2"
         },
         {
           "filename": "canon-in-D-Rock-Violin.ly",
@@ -2464,12 +2464,12 @@
       "tune_folder": "Ravel_Ma-Mere-l-Oye",
       "variants": [
         {
-          "filename": "Ravel_Ma-Mere-l-Oye_5.ly",
-          "stem": "Ravel_Ma-Mere-l-Oye_5"
-        },
-        {
           "filename": "Ravel_Ma-Mere-l-Oye_4.ly",
           "stem": "Ravel_Ma-Mere-l-Oye_4"
+        },
+        {
+          "filename": "Ravel_Ma-Mere-l-Oye_5.ly",
+          "stem": "Ravel_Ma-Mere-l-Oye_5"
         }
       ],
       "svg_files": [
@@ -2642,12 +2642,12 @@
           "stem": "Rossini_L-Italiana-in-Algeri_Overture_Violin-I"
         },
         {
-          "filename": "Rossini_L-Italiana-in-Algeri_O-che-muso_Violin-I.ly",
-          "stem": "Rossini_L-Italiana-in-Algeri_O-che-muso_Violin-I"
-        },
-        {
           "filename": "Rossini_L-Italiana-in-Algeri_Cruda-Sorte_Violin-I.ly",
           "stem": "Rossini_L-Italiana-in-Algeri_Cruda-Sorte_Violin-I"
+        },
+        {
+          "filename": "Rossini_L-Italiana-in-Algeri_O-che-muso_Violin-I.ly",
+          "stem": "Rossini_L-Italiana-in-Algeri_O-che-muso_Violin-I"
         }
       ],
       "svg_files": [],
@@ -2738,16 +2738,16 @@
       "tune_folder": "Schubert_Serenade",
       "variants": [
         {
-          "filename": "Serenade_Overlay_Fingerings.ly",
-          "stem": "Serenade_Overlay_Fingerings"
-        },
-        {
           "filename": "Schubert_Serenade.ly",
           "stem": "Schubert_Serenade"
         },
         {
           "filename": "Practice_Arpeggios_Schubert_Serenade.ly",
           "stem": "Practice_Arpeggios_Schubert_Serenade"
+        },
+        {
+          "filename": "Serenade_Overlay_Fingerings.ly",
+          "stem": "Serenade_Overlay_Fingerings"
         }
       ],
       "svg_files": [
@@ -3128,32 +3128,32 @@
       "tune_folder": "Vivaldi-Summer-Presto",
       "variants": [
         {
-          "filename": "summer-cello.ly",
-          "stem": "summer-cello"
+          "filename": "summer-violin1.ly",
+          "stem": "summer-violin1"
+        },
+        {
+          "filename": "summer-solo.ly",
+          "stem": "summer-solo"
         },
         {
           "filename": "summer-score.ly",
           "stem": "summer-score"
         },
         {
-          "filename": "summer-violin2.ly",
-          "stem": "summer-violin2"
-        },
-        {
           "filename": "summer-presto-solo.ly",
           "stem": "summer-presto-solo"
-        },
-        {
-          "filename": "summer-violin1.ly",
-          "stem": "summer-violin1"
         },
         {
           "filename": "summer-viola.ly",
           "stem": "summer-viola"
         },
         {
-          "filename": "summer-solo.ly",
-          "stem": "summer-solo"
+          "filename": "summer-violin2.ly",
+          "stem": "summer-violin2"
+        },
+        {
+          "filename": "summer-cello.ly",
+          "stem": "summer-cello"
         }
       ],
       "svg_files": [
@@ -3414,23 +3414,23 @@
       "tune_folder": "Kreutzer_Etude-No.-2",
       "variants": [
         {
-          "filename": "Kreutzer_Etude-No.-2_(A).ly",
-          "stem": "Kreutzer_Etude-No.-2_(A)",
-          "key_variant": "A"
-        },
-        {
-          "filename": "Kreutzer_Etude-No.-2_[Practice].ly",
-          "stem": "Kreutzer_Etude-No.-2_[Practice]",
-          "arrangement": "Practice"
-        },
-        {
           "filename": "Kreutzer_Etude-No.-2_[Shifting].ly",
           "stem": "Kreutzer_Etude-No.-2_[Shifting]",
           "arrangement": "Shifting"
         },
         {
+          "filename": "Kreutzer_Etude-No.-2_(A).ly",
+          "stem": "Kreutzer_Etude-No.-2_(A)",
+          "key_variant": "A"
+        },
+        {
           "filename": "Kreutzer_Etude-No.-2.ly",
           "stem": "Kreutzer_Etude-No.-2"
+        },
+        {
+          "filename": "Kreutzer_Etude-No.-2_[Practice].ly",
+          "stem": "Kreutzer_Etude-No.-2_[Practice]",
+          "arrangement": "Practice"
         }
       ],
       "svg_files": [
@@ -3509,14 +3509,14 @@
       "tune_folder": "Teardrop-Waltz",
       "variants": [
         {
-          "filename": "Teardrop-Waltz_[Casey-Willis].ly",
-          "stem": "Teardrop-Waltz_[Casey-Willis]",
-          "arrangement": "Casey-Willis"
-        },
-        {
           "filename": "Teardrop-Waltz_[Marc].ly",
           "stem": "Teardrop-Waltz_[Marc]",
           "arrangement": "Marc"
+        },
+        {
+          "filename": "Teardrop-Waltz_[Casey-Willis].ly",
+          "stem": "Teardrop-Waltz_[Casey-Willis]",
+          "arrangement": "Casey-Willis"
         }
       ],
       "svg_files": [
@@ -3664,13 +3664,9 @@
       "tune_folder": "Greensleeves",
       "variants": [
         {
-          "filename": "greensleeves.ly",
-          "stem": "greensleeves"
-        },
-        {
-          "filename": "Greensleeves_[Guitar-Vocal].ly",
-          "stem": "Greensleeves_[Guitar-Vocal]",
-          "arrangement": "Guitar-Vocal"
+          "filename": "Greensleeves_[Melody].ly",
+          "stem": "Greensleeves_[Melody]",
+          "arrangement": "Melody"
         },
         {
           "filename": "Greensleeves_[Landscape].ly",
@@ -3678,9 +3674,14 @@
           "arrangement": "Landscape"
         },
         {
-          "filename": "Greensleeves_[Melody].ly",
-          "stem": "Greensleeves_[Melody]",
-          "arrangement": "Melody"
+          "filename": "Greensleeves_[Guitar-Vocal].ly",
+          "stem": "Greensleeves_[Guitar-Vocal]",
+          "arrangement": "Guitar-Vocal"
+        },
+        {
+          "filename": "Greensleeves_(Em).ly",
+          "stem": "Greensleeves_(Em)",
+          "key_variant": "Em"
         },
         {
           "filename": "Greensleeves_[Jig].ly",
@@ -3688,9 +3689,8 @@
           "arrangement": "Jig"
         },
         {
-          "filename": "Greensleeves_(Em).ly",
-          "stem": "Greensleeves_(Em)",
-          "key_variant": "Em"
+          "filename": "greensleeves.ly",
+          "stem": "greensleeves"
         }
       ],
       "svg_files": [
@@ -3813,11 +3813,6 @@
       "tune_folder": "Ievan-Polkka",
       "variants": [
         {
-          "filename": "Ievan-Polkka_(Dm).ly",
-          "stem": "Ievan-Polkka_(Dm)",
-          "key_variant": "Dm"
-        },
-        {
           "filename": "Ievan-Polkka.ly",
           "stem": "Ievan-Polkka"
         },
@@ -3825,6 +3820,11 @@
           "filename": "Ievan-Polkka_[MuseScore].ly",
           "stem": "Ievan-Polkka_[MuseScore]",
           "arrangement": "MuseScore"
+        },
+        {
+          "filename": "Ievan-Polkka_(Dm).ly",
+          "stem": "Ievan-Polkka_(Dm)",
+          "key_variant": "Dm"
         }
       ],
       "svg_files": [
@@ -3903,13 +3903,13 @@
       "tune_folder": "Au-Clair-de-la-Lune",
       "variants": [
         {
+          "filename": "Au-Clair-de-la-Lune.ly",
+          "stem": "Au-Clair-de-la-Lune"
+        },
+        {
           "filename": "Au-Clair-de-la-Lune_[4 Verses].ly",
           "stem": "Au-Clair-de-la-Lune_[4 Verses]",
           "arrangement": "4 Verses"
-        },
-        {
-          "filename": "Au-Clair-de-la-Lune.ly",
-          "stem": "Au-Clair-de-la-Lune"
         }
       ],
       "svg_files": [
@@ -4594,6 +4594,10 @@
           "key_variant": "G"
         },
         {
+          "filename": "Gary-Owen.ly",
+          "stem": "Gary-Owen"
+        },
+        {
           "filename": "Gary-Owen_(Bb).ly",
           "stem": "Gary-Owen_(Bb)",
           "key_variant": "Bb"
@@ -4607,10 +4611,6 @@
           "filename": "Gary-Owen_(A).ly",
           "stem": "Gary-Owen_(A)",
           "key_variant": "A"
-        },
-        {
-          "filename": "Gary-Owen.ly",
-          "stem": "Gary-Owen"
         }
       ],
       "svg_files": [
@@ -4795,16 +4795,6 @@
       "tune_folder": "Swallowtail-Jig",
       "variants": [
         {
-          "filename": "Swallowtail-Jig_[Ornaments].ly",
-          "stem": "Swallowtail-Jig_[Ornaments]",
-          "arrangement": "Ornaments"
-        },
-        {
-          "filename": "Swallowtail-Jig_[Easy].ly",
-          "stem": "Swallowtail-Jig_[Easy]",
-          "arrangement": "Easy"
-        },
-        {
           "filename": "Swallowtail-Jig_[Easy]_(G).ly",
           "stem": "Swallowtail-Jig_[Easy]_(G)",
           "key_variant": "G",
@@ -4813,6 +4803,16 @@
         {
           "filename": "Swallowtail-Jig.ly",
           "stem": "Swallowtail-Jig"
+        },
+        {
+          "filename": "Swallowtail-Jig_[Ornaments].ly",
+          "stem": "Swallowtail-Jig_[Ornaments]",
+          "arrangement": "Ornaments"
+        },
+        {
+          "filename": "Swallowtail-Jig_[Easy].ly",
+          "stem": "Swallowtail-Jig_[Easy]",
+          "arrangement": "Easy"
         }
       ],
       "svg_files": [
@@ -5310,9 +5310,8 @@
       "tune_folder": "Bella-Ciao",
       "variants": [
         {
-          "filename": "Bella-Ciao_[v2].ly",
-          "stem": "Bella-Ciao_[v2]",
-          "arrangement": "v2"
+          "filename": "bella-ciao.ly",
+          "stem": "bella-ciao"
         },
         {
           "filename": "bella-ciao_(Gm).ly",
@@ -5320,18 +5319,19 @@
           "key_variant": "Gm"
         },
         {
-          "filename": "bella-ciao.ly",
-          "stem": "bella-ciao"
+          "filename": "bella-ciao_(Em).ly",
+          "stem": "bella-ciao_(Em)",
+          "key_variant": "Em"
+        },
+        {
+          "filename": "Bella-Ciao_[v2].ly",
+          "stem": "Bella-Ciao_[v2]",
+          "arrangement": "v2"
         },
         {
           "filename": "bella-ciao_(Am).ly",
           "stem": "bella-ciao_(Am)",
           "key_variant": "Am"
-        },
-        {
-          "filename": "bella-ciao_(Em).ly",
-          "stem": "bella-ciao_(Em)",
-          "key_variant": "Em"
         }
       ],
       "svg_files": [
@@ -5385,13 +5385,13 @@
       "tune_folder": "Tarantella-Napoletana",
       "variants": [
         {
+          "filename": "Tarantella-Napoletana.ly",
+          "stem": "Tarantella-Napoletana"
+        },
+        {
           "filename": "Tarantella-Napoletana_(Dm).ly",
           "stem": "Tarantella-Napoletana_(Dm)",
           "key_variant": "Dm"
-        },
-        {
-          "filename": "Tarantella-Napoletana.ly",
-          "stem": "Tarantella-Napoletana"
         }
       ],
       "svg_files": [
@@ -5441,14 +5441,14 @@
           "stem": "Chosen-Kalle-Mazel-Tov"
         },
         {
-          "filename": "Chosen-Kalle-Mazel-Tov_(Gm).ly",
-          "stem": "Chosen-Kalle-Mazel-Tov_(Gm)",
-          "key_variant": "Gm"
-        },
-        {
           "filename": "Chosen-Kalle-Mazel-Tov_(Am).ly",
           "stem": "Chosen-Kalle-Mazel-Tov_(Am)",
           "key_variant": "Am"
+        },
+        {
+          "filename": "Chosen-Kalle-Mazel-Tov_(Gm).ly",
+          "stem": "Chosen-Kalle-Mazel-Tov_(Gm)",
+          "key_variant": "Gm"
         }
       ],
       "svg_files": [
@@ -5489,38 +5489,14 @@
       "tune_folder": "Erev-shel-Shoshanim",
       "variants": [
         {
-          "filename": "Erev-shel-Shoshanim_(Bm).ly",
-          "stem": "Erev-shel-Shoshanim_(Bm)",
-          "key_variant": "Bm"
-        },
-        {
           "filename": "Erev-shel-Shoshanim_(F#m).ly",
           "stem": "Erev-shel-Shoshanim_(F#m)",
           "key_variant": "F#m"
         },
         {
-          "filename": "Erev-shel-Shoshanim_(Gm).ly",
-          "stem": "Erev-shel-Shoshanim_(Gm)",
-          "key_variant": "Gm"
-        },
-        {
-          "filename": "Erev-shel-Shoshanim_(Cm).ly",
-          "stem": "Erev-shel-Shoshanim_(Cm)",
-          "key_variant": "Cm"
-        },
-        {
-          "filename": "Erev-shel-Shoshanim_(Dm).ly",
-          "stem": "Erev-shel-Shoshanim_(Dm)",
-          "key_variant": "Dm"
-        },
-        {
-          "filename": "Erev-shel-Shoshanim.ly",
-          "stem": "Erev-shel-Shoshanim"
-        },
-        {
-          "filename": "Erev-shel-Shoshanim_(Em).ly",
-          "stem": "Erev-shel-Shoshanim_(Em)",
-          "key_variant": "Em"
+          "filename": "Erev-shel-Shoshanim_(Fm).ly",
+          "stem": "Erev-shel-Shoshanim_(Fm)",
+          "key_variant": "Fm"
         },
         {
           "filename": "Erev-shel-Shoshanim_(Am).ly",
@@ -5528,9 +5504,33 @@
           "key_variant": "Am"
         },
         {
-          "filename": "Erev-shel-Shoshanim_(Fm).ly",
-          "stem": "Erev-shel-Shoshanim_(Fm)",
-          "key_variant": "Fm"
+          "filename": "Erev-shel-Shoshanim_(Bm).ly",
+          "stem": "Erev-shel-Shoshanim_(Bm)",
+          "key_variant": "Bm"
+        },
+        {
+          "filename": "Erev-shel-Shoshanim_(Em).ly",
+          "stem": "Erev-shel-Shoshanim_(Em)",
+          "key_variant": "Em"
+        },
+        {
+          "filename": "Erev-shel-Shoshanim_(Gm).ly",
+          "stem": "Erev-shel-Shoshanim_(Gm)",
+          "key_variant": "Gm"
+        },
+        {
+          "filename": "Erev-shel-Shoshanim_(Dm).ly",
+          "stem": "Erev-shel-Shoshanim_(Dm)",
+          "key_variant": "Dm"
+        },
+        {
+          "filename": "Erev-shel-Shoshanim_(Cm).ly",
+          "stem": "Erev-shel-Shoshanim_(Cm)",
+          "key_variant": "Cm"
+        },
+        {
+          "filename": "Erev-shel-Shoshanim.ly",
+          "stem": "Erev-shel-Shoshanim"
         }
       ],
       "svg_files": [
@@ -5623,9 +5623,9 @@
       "tune_folder": "Hevenu-Shalom-Aleichem",
       "variants": [
         {
-          "filename": "Hevenu-Shalom-Aleichem_(Cm).ly",
-          "stem": "Hevenu-Shalom-Aleichem_(Cm)",
-          "key_variant": "Cm"
+          "filename": "Hevenu-Shalom-Aleichem_(Dm).ly",
+          "stem": "Hevenu-Shalom-Aleichem_(Dm)",
+          "key_variant": "Dm"
         },
         {
           "filename": "Hevenu-Shalom-Aleichem_(C#m).ly",
@@ -5633,9 +5633,9 @@
           "key_variant": "C#m"
         },
         {
-          "filename": "Hevenu-Shalom-Aleichem_(Dm).ly",
-          "stem": "Hevenu-Shalom-Aleichem_(Dm)",
-          "key_variant": "Dm"
+          "filename": "Hevenu-Shalom-Aleichem_(Cm).ly",
+          "stem": "Hevenu-Shalom-Aleichem_(Cm)",
+          "key_variant": "Cm"
         }
       ],
       "svg_files": [
@@ -5710,23 +5710,23 @@
       "tune_folder": "Numi-numi",
       "variants": [
         {
-          "filename": "Numi-numi_(Dm).ly",
-          "stem": "Numi-numi_(Dm)",
-          "key_variant": "Dm"
+          "filename": "Numi-numi_(Cm).ly",
+          "stem": "Numi-numi_(Cm)",
+          "key_variant": "Cm"
         },
         {
           "filename": "Numi-numi.ly",
           "stem": "Numi-numi"
         },
         {
+          "filename": "Numi-numi_(Dm).ly",
+          "stem": "Numi-numi_(Dm)",
+          "key_variant": "Dm"
+        },
+        {
           "filename": "Numi-numi_(Bm).ly",
           "stem": "Numi-numi_(Bm)",
           "key_variant": "Bm"
-        },
-        {
-          "filename": "Numi-numi_(Cm).ly",
-          "stem": "Numi-numi_(Cm)",
-          "key_variant": "Cm"
         }
       ],
       "svg_files": [
@@ -5772,9 +5772,9 @@
       "tune_folder": "Papirosen",
       "variants": [
         {
-          "filename": "Papirosen_(Cm).ly",
-          "stem": "Papirosen_(Cm)",
-          "key_variant": "Cm"
+          "filename": "Papirosen_(Am).ly",
+          "stem": "Papirosen_(Am)",
+          "key_variant": "Am"
         },
         {
           "filename": "Papirosen.ly",
@@ -5786,9 +5786,9 @@
           "key_variant": "Dm"
         },
         {
-          "filename": "Papirosen_(Am).ly",
-          "stem": "Papirosen_(Am)",
-          "key_variant": "Am"
+          "filename": "Papirosen_(Cm).ly",
+          "stem": "Papirosen_(Cm)",
+          "key_variant": "Cm"
         },
         {
           "filename": "Papirosen_(Gm).ly",
@@ -5979,18 +5979,18 @@
       "tune_folder": "Dark-Eyes",
       "variants": [
         {
-          "filename": "Dark-Eyes_[v3].ly",
-          "stem": "Dark-Eyes_[v3]",
-          "arrangement": "v3"
+          "filename": "Dark-Eyes_[v2].ly",
+          "stem": "Dark-Eyes_[v2]",
+          "arrangement": "v2"
         },
         {
           "filename": "Dark-Eyes.ly",
           "stem": "Dark-Eyes"
         },
         {
-          "filename": "Dark-Eyes_[v2].ly",
-          "stem": "Dark-Eyes_[v2]",
-          "arrangement": "v2"
+          "filename": "Dark-Eyes_[v3].ly",
+          "stem": "Dark-Eyes_[v3]",
+          "arrangement": "v3"
         }
       ],
       "svg_files": [
@@ -6032,28 +6032,13 @@
       "tune_folder": "Katyusha",
       "variants": [
         {
-          "filename": "Katyusha_(Cm).ly",
-          "stem": "Katyusha_(Cm)",
-          "key_variant": "Cm"
-        },
-        {
           "filename": "Katyusha_(Gm).ly",
           "stem": "Katyusha_(Gm)",
           "key_variant": "Gm"
         },
         {
-          "filename": "Katyusha_(Bm).ly",
-          "stem": "Katyusha_(Bm)",
-          "key_variant": "Bm"
-        },
-        {
           "filename": "Katyusha.ly",
           "stem": "Katyusha"
-        },
-        {
-          "filename": "Katyusha_(Dm).ly",
-          "stem": "Katyusha_(Dm)",
-          "key_variant": "Dm"
         },
         {
           "filename": "Katyusha_(Em).ly",
@@ -6061,9 +6046,24 @@
           "key_variant": "Em"
         },
         {
+          "filename": "Katyusha_(Dm).ly",
+          "stem": "Katyusha_(Dm)",
+          "key_variant": "Dm"
+        },
+        {
+          "filename": "Katyusha_(Cm).ly",
+          "stem": "Katyusha_(Cm)",
+          "key_variant": "Cm"
+        },
+        {
           "filename": "Katyusha_(Am).ly",
           "stem": "Katyusha_(Am)",
           "key_variant": "Am"
+        },
+        {
+          "filename": "Katyusha_(Bm).ly",
+          "stem": "Katyusha_(Bm)",
+          "key_variant": "Bm"
         }
       ],
       "svg_files": [
@@ -6120,6 +6120,11 @@
       "tune_folder": "Korobeiniki-Tetris",
       "variants": [
         {
+          "filename": "Korobeiniki-Tetris_(Dm).ly",
+          "stem": "Korobeiniki-Tetris_(Dm)",
+          "key_variant": "Dm"
+        },
+        {
           "filename": "Korobeiniki-Tetris_(Em).ly",
           "stem": "Korobeiniki-Tetris_(Em)",
           "key_variant": "Em"
@@ -6130,19 +6135,14 @@
           "key_variant": "Fm"
         },
         {
-          "filename": "Korobeiniki-Tetris_(Gm).ly",
-          "stem": "Korobeiniki-Tetris_(Gm)",
-          "key_variant": "Gm"
-        },
-        {
-          "filename": "Korobeiniki-Tetris_(Dm).ly",
-          "stem": "Korobeiniki-Tetris_(Dm)",
-          "key_variant": "Dm"
-        },
-        {
           "filename": "Korobeiniki-Tetris_(Am).ly",
           "stem": "Korobeiniki-Tetris_(Am)",
           "key_variant": "Am"
+        },
+        {
+          "filename": "Korobeiniki-Tetris_(Gm).ly",
+          "stem": "Korobeiniki-Tetris_(Gm)",
+          "key_variant": "Gm"
         },
         {
           "filename": "Korobeiniki-Tetris.ly",
@@ -6224,8 +6224,14 @@
       "tune_folder": "Polyushko-pole",
       "variants": [
         {
-          "filename": "Polyushko-Pole.ly",
-          "stem": "Polyushko-Pole"
+          "filename": "Polyushko-Pole_(Gm).ly",
+          "stem": "Polyushko-Pole_(Gm)",
+          "key_variant": "Gm"
+        },
+        {
+          "filename": "Polyushko-Pole_(Dm).ly",
+          "stem": "Polyushko-Pole_(Dm)",
+          "key_variant": "Dm"
         },
         {
           "filename": "Polyushko-Pole_(Am).ly",
@@ -6233,19 +6239,13 @@
           "key_variant": "Am"
         },
         {
-          "filename": "Polyushko-Pole_(Gm).ly",
-          "stem": "Polyushko-Pole_(Gm)",
-          "key_variant": "Gm"
-        },
-        {
           "filename": "Polyushko-Pole_(Cm).ly",
           "stem": "Polyushko-Pole_(Cm)",
           "key_variant": "Cm"
         },
         {
-          "filename": "Polyushko-Pole_(Dm).ly",
-          "stem": "Polyushko-Pole_(Dm)",
-          "key_variant": "Dm"
+          "filename": "Polyushko-Pole.ly",
+          "stem": "Polyushko-Pole"
         }
       ],
       "svg_files": [
@@ -6291,13 +6291,13 @@
       "tune_folder": "Tsiganisky",
       "variants": [
         {
+          "filename": "Tsiganisky.ly",
+          "stem": "Tsiganisky"
+        },
+        {
           "filename": "Tsiganisky_(Gm).ly",
           "stem": "Tsiganisky_(Gm)",
           "key_variant": "Gm"
-        },
-        {
-          "filename": "Tsiganisky.ly",
-          "stem": "Tsiganisky"
         },
         {
           "filename": "Tsiganisky_(Am).ly",
@@ -6377,16 +6377,6 @@
       "tune_folder": "Auld-Lang-Syne",
       "variants": [
         {
-          "filename": "Auld-Lang-Syne_[with lyrics].ly",
-          "stem": "Auld-Lang-Syne_[with lyrics]",
-          "arrangement": "with lyrics"
-        },
-        {
-          "filename": "Auld-Lang-Syne_[multiple keys].ly",
-          "stem": "Auld-Lang-Syne_[multiple keys]",
-          "arrangement": "multiple keys"
-        },
-        {
           "filename": "Auld-Lang-Syne_[Beethoven].ly",
           "stem": "Auld-Lang-Syne_[Beethoven]",
           "arrangement": "Beethoven"
@@ -6399,6 +6389,16 @@
           "filename": "Auld-Lang-Syne_[Jig].ly",
           "stem": "Auld-Lang-Syne_[Jig]",
           "arrangement": "Jig"
+        },
+        {
+          "filename": "Auld-Lang-Syne_[with lyrics].ly",
+          "stem": "Auld-Lang-Syne_[with lyrics]",
+          "arrangement": "with lyrics"
+        },
+        {
+          "filename": "Auld-Lang-Syne_[multiple keys].ly",
+          "stem": "Auld-Lang-Syne_[multiple keys]",
+          "arrangement": "multiple keys"
         }
       ],
       "svg_files": [
@@ -6644,14 +6644,14 @@
           "key_variant": "Bb"
         },
         {
-          "filename": "Down-To-The-River-To-Pray_(G).ly",
-          "stem": "Down-To-The-River-To-Pray_(G)",
-          "key_variant": "G"
-        },
-        {
           "filename": "Down-To-The-River-To-Pray_(E).ly",
           "stem": "Down-To-The-River-To-Pray_(E)",
           "key_variant": "E"
+        },
+        {
+          "filename": "Down-To-The-River-To-Pray_(G).ly",
+          "stem": "Down-To-The-River-To-Pray_(G)",
+          "key_variant": "G"
         },
         {
           "filename": "Down-To-The-River-To-Pray_(A).ly",
@@ -6836,33 +6836,13 @@
       "tune_folder": "The-Star-Spangled-Banner",
       "variants": [
         {
-          "filename": "The-Star-Spangled-Banner_[SATB].ly",
-          "stem": "The-Star-Spangled-Banner_[SATB]",
-          "arrangement": "SATB"
-        },
-        {
-          "filename": "The-Star-Spangled-Banner_(G).ly",
-          "stem": "The-Star-Spangled-Banner_(G)",
-          "key_variant": "G"
-        },
-        {
-          "filename": "The-Star-Spangled-Banner.ly",
-          "stem": "The-Star-Spangled-Banner"
-        },
-        {
-          "filename": "The-Star-Spangled-Banner_(D).ly",
-          "stem": "The-Star-Spangled-Banner_(D)",
-          "key_variant": "D"
-        },
-        {
           "filename": "The-Star-Spangled-Banner_(B).ly",
           "stem": "The-Star-Spangled-Banner_(B)",
           "key_variant": "B"
         },
         {
-          "filename": "The-Star-Spangled-Banner_(C).ly",
-          "stem": "The-Star-Spangled-Banner_(C)",
-          "key_variant": "C"
+          "filename": "The-Star-Spangled-Banner.ly",
+          "stem": "The-Star-Spangled-Banner"
         },
         {
           "filename": "The-Star-Spangled-Banner_(Eb).ly",
@@ -6870,9 +6850,29 @@
           "key_variant": "Eb"
         },
         {
+          "filename": "The-Star-Spangled-Banner_[SATB].ly",
+          "stem": "The-Star-Spangled-Banner_[SATB]",
+          "arrangement": "SATB"
+        },
+        {
+          "filename": "The-Star-Spangled-Banner_(D).ly",
+          "stem": "The-Star-Spangled-Banner_(D)",
+          "key_variant": "D"
+        },
+        {
+          "filename": "The-Star-Spangled-Banner_(C).ly",
+          "stem": "The-Star-Spangled-Banner_(C)",
+          "key_variant": "C"
+        },
+        {
           "filename": "The-Star-Spangled-Banner_(A).ly",
           "stem": "The-Star-Spangled-Banner_(A)",
           "key_variant": "A"
+        },
+        {
+          "filename": "The-Star-Spangled-Banner_(G).ly",
+          "stem": "The-Star-Spangled-Banner_(G)",
+          "key_variant": "G"
         }
       ],
       "svg_files": [
@@ -7058,16 +7058,16 @@
       "tune_folder": "Blue-Lou",
       "variants": [
         {
-          "filename": "Blue_Lou_Marc.ly",
-          "stem": "Blue_Lou_Marc"
-        },
-        {
           "filename": "Blue_Lou_Licks.ly",
           "stem": "Blue_Lou_Licks"
         },
         {
           "filename": "Blue-Lou_Chords.ly",
           "stem": "Blue-Lou_Chords"
+        },
+        {
+          "filename": "Blue_Lou_Marc.ly",
+          "stem": "Blue_Lou_Marc"
         }
       ],
       "svg_files": [
@@ -7300,23 +7300,23 @@
       "tune_folder": "Je-Cherche-Apres-Titine",
       "variants": [
         {
+          "filename": "Je cherche.ly",
+          "stem": "Je cherche"
+        },
+        {
           "filename": "Je-Cherche-Apres-Titine_[Quartet].ly",
           "stem": "Je-Cherche-Apres-Titine_[Quartet]",
           "arrangement": "Quartet"
         },
         {
-          "filename": "Je-Cherche-Apres-Titine_[Melody].ly",
-          "stem": "Je-Cherche-Apres-Titine_[Melody]",
-          "arrangement": "Melody"
-        },
-        {
-          "filename": "Je cherche.ly",
-          "stem": "Je cherche"
-        },
-        {
           "filename": "Je-Cherche-Apres-Titine_[Henri-Crolla].ly",
           "stem": "Je-Cherche-Apres-Titine_[Henri-Crolla]",
           "arrangement": "Henri-Crolla"
+        },
+        {
+          "filename": "Je-Cherche-Apres-Titine_[Melody].ly",
+          "stem": "Je-Cherche-Apres-Titine_[Melody]",
+          "arrangement": "Melody"
         }
       ],
       "svg_files": [
@@ -7545,16 +7545,16 @@
       "tune_folder": "Rythmes-gitans",
       "variants": [
         {
-          "filename": "Rythmes-Gitans_Daisy.ly",
-          "stem": "Rythmes-Gitans_Daisy"
-        },
-        {
           "filename": "Rythmes-Gitans.ly",
           "stem": "Rythmes-Gitans"
         },
         {
           "filename": "Practice-Gypsy-Rythmes-Gitans.ly",
           "stem": "Practice-Gypsy-Rythmes-Gitans"
+        },
+        {
+          "filename": "Rythmes-Gitans_Daisy.ly",
+          "stem": "Rythmes-Gitans_Daisy"
         }
       ],
       "svg_files": [
@@ -7597,16 +7597,16 @@
       "tune_folder": "Si-Tu-Savais",
       "variants": [
         {
+          "filename": "Si-tu-savais-copy-Marc’s-iMac.ly",
+          "stem": "Si-tu-savais-copy-Marc’s-iMac"
+        },
+        {
           "filename": "Si-tu-savais-(Cm).ly",
           "stem": "Si-tu-savais-(Cm)"
         },
         {
           "filename": "Si-Tu-Savais.ly",
           "stem": "Si-Tu-Savais"
-        },
-        {
-          "filename": "Si-tu-savais-copy-Marc’s-iMac.ly",
-          "stem": "Si-tu-savais-copy-Marc’s-iMac"
         }
       ],
       "svg_files": [
@@ -7954,23 +7954,23 @@
       "tune_folder": "Misty",
       "variants": [
         {
-          "filename": "Misty.ly",
-          "stem": "Misty"
-        },
-        {
           "filename": "Misty_[MuseScore].ly",
           "stem": "Misty_[MuseScore]",
           "arrangement": "MuseScore"
         },
         {
-          "filename": "Misty_[Grappelli].ly",
-          "stem": "Misty_[Grappelli]",
-          "arrangement": "Grappelli"
-        },
-        {
           "filename": "Misty_[Piano].ly",
           "stem": "Misty_[Piano]",
           "arrangement": "Piano"
+        },
+        {
+          "filename": "Misty.ly",
+          "stem": "Misty"
+        },
+        {
+          "filename": "Misty_[Grappelli].ly",
+          "stem": "Misty_[Grappelli]",
+          "arrangement": "Grappelli"
         }
       ],
       "svg_files": [
@@ -8102,13 +8102,13 @@
           "key_variant": "Cm"
         },
         {
+          "filename": "Besame-Mucho.ly",
+          "stem": "Besame-Mucho"
+        },
+        {
           "filename": "Besame-Mucho_(Dm).ly",
           "stem": "Besame-Mucho_(Dm)",
           "key_variant": "Dm"
-        },
-        {
-          "filename": "Besame-Mucho.ly",
-          "stem": "Besame-Mucho"
         },
         {
           "filename": "Besame-Mucho_(Am).ly",
@@ -8233,14 +8233,14 @@
       "tune_folder": "Manha-de-Carnaval",
       "variants": [
         {
-          "filename": "Manha-de-Carnaval_(Am).ly",
-          "stem": "Manha-de-Carnaval_(Am)",
-          "key_variant": "Am"
-        },
-        {
           "filename": "Manha-de-Carnaval_(Gm)_[Perlman].ly",
           "stem": "Manha-de-Carnaval_(Gm)_[Perlman]",
           "arrangement": "Perlman"
+        },
+        {
+          "filename": "Manha-de-Carnaval_(Am).ly",
+          "stem": "Manha-de-Carnaval_(Am)",
+          "key_variant": "Am"
         }
       ],
       "svg_files": [
@@ -8563,12 +8563,12 @@
       "tune_folder": "Happy-Birthday",
       "variants": [
         {
-          "filename": "Happy-Birthday.ly",
-          "stem": "Happy-Birthday"
-        },
-        {
           "filename": "Happy-Birthday-Quartet.ly",
           "stem": "Happy-Birthday-Quartet"
+        },
+        {
+          "filename": "Happy-Birthday.ly",
+          "stem": "Happy-Birthday"
         }
       ],
       "svg_files": [
@@ -8642,13 +8642,13 @@
       "tune_folder": "Hier-Encore",
       "variants": [
         {
-          "filename": "Hier-Encore.ly",
-          "stem": "Hier-Encore"
-        },
-        {
           "filename": "Hier-Encore_(D).ly",
           "stem": "Hier-Encore_(D)",
           "key_variant": "D"
+        },
+        {
+          "filename": "Hier-Encore.ly",
+          "stem": "Hier-Encore"
         }
       ],
       "svg_files": [],
@@ -8795,14 +8795,14 @@
       "tune_folder": "Le-Pornographe",
       "variants": [
         {
-          "filename": "Le-Pornographe_(Dm).ly",
-          "stem": "Le-Pornographe_(Dm)",
-          "key_variant": "Dm"
-        },
-        {
           "filename": "Le-Pornographe_(Am).ly",
           "stem": "Le-Pornographe_(Am)",
           "key_variant": "Am"
+        },
+        {
+          "filename": "Le-Pornographe_(Dm).ly",
+          "stem": "Le-Pornographe_(Dm)",
+          "key_variant": "Dm"
         },
         {
           "filename": "Le-Pornographe.ly",
@@ -9129,10 +9129,6 @@
       "tune_folder": "In-the-Mood-for-Love",
       "variants": [
         {
-          "filename": "In-the-Mood-for-Love.ly",
-          "stem": "In-the-Mood-for-Love"
-        },
-        {
           "filename": "In-the-Mood-for-Love_[Accompaniment].ly",
           "stem": "In-the-Mood-for-Love_[Accompaniment]",
           "arrangement": "Accompaniment"
@@ -9141,6 +9137,10 @@
           "filename": "In-the-Mood-for-Love_[Practice].ly",
           "stem": "In-the-Mood-for-Love_[Practice]",
           "arrangement": "Practice"
+        },
+        {
+          "filename": "In-the-Mood-for-Love.ly",
+          "stem": "In-the-Mood-for-Love"
         }
       ],
       "svg_files": [
@@ -9290,6 +9290,10 @@
       "tune_folder": "Schindlers_List",
       "variants": [
         {
+          "filename": "Practice-Theme-from-Schindler-s-List.ly",
+          "stem": "Practice-Theme-from-Schindler-s-List"
+        },
+        {
           "filename": "Schindlers_List_[Quartet].ly",
           "stem": "Schindlers_List_[Quartet]",
           "arrangement": "Quartet"
@@ -9298,10 +9302,6 @@
           "filename": "Schindlers_List_[Strings].ly",
           "stem": "Schindlers_List_[Strings]",
           "arrangement": "Strings"
-        },
-        {
-          "filename": "Practice-Theme-from-Schindler-s-List.ly",
-          "stem": "Practice-Theme-from-Schindler-s-List"
         },
         {
           "filename": "Schindlers_List.ly",

@@ -8,7 +8,7 @@
   genre = "Exercise"
 }
 
-\include "../common/common-header.ily"
+\include "../tunes/common/common-header.ily"
 
 % Centered practice-plan line
 \markup \fill-line { \null \vcenter "Practice plan for classical violinists learning Irish bowing" \null }

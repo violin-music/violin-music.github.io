@@ -3,11 +3,11 @@
 
 \header {
   title = \markup \concat {"A-major pentatonic  " \flat "7"}
-
-\include "../common/common-header.ily"
   composer = "Marc Mouries"
   genre = "Exercise"
 }
+
+\include "../tunes/common/common-header.ily"
 
 lick = \relative a {
   \key a \major
