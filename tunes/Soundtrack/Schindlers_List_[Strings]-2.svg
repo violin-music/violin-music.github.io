@@ -4,263 +4,220 @@
 tspan { white-space: pre; }
 ]]>
 </style>
-<g transform="translate(5.6906, 4.4781)">
+<g transform="translate(5.6906, 4.4782)">
 <text font-family="serif" font-size="2.2000" text-anchor="start" fill="currentColor">
 <tspan>2</tspan>
 </text>
 </g>
-<g transform="translate(5.6906, 15.7781)">
+<g transform="translate(5.6906, 15.7782)">
 <line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
 </g>
-<g transform="translate(5.6906, 14.6781)">
+<g transform="translate(5.6906, 14.6782)">
 <line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
 </g>
-<g transform="translate(5.6906, 13.5781)">
+<g transform="translate(5.6906, 13.5782)">
 <line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
 </g>
-<g transform="translate(5.6906, 12.4781)">
+<g transform="translate(5.6906, 12.4782)">
 <line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
 </g>
-<g transform="translate(5.6906, 11.3781)">
+<g transform="translate(5.6906, 11.3782)">
 <line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
 </g>
-<g transform="translate(113.2110, 13.5781)">
+<g transform="translate(113.2110, 13.5782)">
 <rect x="0.0000" y="-2.2000" width="0.6000" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(112.7210, 13.5781)">
+<g transform="translate(112.7210, 13.5782)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(34.6893, 13.5781)">
+<g transform="translate(78.3225, 13.5782)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(104.4598, 13.5781)">
+<g transform="translate(53.5022, 13.5782)">
+<rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(102.2429, 13.5782)">
 <rect x="0.0000" y="-2.2000" width="0.6000" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(103.9698, 13.5781)">
+<g transform="translate(101.7529, 13.5782)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 6.9781)">
-<rect x="99.7787" y="-0.1050" width="2.9430" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 6.9782)">
+<rect x="98.6661" y="-0.1050" width="2.9430" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 8.0781)">
-<rect x="99.7787" y="-0.1050" width="2.9430" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 8.0782)">
+<rect x="98.6661" y="-0.1050" width="2.9430" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
-<rect x="99.7787" y="-0.1050" width="2.9430" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 9.1782)">
+<rect x="98.6661" y="-0.1050" width="2.9430" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="99.7787" y="-0.1050" width="2.9430" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="98.6661" y="-0.1050" width="2.9430" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 6.9781)">
-<rect x="95.6002" y="-0.1050" width="1.8053" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 6.9782)">
+<rect x="93.3551" y="-0.1050" width="1.8053" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 8.0781)">
-<rect x="95.4492" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 8.0782)">
+<rect x="93.2041" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
-<rect x="95.4492" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 9.1782)">
+<rect x="93.2041" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="95.4492" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="93.2041" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
-<rect x="87.9371" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 9.1782)">
+<rect x="85.1075" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="87.9371" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="85.1075" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="85.5695" y="-0.1050" width="1.8199" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="82.2117" y="-0.1050" width="1.8199" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 16.8781)">
-<rect x="62.4034" y="-0.1050" width="1.8141" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 16.8782)">
+<rect x="54.8208" y="-0.1050" width="1.8141" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 16.8781)">
-<rect x="58.5596" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 16.8782)">
+<rect x="51.4620" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="23.3290" y="-0.1050" width="1.8802" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="25.7049" y="-0.1050" width="1.9498" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
-<rect x="21.3727" y="-0.1050" width="1.8563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="23.7915" y="-0.1050" width="1.8134" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="21.3727" y="-0.1050" width="1.8563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 9.1782)">
+<rect x="20.5725" y="-0.1050" width="1.9498" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
-<rect x="19.4164" y="-0.1050" width="1.8563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="20.5725" y="-0.1050" width="1.9498" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="19.4164" y="-0.1050" width="1.8563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 9.1782)">
+<rect x="18.5227" y="-0.1050" width="1.9498" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
-<rect x="17.4101" y="-0.1050" width="1.9063" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="18.5227" y="-0.1050" width="1.9498" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="17.4101" y="-0.1050" width="1.9063" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 9.1782)">
+<rect x="15.7405" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
-<rect x="14.9060" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="15.7405" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="14.9060" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 8.0782)">
+<rect x="12.9583" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 8.0781)">
-<rect x="12.4020" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 9.1782)">
+<rect x="12.9583" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
-<rect x="12.4020" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="12.9583" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="12.4020" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 8.0782)">
+<rect x="10.1762" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 8.0781)">
-<rect x="9.8980" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 9.1782)">
+<rect x="10.1762" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
-<rect x="9.8980" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(5.6906, 10.2782)">
+<rect x="10.1762" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
-<rect x="9.8980" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
-</g>
-<g transform="translate(5.6906, 6.9781)">
+<g transform="translate(5.6906, 6.9782)">
 <rect x="7.3940" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 8.0781)">
+<g transform="translate(5.6906, 8.0782)">
 <rect x="7.3940" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 9.1781)">
+<g transform="translate(5.6906, 9.1782)">
 <rect x="7.3940" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 10.2781)">
+<g transform="translate(5.6906, 10.2782)">
 <rect x="7.3940" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:19:20">
-<g transform="translate(78.8663, 13.5781)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(77.8203, 13.5781)">
-<path transform="scale(0.0040, -0.0040)" d="M-7 375c8 4 17 7 25 7s16 -3 24 -7l-2 -183l106 20h3c10 0 18 -7 18 -17l7 -570c-8 -4 -17 -7 -25 -7s-16 3 -24 7l2 183l-106 -20h-3c-10 0 -18 7 -18 17zM131 112l-92 -17l-3 -207l92 17z" fill="currentColor"/>
-</g>
-<g transform="translate(78.9963, 17.2506)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<g transform="translate(78.9313, 13.5781)">
-<rect x="-0.0650" y="0.1861" width="0.1300" height="3.5264" ry="0.0400" fill="currentColor"/>
-</g>
-<g transform="translate(76.0463, 16.8381)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<g transform="translate(75.9813, 13.5781)">
-<rect x="-0.0650" y="-0.3639" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:17:18">
-<g transform="translate(75.9163, 13.0281)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(84.0676, 15.1881)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:78:79">
-<g transform="translate(58.3683, 15.7781)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(86.5716, 15.7381)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<g transform="translate(86.5066, 13.5781)">
-<rect x="-0.0650" y="-1.4639" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:10:11">
-<g transform="translate(86.4416, 11.9281)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:21:22">
-<g transform="translate(81.3703, 16.3281)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(84.0026, 13.5781)">
-<rect x="-0.0650" y="-2.0139" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:4:5">
-<g transform="translate(83.9376, 11.3781)">
+<g transform="translate(79.7453, 11.3782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(82.6745, 12.5181)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0v-250h-16v250h16zM0 0c0 -197 207 -336 207 -533c0 -71 -15 -141 -41 -207c-5 -8 -13 -12 -20 -12c-13 0 -26 11 -23 27c26 61 42 126 42 192c0 103 -94 208 -165 283v250z" fill="currentColor"/>
+<g transform="translate(76.5295, 13.5782)">
+<rect x="-0.0650" y="-2.4273" width="0.1300" height="4.9912" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(82.6095, 13.5781)">
-<rect x="-0.0650" y="-1.1000" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<g transform="translate(63.3764, 12.5181)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0v-250h-16v250h16zM0 0c0 -197 207 -336 207 -533c0 -71 -15 -141 -41 -207c-5 -8 -13 -12 -20 -12c-13 0 -26 11 -23 27c26 61 42 126 42 192c0 103 -94 208 -165 283v250z" fill="currentColor"/>
-</g>
-<g transform="translate(65.8804, 13.0681)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0v-250h-16v250h16zM0 0c0 -197 207 -336 207 -533c0 -71 -15 -141 -41 -207c-5 -8 -13 -12 -20 -12c-13 0 -26 11 -23 27c26 61 42 126 42 192c0 103 -94 208 -165 283v250z" fill="currentColor"/>
-</g>
-<g transform="translate(65.8154, 13.5781)">
-<rect x="-0.0650" y="-0.5500" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:7:8">
-<g transform="translate(64.5762, 16.8781)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:21:22">
+<g transform="translate(75.2903, 16.3282)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:9:10">
-<g transform="translate(68.2777, 17.4281)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:19:20">
+<g transform="translate(72.7581, 13.5782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(63.3114, 13.5781)">
-<rect x="-0.0650" y="-1.1000" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:4:5">
-<g transform="translate(62.0722, 16.3281)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(59.6075, 13.5781)">
-<rect x="-0.0650" y="-1.6500" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:11:12">
-<g transform="translate(70.8450, 15.2281)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(73.4772, 13.5781)">
-<rect x="-0.0650" y="-0.9139" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:14:15">
-<g transform="translate(73.4122, 12.4781)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(72.1492, 11.4181)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0v-250h-16v250h16zM0 0c0 -197 207 -336 207 -533c0 -71 -15 -141 -41 -207c-5 -8 -13 -12 -20 -12c-13 0 -26 11 -23 27c26 61 42 126 42 192c0 103 -94 208 -165 283v250z" fill="currentColor"/>
-</g>
-<g transform="translate(72.0842, 13.5781)">
-<rect x="-0.0650" y="-2.2000" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<g transform="translate(73.5422, 16.2881)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<g transform="translate(67.2435, 17.4281)">
+<g transform="translate(71.7239, 13.5782)">
 <path transform="scale(0.0040, -0.0040)" d="M-7 375c8 4 17 7 25 7s16 -3 24 -7l-2 -183l106 20h3c10 0 18 -7 18 -17l7 -570c-8 -4 -17 -7 -25 -7s-16 3 -24 7l2 183l-106 -20h-3c-10 0 -18 7 -18 17zM131 112l-92 -17l-3 -207l92 17z" fill="currentColor"/>
 </g>
-<g transform="translate(69.5819, 13.6181)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0v-250h-16v250h16zM0 0c0 -197 207 -336 207 -533c0 -71 -15 -141 -41 -207c-5 -8 -13 -12 -20 -12c-13 0 -26 11 -23 27c26 61 42 126 42 192c0 103 -94 208 -165 283v250z" fill="currentColor"/>
+<g transform="translate(73.9974, 13.5782)">
+<rect x="-0.0650" y="-2.9454" width="0.1300" height="2.7593" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(69.5169, 13.5781)">
-<rect x="-0.0650" y="-0.0000" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(82.5925, 13.5782)">
+<rect x="-0.0650" y="-1.4639" width="0.1300" height="3.4499" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:10:11">
+<g transform="translate(82.5275, 11.9282)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(79.8103, 13.5782)">
+<rect x="-0.0650" y="-2.0139" width="0.1300" height="3.9999" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:7:8">
+<g transform="translate(57.4786, 16.8782)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(61.9343, 13.5782)">
+<rect x="-0.0650" y="-0.6588" width="0.1300" height="4.3227" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:9:10">
+<g transform="translate(60.6951, 17.4282)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(58.7179, 13.5782)">
+<rect x="-0.0650" y="-0.4229" width="0.1300" height="3.5368" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(91.1241, 14.6782)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="8.1866 -0.2240 8.1866 0.2240 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
+<g transform="translate(70.7809, 13.5782)">
+<rect x="-0.0650" y="-3.6035" width="0.1300" height="2.8674" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:17:18">
+<g transform="translate(69.5417, 13.0282)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(67.9987, 13.5782)">
+<rect x="-0.0650" y="-4.1727" width="0.1300" height="2.8866" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:14:15">
+<g transform="translate(66.7595, 12.4782)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(64.9665, 13.5782)">
+<rect x="-0.0650" y="-0.8812" width="0.1300" height="2.3451" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:11:12">
+<g transform="translate(63.7273, 15.2282)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(59.6608, 17.4282)">
+<path transform="scale(0.0040, -0.0040)" d="M-7 375c8 4 17 7 25 7s16 -3 24 -7l-2 -183l106 20h3c10 0 18 -7 18 -17l7 -570c-8 -4 -17 -7 -25 -7s-16 3 -24 7l2 183l-106 -20h-3c-10 0 -18 7 -18 17zM131 112l-92 -17l-3 -207l92 17z" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:80:10:11">
-<g transform="translate(105.2165, 18.1880)">
+<g transform="translate(104.1039, 17.8714)">
 <g>
 <path transform="scale(0.0040, -0.0040)" d="M-43 140c0 14 58 159 151 159c22 0 36 -20 41 -45c22 26 51 45 81 45c23 0 38 -21 44 -46c22 27 51 46 80 46c33 0 59 -35 59 -69c0 -5 -1 -10 -2 -15l-35 -149c0 -2 -1 -4 -1 -5c0 -5 2 -8 7 -8c21 0 48 37 61 37c6 0 11 -4 11 -10c0 -11 -77 -87 -138 -87
 c-20 0 -32 13 -32 32c0 4 0 7 1 11l39 165c1 5 2 9 2 14c0 10 -4 18 -14 18c-16 0 -33 -16 -39 -32l-53 -183c-3 -10 -12 -18 -22 -18h-41c-10 0 -16 8 -13 18l52 183c2 6 3 11 3 16c0 9 -4 16 -13 16c-15 0 -34 -14 -41 -33l-62 -182c-3 -10 -14 -18 -24 -18h-41
@@ -272,307 +229,284 @@ c-1 -2 -1 -5 -1 -7c0 -37 57 -18 57 -42c0 -7 -4 -14 -13 -14c-3 0 -50 5 -116 5s-11
 </g>
 </a>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:80:4:5">
-<g transform="translate(105.9598, 6.4281)">
+<g transform="translate(104.8471, 6.4282)">
 <path transform="scale(0.0040, -0.0040)" d="M213 112c-45 0 -69 -34 -69 -88c0 -102 89 -136 134 -136s69 34 69 88c0 102 -89 136 -134 136zM245 136c144 0 246 -65 246 -136s-102 -136 -246 -136s-245 65 -245 136s101 136 245 136z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(100.0158, 6.9781)">
+<g transform="translate(97.7707, 6.9782)">
 <path transform="scale(0.0040, -0.0040)" d="M0 119c0 8 5 15 13 18l46 17v158c0 10 8 19 18 19s19 -9 19 -19v-145l83 31v158c0 10 9 19 19 19s18 -9 18 -19v-145l32 12c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -16 -13 -19l-46 -16v-160l32 11c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -15 -13 -18l-46 -17
 v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-18 9 -18 19v145l-32 -12c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60c0 8 5 16 13 19l46 16v160l-32 -11c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60zM179 95l-83 -30v-160l83 30v160z" fill="currentColor"/>
 </g>
+<g transform="translate(13.4106, 13.5782)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="8.4366 -0.2240 8.4366 0.2240 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
+<g transform="translate(79.7453, 15.5642)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="8.4366 -0.2240 8.4366 0.2240 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
+<g transform="translate(67.9337, 9.3922)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="8.6208 1.5480 8.6208 1.9960 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:7:8">
-<g transform="translate(83.9376, 17.5880)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0000" y1="0.7333" x2="20.1222" y2="0.0000"/>
+<g transform="translate(79.7453, 17.2714)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0000" y1="0.7333" x2="22.0975" y2="0.0000"/>
 </g>
-<g transform="translate(83.9376, 17.5880)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0000" y1="-0.7333" x2="20.1222" y2="-0.0000"/>
+<g transform="translate(79.7453, 17.2714)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0000" y1="-0.7333" x2="22.0975" y2="-0.0000"/>
 </g>
 </a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:53:54">
-<g transform="translate(49.8972, 9.8137)">
+<g transform="translate(55.8707, 13.3642)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="9.1208 -0.8960 9.1208 -0.4480 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
+<g transform="translate(33.7581, 14.8922)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="17.9743 2.7400 17.9743 3.1880 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
+<g transform="translate(33.7581, 15.7782)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="17.9743 2.7400 17.9743 3.1880 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
+<g transform="translate(33.7581, 16.6642)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="17.9743 2.7400 17.9743 3.1880 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
+<g transform="translate(24.5393, 12.4782)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="7.2656 -0.0100 7.2656 0.4380 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
+<g transform="translate(24.5393, 13.3642)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="7.2656 -0.0100 7.2656 0.4380 0.0400 0.2240 0.0400 -0.2240"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:23:24">
+<g transform="translate(41.6385, 20.1564)">
 <text font-family="serif" font-style="italic" font-size="1.7459" text-anchor="start" fill="currentColor">
-<tspan>3</tspan>
+<tspan>10</tspan>
 </text>
 </g>
 </a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:53:54">
-<g transform="translate(46.8180, 9.1781)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1600" stroke="currentColor" x1="7.5051" y1="-0.0000" x2="7.5051" y2="0.7700"/>
-</g>
-<g transform="translate(46.8180, 9.1781)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1600" stroke="currentColor" x1="-0.2200" y1="-0.0000" x2="-0.2200" y2="0.7700"/>
-</g>
-<g transform="translate(46.8180, 9.1781)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1600" stroke="currentColor" x1="7.5051" y1="-0.0000" x2="4.8059" y2="-0.0000"/>
-</g>
-<g transform="translate(46.8180, 9.1781)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1600" stroke="currentColor" x1="-0.2200" y1="-0.0000" x2="2.6792" y2="-0.0000"/>
-</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:23:24">
 </a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:31:32">
-<g transform="translate(40.3156, 18.2307)">
-<text font-family="serif" font-style="italic" font-size="1.7459" text-anchor="start" fill="currentColor">
-<tspan>3</tspan>
-</text>
-</g>
-</a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:31:32">
-<g transform="translate(37.8120, 17.1951)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1600" stroke="currentColor" x1="6.3521" y1="0.8285" x2="6.3521" y2="0.0585"/>
-</g>
-<g transform="translate(37.8120, 17.1951)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1600" stroke="currentColor" x1="-0.2182" y1="-0.0285" x2="-0.2182" y2="-0.7985"/>
-</g>
-<g transform="translate(37.8120, 17.1951)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1600" stroke="currentColor" x1="6.3521" y1="0.8285" x2="4.2206" y2="0.5505"/>
-</g>
-<g transform="translate(37.8120, 17.1951)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1600" stroke="currentColor" x1="-0.2182" y1="-0.0285" x2="2.1117" y2="0.2754"/>
-</g>
-</a>
-<g transform="translate(23.4267, 12.4781)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="5.9590 -0.0100 5.9590 0.4380 0.0400 0.2240 0.0400 -0.2240"/>
-</g>
-<g transform="translate(23.4267, 13.3641)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="5.9590 -0.0100 5.9590 0.4380 0.0400 0.2240 0.0400 -0.2240"/>
-</g>
-<g transform="translate(13.4106, 13.5781)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="7.6021 -0.2240 7.6021 0.2240 0.0400 0.2240 0.0400 -0.2240"/>
-</g>
-<g transform="translate(101.5958, 13.5381)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<g transform="translate(91.5797, 13.5381)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<g transform="translate(94.0837, 13.5381)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<g transform="translate(94.0187, 13.5781)">
-<rect x="-0.0650" y="-4.7639" width="0.1300" height="4.7639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(91.1891, 13.5782)">
+<rect x="-0.0650" y="-4.7639" width="0.1300" height="5.8639" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:17:18">
-<g transform="translate(93.9537, 8.6281)">
+<g transform="translate(91.1241, 8.6282)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(90.4037, 9.7281)">
+<g transform="translate(87.0459, 9.7282)">
 <path transform="scale(0.0040, -0.0040)" d="M-7 375c8 4 17 7 25 7s16 -3 24 -7l-2 -183l106 20h3c10 0 18 -7 18 -17l7 -570c-8 -4 -17 -7 -25 -7s-16 3 -24 7l2 183l-106 -20h-3c-10 0 -18 7 -18 17zM131 112l-92 -17l-3 -207l92 17z" fill="currentColor"/>
 </g>
-<g transform="translate(91.5147, 13.5781)">
-<rect x="-0.0650" y="-3.6639" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(88.1569, 13.5782)">
+<rect x="-0.0650" y="-3.6639" width="0.1300" height="5.6499" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:14:15">
-<g transform="translate(91.4497, 9.7281)">
+<g transform="translate(88.0919, 9.7282)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(89.0756, 16.2881)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<g transform="translate(89.0106, 13.5781)">
-<rect x="-0.0650" y="-0.9139" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:22:23">
-<g transform="translate(98.9618, 11.9281)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(101.5308, 13.5781)">
-<rect x="-0.0650" y="-6.4139" width="0.1300" height="6.4139" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:24:25">
-<g transform="translate(101.4658, 6.9781)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(99.0918, 15.7381)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
-</g>
-<g transform="translate(99.0268, 13.5781)">
-<rect x="-0.0650" y="-1.4639" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(85.3747, 13.5782)">
+<rect x="-0.0650" y="-0.9139" width="0.1300" height="2.8999" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:12:13">
-<g transform="translate(88.9456, 12.4781)">
+<g transform="translate(85.3097, 12.4782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(96.5877, 15.1881)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
+<g transform="translate(96.5035, 13.5782)">
+<rect x="-0.0650" y="-1.4639" width="0.1300" height="2.5639" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(96.5227, 13.5781)">
-<rect x="-0.0650" y="-2.0139" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(99.2857, 13.5782)">
+<rect x="-0.0650" y="-6.4139" width="0.1300" height="7.5139" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:24:25">
+<g transform="translate(99.2207, 6.9782)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:22:23">
+<g transform="translate(96.4385, 11.9282)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(93.7213, 13.5782)">
+<rect x="-0.0650" y="-2.0139" width="0.1300" height="3.1139" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:79:19:20">
-<g transform="translate(96.4577, 11.3781)">
+<g transform="translate(93.6563, 11.3782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(25.4480, 13.5781)">
-<rect x="-0.0650" y="-4.7639" width="0.1300" height="4.6220" ry="0.0400" fill="currentColor"/>
+<g transform="translate(29.7367, 13.5782)">
+<rect x="-0.0650" y="-3.6639" width="0.1300" height="3.6021" ry="0.0400" fill="currentColor"/>
 </g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:18:19">
-<g transform="translate(25.3830, 8.6281)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:19:20">
+<g transform="translate(29.6717, 9.7282)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:20:21">
-<g transform="translate(27.3393, 9.1781)">
+<g transform="translate(28.6257, 9.7282)">
+<path transform="scale(0.0040, -0.0040)" d="M-7 375c8 4 17 7 25 7s16 -3 24 -7l-2 -183l106 20h3c10 0 18 -7 18 -17l7 -570c-8 -4 -17 -7 -25 -7s-16 3 -24 7l2 183l-106 -20h-3c-10 0 -18 7 -18 17zM131 112l-92 -17l-3 -207l92 17z" fill="currentColor"/>
+</g>
+<g transform="translate(26.6475, 13.5782)">
+<rect x="-0.0650" y="-4.7639" width="0.1300" height="4.6116" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:17:18">
+<g transform="translate(26.5825, 8.6282)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(23.4917, 13.5781)">
-<rect x="-0.0650" y="-4.2139" width="0.1300" height="4.0022" ry="0.0400" fill="currentColor"/>
+<g transform="translate(24.6043, 13.5782)">
+<rect x="-0.0650" y="-4.2139" width="0.1300" height="4.0018" ry="0.0400" fill="currentColor"/>
 </g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:14:15">
-<g transform="translate(23.4267, 9.1781)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:13:14">
+<g transform="translate(24.5393, 9.1782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(20.9877, 13.5781)">
-<rect x="-0.0650" y="-4.7639" width="0.1300" height="4.7639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(33.8231, 13.5782)">
+<rect x="-0.0650" y="-2.5639" width="0.1300" height="5.6606" ry="0.0400" fill="currentColor"/>
 </g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:27:28">
-<g transform="translate(36.0078, 11.3781)">
+<g transform="translate(35.6829, 13.5782)">
+<rect x="-0.0650" y="-2.0139" width="0.1300" height="5.4166" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:41:42">
+<g transform="translate(35.6179, 11.3782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(31.2648, 13.5781)">
-<rect x="-0.0650" y="-2.5639" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:24:25">
-<g transform="translate(31.1998, 10.8281)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:37:38">
+<g transform="translate(33.7581, 10.8282)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:12:13">
-<g transform="translate(20.9227, 8.6281)">
+<g transform="translate(31.7799, 13.5782)">
+<rect x="-0.0650" y="-3.1139" width="0.1300" height="3.1120" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:21:22">
+<g transform="translate(31.7149, 10.2782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(29.3606, 13.5781)">
-<rect x="-0.0650" y="-3.1139" width="0.1300" height="3.1116" ry="0.0400" fill="currentColor"/>
+<g transform="translate(13.4756, 13.5782)">
+<rect x="-0.0650" y="-6.4139" width="0.1300" height="6.4139" ry="0.0400" fill="currentColor"/>
 </g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:22:23">
-<g transform="translate(29.2956, 10.2781)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:4:5">
+<g transform="translate(13.4106, 6.9782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(27.4043, 13.5781)">
-<rect x="-0.0650" y="-4.2139" width="0.1300" height="4.1418" ry="0.0400" fill="currentColor"/>
-</g>
 <g transform="translate(3.4371, 10.3034)">
 <text font-family="serif" font-size="1.7459" text-anchor="start" fill="currentColor">
 <tspan>46</tspan>
 </text>
 </g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:4:5">
-<g transform="translate(13.4106, 6.9781)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(13.4756, 13.5781)">
-<rect x="-0.0650" y="-6.4139" width="0.1300" height="6.4139" ry="0.0400" fill="currentColor"/>
-</g>
-<g transform="translate(10.1106, 13.5781)">
+<g transform="translate(10.1106, 13.5782)">
 <path transform="scale(0.0040, -0.0040)" d="M27 41l-1 -66v-11c0 -22 1 -44 4 -66c45 38 93 80 93 139c0 33 -14 67 -43 67c-31 0 -52 -30 -53 -63zM-15 -138l-12 595c8 5 18 8 27 8s19 -3 27 -8l-7 -345c25 21 58 34 91 34c52 0 89 -48 89 -102c0 -80 -86 -117 -147 -169c-15 -13 -24 -38 -45 -38
 c-13 0 -23 11 -23 25z" fill="currentColor"/>
 </g>
-<g transform="translate(6.4906, 14.6781)">
+<g transform="translate(6.4906, 14.6782)">
 <path transform="scale(0.0040, -0.0040)" d="M266 -635h-6c-108 0 -195 88 -195 197c0 58 53 103 112 103c54 0 95 -47 95 -103c0 -52 -43 -95 -95 -95c-11 0 -21 2 -31 6c26 -39 68 -65 117 -65h4zM461 -203c68 24 113 90 113 164c0 90 -66 179 -173 190c19 -89 48 -242 60 -354zM74 28c0 -145 141 -247 264 -247
 c1 0 47 0 82 6c-7 64 -29 203 -63 364c-79 -8 -124 -61 -124 -119c0 -44 25 -91 81 -123c5 -5 7 -10 7 -15c0 -11 -10 -22 -22 -22c-15 0 -126 62 -126 187c0 88 58 174 160 197c-14 58 -29 117 -46 175c-107 -121 -213 -243 -213 -403zM250 553c-29 96 -52 170 -52 346
 c0 115 55 224 149 292c6 5 14 5 20 0c68 -80 133 -245 133 -358c0 -143 -86 -255 -180 -364c21 -68 39 -138 56 -207c2 0 7 1 13 1c155 0 256 -128 256 -261c0 -113 -74 -212 -180 -246c3 -35 5 -70 5 -105c0 -19 -1 -39 -2 -58c-7 -119 -88 -225 -202 -228l1 43
 c93 2 153 92 159 191c1 18 2 37 2 55c0 31 -1 61 -4 92c-5 -1 -44 -8 -89 -8c-193 0 -333 180 -333 374c0 177 131 306 248 441zM428 916c0 34 1 66 -20 129c-99 -48 -162 -149 -162 -259c0 -52 12 -115 36 -194c80 97 146 198 146 324z" fill="currentColor"/>
 </g>
-<g transform="translate(-0.5804, 14.3983)">
+<g transform="translate(-0.5804, 14.3984)">
 <text font-family="serif" font-size="2.2000" text-anchor="start" fill="currentColor">
 <tspan>SVln.</tspan>
 </text>
 </g>
-<g transform="translate(18.4836, 13.5781)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:9:10">
+<g transform="translate(18.9749, 8.0782)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(21.8221, 13.5782)">
+<rect x="-0.0650" y="-4.7639" width="0.1300" height="4.7639" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:11:12">
+<g transform="translate(21.7571, 8.6282)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(19.0399, 13.5782)">
 <rect x="-0.0650" y="-5.3139" width="0.1300" height="5.3139" ry="0.0400" fill="currentColor"/>
 </g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:10:11">
-<g transform="translate(18.4186, 8.0781)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(15.9796, 13.5781)">
+<g transform="translate(16.2578, 13.5782)">
 <rect x="-0.0650" y="-5.8639" width="0.1300" height="5.8639" ry="0.0400" fill="currentColor"/>
 </g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:8:9">
-<g transform="translate(15.9146, 7.5281)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:7:8">
+<g transform="translate(16.1928, 7.5282)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:48:49">
-<g transform="translate(43.8160, 13.0281)">
+<g transform="translate(46.1280, 13.5782)">
+<rect x="-0.0650" y="0.7361" width="0.1300" height="4.3852" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(51.7074, 13.5782)">
+<rect x="-0.0650" y="2.3861" width="0.1300" height="3.6532" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:49:50">
+<g transform="translate(44.2032, 13.5782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(37.8770, 13.5781)">
-<rect x="-0.0650" y="-1.4639" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(44.2682, 13.5782)">
+<rect x="-0.0650" y="0.1861" width="0.1300" height="4.6292" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(54.0381, 13.5781)">
-<rect x="-0.0650" y="-2.7500" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:46:47">
-<g transform="translate(40.8140, 12.4781)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:57:58">
+<g transform="translate(51.6424, 15.7782)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(40.8790, 13.5781)">
-<rect x="-0.0650" y="-0.9139" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:69:70">
-<g transform="translate(52.7989, 14.6781)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(43.8810, 13.5781)">
-<rect x="-0.0650" y="-0.3639" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<g transform="translate(51.0361, 13.5781)">
-<rect x="-0.0650" y="-3.3000" width="0.1300" height="3.6639" ry="0.0400" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:67:68">
-<g transform="translate(49.7969, 14.1281)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:65:66">
-<g transform="translate(46.8180, 13.5781)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
-</g>
-</a>
-<g transform="translate(46.8830, 13.5781)">
-<rect x="-0.0650" y="0.1861" width="0.1300" height="3.4806" ry="0.0400" fill="currentColor"/>
-</g>
-<g transform="translate(45.7720, 13.5781)">
+<g transform="translate(43.1572, 13.5782)">
 <path transform="scale(0.0040, -0.0040)" d="M-7 375c8 4 17 7 25 7s16 -3 24 -7l-2 -183l106 20h3c10 0 18 -7 18 -17l7 -570c-8 -4 -17 -7 -25 -7s-16 3 -24 7l2 183l-106 -20h-3c-10 0 -18 7 -18 17zM131 112l-92 -17l-3 -207l92 17z" fill="currentColor"/>
 </g>
-<g transform="translate(57.1051, 9.7681)">
-<path transform="scale(0.0040, -0.0040)" d="M207 -1127c0 -69 -29 -187 -61 -187c-13 0 -26 11 -23 27c26 50 42 104 42 160c0 93 -94 180 -165 240v-113h-16v1000h16c0 -177 191 -297 191 -474c0 -31 -7 -62 -19 -90c17 -35 29 -72 29 -113c0 -39 -10 -77 -28 -112c17 -35 28 -72 28 -113c0 -33 -13 -65 -34 -91
-c24 -41 40 -85 40 -134zM0 -213v-13c0 -111 85 -195 144 -287c3 13 5 26 5 39c0 95 -85 191 -149 261zM0 -438v-13c0 -113 87 -197 146 -291c8 21 13 43 13 65c0 91 -91 178 -159 239zM0 -662v-13c0 -109 82 -191 143 -280c10 16 16 34 16 53c0 91 -91 179 -159 240z" fill="currentColor"/>
-</g>
-<g transform="translate(36.0728, 13.5781)">
-<rect x="-0.0650" y="-2.0139" width="0.1300" height="5.3139" ry="0.0400" fill="currentColor"/>
-</g>
-<g transform="translate(57.0401, 13.5781)">
-<rect x="-0.0650" y="-3.8500" width="0.1300" height="5.3139" ry="0.0400" fill="currentColor"/>
-</g>
-<g transform="translate(36.1378, 16.8381)">
-<path transform="scale(0.0040, -0.0040)" d="M-16 0v1000h16v-125c97 23 224 73 224 165c0 35 -7 58 -7 64c0 14 12 23 24 23c7 0 14 -4 19 -12c4 -25 7 -50 7 -75c0 -30 -9 -55 -23 -78c11 -36 17 -73 17 -110c0 -31 -8 -59 -22 -84c11 -35 17 -72 17 -109c0 -36 -10 -69 -27 -98c7 -35 12 -70 12 -105
-c0 -181 -241 -271 -241 -452v-4h-16zM0 204c86 60 199 149 199 252c0 19 -2 37 -5 55c-76 -91 -194 -163 -194 -286v-21zM0 425c92 51 214 131 214 234c0 21 -3 42 -8 63c-77 -87 -206 -150 -206 -272v-25zM0 650c95 38 219 104 219 202c0 23 -3 46 -9 68
-c-78 -77 -210 -128 -210 -245v-25z" fill="currentColor"/>
-</g>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:43:44">
-<g transform="translate(37.8120, 11.9281)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:51:52">
+<g transform="translate(46.0630, 14.1282)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:74:75">
-<g transform="translate(55.8009, 15.2281)">
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:53:54">
+<g transform="translate(47.9228, 14.6782)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(49.8476, 13.5782)">
+<rect x="-0.0650" y="1.8361" width="0.1300" height="3.8972" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(47.9878, 13.5782)">
+<rect x="-0.0650" y="1.2861" width="0.1300" height="4.1412" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:55:56">
+<g transform="translate(49.7826, 15.2282)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:43:44">
+<g transform="translate(37.4777, 11.9282)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(37.5427, 13.5782)">
+<rect x="-0.0650" y="-1.4639" width="0.1300" height="5.1726" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(55.9357, 13.5782)">
+<rect x="-0.0650" y="-0.2188" width="0.1300" height="2.7827" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:45:46">
+<g transform="translate(39.3376, 12.4782)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(39.4026, 13.5782)">
+<rect x="-0.0650" y="-0.9139" width="0.1300" height="4.9286" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:78:4:5">
+<g transform="translate(54.6965, 16.3282)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+</a>
+<g transform="translate(41.2624, 13.5782)">
+<rect x="-0.0650" y="-0.3639" width="0.1300" height="4.6846" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:77:47:48">
+<g transform="translate(41.1974, 13.0282)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
@@ -595,7 +529,7 @@ c-78 -77 -210 -128 -210 -245v-25z" fill="currentColor"/>
 <rect x="0.0000" y="21.3951" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(69.6095, 39.7189)">
-<rect x="0.0000" y="10.7600" width="0.1900" height="6.1851" ry="0.0000" fill="currentColor"/>
+<rect x="0.0000" y="10.7601" width="0.1900" height="6.1850" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(51.1328, 69.4128)">
 <rect x="0.0000" y="-2.2500" width="0.1900" height="4.5000" ry="0.0000" fill="currentColor"/>
@@ -640,7 +574,7 @@ c-78 -77 -210 -128 -210 -245v-25z" fill="currentColor"/>
 <rect x="0.0000" y="21.3951" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(113.6210, 39.7189)">
-<rect x="0.0000" y="10.7600" width="0.1900" height="6.1851" ry="0.0000" fill="currentColor"/>
+<rect x="0.0000" y="10.7601" width="0.1900" height="6.1850" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(51.1328, 39.7189)">
 <rect x="0.0000" y="42.4927" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
@@ -652,7 +586,7 @@ c-78 -77 -210 -128 -210 -245v-25z" fill="currentColor"/>
 <rect x="0.0000" y="21.3951" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(51.1328, 39.7189)">
-<rect x="0.0000" y="10.7600" width="0.1900" height="6.1851" ry="0.0000" fill="currentColor"/>
+<rect x="0.0000" y="10.7601" width="0.1900" height="6.1850" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(69.6095, 58.8640)">
 <rect x="0.0000" y="-2.2500" width="0.1900" height="4.5000" ry="0.0000" fill="currentColor"/>
@@ -679,7 +613,7 @@ c-78 -77 -210 -128 -210 -245v-25z" fill="currentColor"/>
 <rect x="0.0000" y="21.3951" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(33.6251, 39.7189)">
-<rect x="0.0000" y="10.7600" width="0.1900" height="6.1851" ry="0.0000" fill="currentColor"/>
+<rect x="0.0000" y="10.7601" width="0.1900" height="6.1850" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(94.2801, 79.9617)">
 <rect x="0.0000" y="-2.2500" width="0.1900" height="4.5000" ry="0.0000" fill="currentColor"/>
@@ -697,7 +631,7 @@ c-78 -77 -210 -128 -210 -245v-25z" fill="currentColor"/>
 <rect x="0.0000" y="21.3951" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(81.0272, 39.7189)">
-<rect x="0.0000" y="10.7600" width="0.1900" height="6.1851" ry="0.0000" fill="currentColor"/>
+<rect x="0.0000" y="10.7601" width="0.1900" height="6.1850" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(33.6251, 90.5105)">
 <rect x="0.0000" y="-2.2500" width="0.1900" height="4.4500" ry="0.0000" fill="currentColor"/>
@@ -724,7 +658,7 @@ c-78 -77 -210 -128 -210 -245v-25z" fill="currentColor"/>
 <rect x="0.0000" y="21.3951" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(94.2801, 39.7189)">
-<rect x="0.0000" y="10.7600" width="0.1900" height="6.1851" ry="0.0000" fill="currentColor"/>
+<rect x="0.0000" y="10.7601" width="0.1900" height="6.1850" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(33.6251, 69.4128)">
 <rect x="0.0000" y="-2.2500" width="0.1900" height="4.5000" ry="0.0000" fill="currentColor"/>
@@ -860,7 +794,7 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 <g transform="translate(62.3637, 69.4128)">
 <rect x="-0.0650" y="-3.0410" width="0.1300" height="3.5910" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(81.1222, 44.9542)">
+<g transform="translate(81.1222, 44.9543)">
 <text font-family="serif" font-size="1.7459" text-anchor="start" fill="currentColor">
 <tspan>5</tspan>
 </text>
@@ -982,7 +916,7 @@ l-284 -330h167v131c0 34 34 27 68 72c22 30 23 56 36 56c6 0 13 -5 13 -14v-245h72c1
 <path transform="scale(0.0040, -0.0040)" d="M196 117h117c0 -48 27 -94 72 -94c8 0 12 -5 12 -11s-4 -12 -12 -12c-44 0 -87 13 -131 13s-87 -13 -131 -13c-8 0 -12 6 -12 12s4 11 12 11c45 0 73 46 73 94zM-2 148c0 12 140 143 140 336c0 10 7 19 16 16c23 -7 47 -13 71 -13s48 6 71 13c14 4 23 -9 17 -16
 l-284 -330h167v131c0 34 34 27 68 72c22 30 23 56 36 56c6 0 13 -5 13 -14v-245h72c10 0 15 -7 15 -14s-5 -15 -15 -15h-72v-8h-117v8h-167c-23 0 -31 14 -31 23z" fill="currentColor"/>
 </g>
-<g transform="translate(70.5495, 60.8801)">
+<g transform="translate(70.5495, 60.8800)">
 <path transform="scale(0.0040, -0.0040)" d="M196 117h117c0 -48 27 -94 72 -94c8 0 12 -5 12 -11s-4 -12 -12 -12c-44 0 -87 13 -131 13s-87 -13 -131 -13c-8 0 -12 6 -12 12s4 11 12 11c45 0 73 46 73 94zM-2 148c0 12 140 143 140 336c0 10 7 19 16 16c23 -7 47 -13 71 -13s48 6 71 13c14 4 23 -9 17 -16
 l-284 -330h167v131c0 34 34 27 68 72c22 30 23 56 36 56c6 0 13 -5 13 -14v-245h72c10 0 15 -7 15 -14s-5 -15 -15 -15h-72v-8h-117v8h-167c-23 0 -31 14 -31 23z" fill="currentColor"/>
 </g>
@@ -1085,12 +1019,12 @@ l-284 -330h167v131c0 34 34 27 68 72c22 30 23 56 36 56c6 0 13 -5 13 -14v-245h72c1
 </a>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:38:7:8">
 <g transform="translate(95.3087, 48.2290)">
-<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.5818 2.7450C1.8169 4.2596 5.6386 4.8860 7.2926 3.8450L7.2926 3.8450C5.6580 4.7676 1.8363 4.1412 0.5818 2.7450z"/>
+<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.5818 3.2950C1.8169 3.6233 4.4360 4.2174 7.2926 4.3950L7.2926 4.3950C4.4554 4.0990 1.8363 3.5049 0.5818 3.2950z"/>
 </g>
 </a>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:38:23:24">
 <g transform="translate(104.5899, 48.2290)">
-<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.4138 1.2600C0.9871 3.2874 4.7869 5.7780 6.8746 5.4950L6.8746 5.4950C4.8526 5.6777 1.0529 3.1870 0.4138 1.2600z"/>
+<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.4138 1.2600C0.9871 2.5794 3.8627 4.6730 6.8746 5.4950L6.8746 5.4950C3.9285 4.5727 1.0529 2.4791 0.4138 1.2600z"/>
 </g>
 </a>
 <g transform="translate(96.4830, 45.8150)">
@@ -1151,7 +1085,7 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(94.3751, 44.9542)">
+<g transform="translate(94.3751, 44.9543)">
 <text font-family="serif" font-size="1.7459" text-anchor="start" fill="currentColor">
 <tspan>6</tspan>
 </text>
@@ -1331,7 +1265,7 @@ c93 2 153 92 159 191c1 18 2 37 2 55c0 31 -1 61 -4 92c-5 -1 -44 -8 -89 -8c-193 0 
 <path transform="scale(0.0040, -0.0040)" d="M196 117h117c0 -48 27 -94 72 -94c8 0 12 -5 12 -11s-4 -12 -12 -12c-44 0 -87 13 -131 13s-87 -13 -131 -13c-8 0 -12 6 -12 12s4 11 12 11c45 0 73 46 73 94zM-2 148c0 12 140 143 140 336c0 10 7 19 16 16c23 -7 47 -13 71 -13s48 6 71 13c14 4 23 -9 17 -16
 l-284 -330h167v131c0 34 34 27 68 72c22 30 23 56 36 56c6 0 13 -5 13 -14v-245h72c10 0 15 -7 15 -14s-5 -15 -15 -15h-72v-8h-117v8h-167c-23 0 -31 14 -31 23z" fill="currentColor"/>
 </g>
-<g transform="translate(17.7511, 60.8801)">
+<g transform="translate(17.7511, 60.8800)">
 <path transform="scale(0.0040, -0.0040)" d="M196 117h117c0 -48 27 -94 72 -94c8 0 12 -5 12 -11s-4 -12 -12 -12c-44 0 -87 13 -131 13s-87 -13 -131 -13c-8 0 -12 6 -12 12s4 11 12 11c45 0 73 46 73 94zM-2 148c0 12 140 143 140 336c0 10 7 19 16 16c23 -7 47 -13 71 -13s48 6 71 13c14 4 23 -9 17 -16
 l-284 -330h167v131c0 34 34 27 68 72c22 30 23 56 36 56c6 0 13 -5 13 -14v-245h72c10 0 15 -7 15 -14s-5 -15 -15 -15h-72v-8h-117v8h-167c-23 0 -31 14 -31 23z" fill="currentColor"/>
 </g>
@@ -1416,7 +1350,7 @@ c202 118 412 265 412 493c0 120 -63 235 -171 235c-74 0 -129 -54 -154 -126c11 5 22
 <tspan>Violoncellos</tspan>
 </text>
 </g>
-<g transform="translate(4.5380, 49.0491)">
+<g transform="translate(4.5380, 49.0492)">
 <text font-family="serif" font-size="2.2000" text-anchor="start" fill="currentColor">
 <tspan>Violin</tspan>
 </text>
@@ -1452,7 +1386,7 @@ l-284 -330h167v131c0 34 34 27 68 72c22 30 23 56 36 56c6 0 13 -5 13 -14v-245h72c1
 </g>
 </a>
 <g transform="translate(11.3211, 69.3697)">
-<rect x="0.0000" y="-23.3908" width="0.1600" height="46.7815" ry="0.0500" fill="currentColor"/>
+<rect x="0.0000" y="-23.3907" width="0.1600" height="46.7815" ry="0.0500" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Soundtrack/Schindlers_List/Schindlers_List_%5bStrings%5d.ly:218:4:5">
 <g transform="translate(103.2955, 77.7617)">
@@ -1522,7 +1456,7 @@ c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(51.2278, 44.9542)">
+<g transform="translate(51.2278, 44.9543)">
 <text font-family="serif" font-size="1.7459" text-anchor="start" fill="currentColor">
 <tspan>3</tspan>
 </text>
@@ -1700,17 +1634,17 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 <g transform="translate(113.6210, 137.9335)">
 <rect x="0.0000" y="-2.2500" width="0.1900" height="4.5000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(49.8753, 112.2653)">
+<g transform="translate(49.8753, 112.2652)">
 <rect x="0.0000" y="38.4671" width="0.1900" height="6.5000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(49.8753, 112.2653)">
-<rect x="0.0000" y="27.9182" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(49.8753, 112.2652)">
+<rect x="0.0000" y="27.9183" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(49.8753, 112.2653)">
-<rect x="0.0000" y="17.3694" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(49.8753, 112.2652)">
+<rect x="0.0000" y="17.3695" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(49.8753, 112.2653)">
-<rect x="0.0000" y="6.8206" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(49.8753, 112.2652)">
+<rect x="0.0000" y="6.8207" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(113.6210, 127.3847)">
 <rect x="0.0000" y="-2.2500" width="0.1900" height="4.5000" ry="0.0000" fill="currentColor"/>
@@ -1757,17 +1691,17 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 <g transform="translate(72.5176, 137.9335)">
 <rect x="0.0000" y="-2.2500" width="0.1900" height="4.5000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(72.5176, 112.2653)">
+<g transform="translate(72.5176, 112.2652)">
 <rect x="0.0000" y="38.4671" width="0.1900" height="6.5000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(72.5176, 112.2653)">
-<rect x="0.0000" y="27.9182" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(72.5176, 112.2652)">
+<rect x="0.0000" y="27.9183" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(72.5176, 112.2653)">
-<rect x="0.0000" y="17.3694" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(72.5176, 112.2652)">
+<rect x="0.0000" y="17.3695" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(72.5176, 112.2653)">
-<rect x="0.0000" y="6.8206" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(72.5176, 112.2652)">
+<rect x="0.0000" y="6.8207" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(28.1274, 116.8359)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4500" ry="0.0000" fill="currentColor"/>
@@ -1793,17 +1727,17 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 <g transform="translate(49.8753, 116.8359)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4500" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(94.2656, 112.2653)">
+<g transform="translate(94.2656, 112.2652)">
 <rect x="0.0000" y="38.4671" width="0.1900" height="6.5000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(94.2656, 112.2653)">
-<rect x="0.0000" y="27.9182" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(94.2656, 112.2652)">
+<rect x="0.0000" y="27.9183" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(94.2656, 112.2653)">
-<rect x="0.0000" y="17.3694" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(94.2656, 112.2652)">
+<rect x="0.0000" y="17.3695" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(94.2656, 112.2653)">
-<rect x="0.0000" y="6.8206" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(94.2656, 112.2652)">
+<rect x="0.0000" y="6.8207" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(5.6906, 155.0323)">
 <rect x="103.7020" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
@@ -1901,17 +1835,17 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 <g transform="translate(5.6906, 121.2359)">
 <rect x="8.8186" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(28.1274, 112.2653)">
+<g transform="translate(28.1274, 112.2652)">
 <rect x="0.0000" y="38.4671" width="0.1900" height="6.5000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(28.1274, 112.2653)">
-<rect x="0.0000" y="27.9182" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(28.1274, 112.2652)">
+<rect x="0.0000" y="27.9183" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(28.1274, 112.2653)">
-<rect x="0.0000" y="17.3694" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(28.1274, 112.2652)">
+<rect x="0.0000" y="17.3695" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(28.1274, 112.2653)">
-<rect x="0.0000" y="6.8206" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(28.1274, 112.2652)">
+<rect x="0.0000" y="6.8207" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(5.6906, 150.6823)">
 <line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
@@ -1928,17 +1862,17 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 <g transform="translate(5.6906, 146.2823)">
 <line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
 </g>
-<g transform="translate(113.6210, 112.2653)">
+<g transform="translate(113.6210, 112.2652)">
 <rect x="0.0000" y="38.4671" width="0.1900" height="6.5000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(113.6210, 112.2653)">
-<rect x="0.0000" y="27.9182" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(113.6210, 112.2652)">
+<rect x="0.0000" y="27.9183" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(113.6210, 112.2653)">
-<rect x="0.0000" y="17.3694" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(113.6210, 112.2652)">
+<rect x="0.0000" y="17.3695" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(113.6210, 112.2653)">
-<rect x="0.0000" y="6.8206" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
+<g transform="translate(113.6210, 112.2652)">
+<rect x="0.0000" y="6.8207" width="0.1900" height="6.0988" ry="0.0000" fill="currentColor"/>
 </g>
 <g transform="translate(5.6906, 151.7823)">
 <rect x="72.7191" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
@@ -2114,7 +2048,7 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(72.6126, 113.5612)">
+<g transform="translate(72.6126, 113.5611)">
 <text font-family="serif" font-size="1.7459" text-anchor="start" fill="currentColor">
 <tspan>10</tspan>
 </text>
@@ -2380,7 +2314,7 @@ c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42
 <path transform="scale(0.0040, -0.0040)" d="M365 0h-355c-6 0 -10 4 -10 10v136c0 6 4 10 10 10h355c6 0 10 -4 10 -10v-136c0 -6 -4 -10 -10 -10z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(28.2224, 113.5612)">
+<g transform="translate(28.2224, 113.5611)">
 <text font-family="serif" font-size="1.7459" text-anchor="start" fill="currentColor">
 <tspan>8</tspan>
 </text>
@@ -2639,7 +2573,7 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 c25 17 88 50 188 50z" fill="currentColor"/>
 </g>
 </a>
-<g transform="translate(49.9703, 113.5612)">
+<g transform="translate(49.9703, 113.5611)">
 <text font-family="serif" font-size="1.7459" text-anchor="start" fill="currentColor">
 <tspan>9</tspan>
 </text>
