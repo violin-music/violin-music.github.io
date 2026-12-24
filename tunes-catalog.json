@@ -314,6 +314,11 @@
           "key_variant": "G"
         },
         {
+          "filename": "Let-It-Snow_Lead-Sheet_(Eb).ly",
+          "stem": "Let-It-Snow_Lead-Sheet_(Eb)",
+          "key_variant": "Eb"
+        },
+        {
           "filename": "Let-It-Snow_(F).ly",
           "stem": "Let-It-Snow_(F)",
           "key_variant": "F"
@@ -7404,6 +7409,10 @@
         {
           "filename": "Licks-from-Tchavolo- Schmitt.ly",
           "stem": "Licks-from-Tchavolo- Schmitt"
+        },
+        {
+          "filename": "Licks-from-Tchavolo- Schmitt_LilyJAZZ.ly",
+          "stem": "Licks-from-Tchavolo- Schmitt_LilyJAZZ"
         }
       ],
       "svg_files": [
@@ -7437,6 +7446,11 @@
       "tune_folder": "Minor-Swing",
       "variants": [
         {
+          "filename": "Minor-Swing_[Christiaan van Hemert]_Improviso.ly",
+          "stem": "Minor-Swing_[Christiaan van Hemert]_Improviso",
+          "arrangement": "Christiaan van Hemert"
+        },
+        {
           "filename": "Minor-Swing_[Christiaan van Hemert].ly",
           "stem": "Minor-Swing_[Christiaan van Hemert]",
           "arrangement": "Christiaan van Hemert"
@@ -7449,11 +7463,15 @@
         "Minor-Swing_[Christiaan van Hemert]-2.svg",
         "Minor-Swing_[Christiaan van Hemert]_page_2.svg",
         "Minor-Swing_[Christiaan van Hemert]-3.svg",
-        "Minor-Swing_[Christiaan van Hemert]_page_3.svg"
+        "Minor-Swing_[Christiaan van Hemert]_page_3.svg",
+        "Minor-Swing_[Christiaan van Hemert]_Improviso-1.svg",
+        "Minor-Swing_[Christiaan van Hemert]_Improviso-2.svg",
+        "Minor-Swing_[Christiaan van Hemert]_Improviso-3.svg"
       ],
       "midi_files": [
         "Minor-Swing-van-Hemert.midi",
-        "Minor-Swing_[Christiaan van Hemert].midi"
+        "Minor-Swing_[Christiaan van Hemert].midi",
+        "Minor-Swing_[Christiaan van Hemert]_Improviso.midi"
       ],
       "svg": "tunes/Gypsy-Jazz/Minor-Swing-van-Hemert_page_1.svg",
       "midi": "tunes/Gypsy-Jazz/Minor-Swing-van-Hemert.midi"
@@ -7531,7 +7549,7 @@
     },
     {
       "title": "Rythmes Gitans",
-      "composer": "Traditional",
+      "composer": "Jo Privat & René Maurin",
       "country": "France",
       "country_flag": "🇫🇷",
       "genre": "Gypsy-Jazz",
@@ -7556,6 +7574,14 @@
         {
           "filename": "Practice-Gypsy-Rythmes-Gitans.ly",
           "stem": "Practice-Gypsy-Rythmes-Gitans"
+        },
+        {
+          "filename": "Rythmes-Gitans_LilyJAZZ.ly",
+          "stem": "Rythmes-Gitans_LilyJAZZ"
+        },
+        {
+          "filename": "Rythmes-Gitans_Daisy_LilyJAZZ.ly",
+          "stem": "Rythmes-Gitans_Daisy_LilyJAZZ"
         },
         {
           "filename": "Rythmes-Gitans_Daisy.ly",
