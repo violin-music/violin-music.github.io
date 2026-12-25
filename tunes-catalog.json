@@ -1888,13 +1888,28 @@
       "tune_folder": "Mendelssohn_Midsummer-Nights-Dream",
       "variants": [
         {
+          "filename": "Mendelssohn_Midsummer-Nights-Dream_Scherzo.ly",
+          "stem": "Mendelssohn_Midsummer-Nights-Dream_Scherzo"
+        },
+        {
+          "filename": "Mendelssohn_Midsummer-Nights-Dream_Scherzo_[ZenViolin].ly",
+          "stem": "Mendelssohn_Midsummer-Nights-Dream_Scherzo_[ZenViolin]",
+          "arrangement": "ZenViolin"
+        },
+        {
           "filename": "Mendelssohn_Midsummer-Nights-Dream.ly",
           "stem": "Mendelssohn_Midsummer-Nights-Dream"
         }
       ],
       "svg_files": [
         "Mendelssohn_Midsummer-Nights-Dream-1.svg",
-        "Mendelssohn_Midsummer-Nights-Dream-2.svg"
+        "Mendelssohn_Midsummer-Nights-Dream-2.svg",
+        "Mendelssohn_Midsummer-Nights-Dream_Scherzo-1.svg",
+        "Mendelssohn_Midsummer-Nights-Dream_Scherzo-2.svg",
+        "Mendelssohn_Midsummer-Nights-Dream_Scherzo-3.svg",
+        "Mendelssohn_Midsummer-Nights-Dream_Scherzo_[ZenViolin]-1.svg",
+        "Mendelssohn_Midsummer-Nights-Dream_Scherzo_[ZenViolin]-2.svg",
+        "Mendelssohn_Midsummer-Nights-Dream_Scherzo_[ZenViolin]-3.svg"
       ],
       "midi_files": [],
       "svg": "tunes/Classical/Mendelssohn_Midsummer-Nights-Dream-1.svg"
@@ -2484,6 +2499,9 @@
       "svg_files": [
         "Ravel_Ma-Mere-l-Oye_4-1.svg",
         "Ravel_Ma-Mere-l-Oye_4-2.svg",
+        "Ravel_Ma-Mere-l-Oye_4-5.svg",
+        "Ravel_Ma-Mere-l-Oye_4-6.svg",
+        "Ravel_Ma-Mere-l-Oye_4-7.svg",
         "Ravel_Ma-Mere-l-Oye_5-1.svg",
         "Ravel_Ma-Mere-l-Oye_5-2.svg"
       ],
