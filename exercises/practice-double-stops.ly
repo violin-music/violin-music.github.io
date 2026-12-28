@@ -3,7 +3,7 @@
 \header {
   title = "Practice Double Stops"
   subtitle = "https://youtube.com/shorts/QYJfU_ZCEq0"
-  composer = "Marc Mouries"
+  composer = "Marc Mouriès"
   genre = "Exercise"
 }
 

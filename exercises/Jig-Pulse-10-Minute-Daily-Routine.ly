@@ -4,7 +4,7 @@
 \header {
   title = "Jig Rhythm: 10-Minute Daily Routine"
   subtitle = ""
-    composer = "Marc Mouries"
+    composer = "Marc Mouriès"
   genre = "Exercise"
 }
 

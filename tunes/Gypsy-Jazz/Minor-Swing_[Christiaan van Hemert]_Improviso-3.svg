@@ -4,506 +4,580 @@
 tspan { white-space: pre; }
 ]]>
 </style>
-<g transform="translate(112.4111, 4.4782)">
-<text font-family="serif" font-size="2.2000" text-anchor="start" fill="currentColor">
+<g transform="translate(109.3610, 7.6816)">
+<text font-family="Thickmarker" font-size="2.2000" text-anchor="start" fill="currentColor">
 <tspan>3</tspan>
 </text>
 </g>
-<g transform="translate(5.6906, 12.2799)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 15.9121)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(5.6906, 11.1799)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 14.8121)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(5.6906, 10.0799)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 13.7121)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(5.6906, 8.9799)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 12.6121)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(5.6906, 7.8799)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 11.5121)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(5.6906, 13.3799)">
-<rect x="35.5404" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(8.5358, 17.0121)">
+<rect x="97.4904" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 13.3799)">
-<rect x="31.6993" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(8.5358, 17.0121)">
+<rect x="93.2918" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 14.4799)">
-<rect x="31.6993" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
-</g>
-<g transform="translate(5.6906, 13.3799)">
-<rect x="27.6993" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
-</g>
-<g transform="translate(5.6906, 14.4799)">
-<rect x="27.8503" y="-0.1050" width="1.8053" height="0.2100" ry="0.1050" fill="currentColor"/>
-</g>
-<g transform="translate(5.6906, 13.3799)">
-<rect x="11.6021" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
-</g>
-<g transform="translate(5.6906, 13.3799)">
-<rect x="5.4739" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
-</g>
-<g transform="translate(5.6906, 14.4799)">
-<rect x="5.4739" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
-</g>
-<g transform="translate(62.2999, 10.0799)">
+<g transform="translate(62.8236, 13.7121)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(84.4538, 10.0799)">
+<g transform="translate(78.8253, 13.7121)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(113.6210, 10.0799)">
+<g transform="translate(110.7757, 13.7121)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(32.2183, 10.0799)">
+<g transform="translate(41.8716, 13.7121)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(77.3436, 10.0799)">
-<rect x="-0.0875" y="-3.3000" width="0.1750" height="3.5910" ry="0.0400" fill="currentColor"/>
+<g transform="translate(81.7047, 13.7121)">
+<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(90.7370, 11.5521)">
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:172:7:8">
+<g transform="translate(89.5330, 15.3621)">
+</g>
+</a>
+<g transform="translate(90.6495, 13.7121)">
+<rect x="-0.0875" y="-2.2000" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(94.7606, 12.8371)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="12.7306 0.4150 12.7306 0.8850 0.0400 0.2350 0.0400 -0.2350"/>
+</g>
+<g transform="translate(82.3082, 15.3621)">
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:172:2:3">
+<g transform="translate(80.5882, 15.9121)">
+</g>
+</a>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:172:16:17">
+<g transform="translate(106.3272, 17.5621)">
+</g>
+</a>
+<g transform="translate(107.4437, 13.7121)">
+<rect x="-0.0875" y="-0.2295" width="0.1750" height="3.9595" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:172:5:6">
+<g transform="translate(80.5882, 13.7121)">
+<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.5763 3.2747C3.3204 5.4552 23.3152 6.7369 26.3153 4.9247L26.3153 4.9247C23.3280 6.5373 3.3332 5.2556 0.5763 3.2747z"/>
+</g>
+</a>
+<g transform="translate(99.0466, 13.7121)">
+<rect x="-0.0875" y="-0.6568" width="0.1750" height="3.2868" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:172:10:11">
+<g transform="translate(93.7316, 15.9121)">
+</g>
+</a>
+<g transform="translate(94.8481, 13.7121)">
+<rect x="-0.0875" y="-0.8705" width="0.1750" height="2.9505" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:172:12:13">
+<g transform="translate(97.9301, 16.4621)">
+</g>
+</a>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:172:14:15">
+<g transform="translate(102.1287, 17.0121)">
+</g>
+</a>
+<g transform="translate(103.2452, 13.7121)">
+<rect x="-0.0875" y="-0.4432" width="0.1750" height="3.6232" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(19.7359, 14.8121)">
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:169:5:6">
+<g transform="translate(21.5775, 14.8121)">
+</g>
+</a>
+<g transform="translate(22.6940, 13.7121)">
+<rect x="-0.0875" y="-2.7500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(22.7815, 11.0021)">
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:169:9:10">
+<g transform="translate(25.9063, 13.7121)">
+</g>
+</a>
+<g transform="translate(27.6263, 13.1621)">
+</g>
+<g transform="translate(25.9938, 13.7121)">
+<rect x="-0.0875" y="0.0930" width="0.1750" height="3.5737" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(9.3348, 14.8121)">
+</g>
+<g transform="translate(5.6678, 10.3818)">
+<text font-family="Thickmarker" font-size="1.7459" text-anchor="start" fill="currentColor">
+<tspan>77</tspan>
+</text>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:169:2:3">
+<g transform="translate(14.3358, 15.9121)">
+</g>
+</a>
+<g transform="translate(15.4523, 13.7121)">
+<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:169:13:14">
+<g transform="translate(34.8511, 13.1621)">
+</g>
+</a>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:170:5:6">
+<g transform="translate(50.8277, 13.7121)">
+</g>
+</a>
+<g transform="translate(52.6042, 13.1621)">
+</g>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:171:2:3">
+<g transform="translate(65.5865, 12.6121)">
+</g>
+</a>
+<a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:170:2:3">
+<g transform="translate(43.6346, 14.2621)">
+</g>
+</a>
+<g transform="translate(34.9386, 13.7121)">
+<rect x="-0.0875" y="-0.4570" width="0.1750" height="3.7570" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(44.7511, 13.7121)">
+<rect x="-0.0875" y="-3.3000" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
+</g>
+<g transform="translate(8.5358, 31.7643)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
+</g>
+<g transform="translate(8.5358, 30.6643)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
+</g>
+<g transform="translate(8.5358, 29.5643)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
+</g>
+<g transform="translate(8.5358, 28.4643)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
+</g>
+<g transform="translate(8.5358, 27.3643)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
+</g>
+<g transform="translate(8.5358, 32.8643)">
+<rect x="34.0787" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
+</g>
+<g transform="translate(8.5358, 32.8643)">
+<rect x="30.4875" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
+</g>
+<g transform="translate(8.5358, 33.9643)">
+<rect x="30.4875" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
+</g>
+<g transform="translate(8.5358, 32.8643)">
+<rect x="26.4875" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
+</g>
+<g transform="translate(8.5358, 33.9643)">
+<rect x="26.4875" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
+</g>
+<g transform="translate(8.5358, 32.8643)">
+<rect x="11.2274" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
+</g>
+<g transform="translate(8.5358, 32.8643)">
+<rect x="5.4990" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
+</g>
+<g transform="translate(8.5358, 33.9643)">
+<rect x="5.4990" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
+</g>
+<g transform="translate(62.2586, 29.5643)">
+<rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(83.1756, 29.5643)">
+<rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(110.7757, 29.5643)">
+<rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(33.8829, 29.5643)">
+<rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(76.5092, 29.5643)">
+<rect x="-0.0875" y="-3.3000" width="0.1750" height="3.6780" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:176:6:7">
-<g transform="translate(92.0795, 11.7299)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(90.3454, 31.2143)">
 </g>
 </a>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:176:2:3">
-<g transform="translate(85.9514, 12.8299)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(84.6171, 32.3143)">
 </g>
 </a>
-<g transform="translate(87.1681, 10.0799)">
-<rect x="-0.0875" y="-1.1000" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(85.7336, 29.5643)">
+<rect x="-0.0875" y="-1.1000" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(108.3469, 8.1049)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="3.8527 -0.4600 3.8527 0.0100 0.0400 0.2350 0.0400 -0.2350"/>
+<g transform="translate(105.5525, 28.6893)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="3.8725 -0.4600 3.8725 0.0100 0.0400 0.2350 0.0400 -0.2350"/>
 </g>
-<g transform="translate(108.3469, 8.9799)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="3.8527 -0.4600 3.8527 0.0100 0.0400 0.2350 0.0400 -0.2350"/>
+<g transform="translate(105.5525, 29.5643)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="3.8725 -0.4600 3.8725 0.0100 0.0400 0.2350 0.0400 -0.2350"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:175:2:3">
-<g transform="translate(63.7975, 12.8299)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(63.7000, 32.3143)">
 </g>
 </a>
-<g transform="translate(65.0142, 10.0799)">
-<rect x="-0.0875" y="-1.1000" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(64.8165, 29.5643)">
+<rect x="-0.0875" y="-1.1000" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:175:7:8">
-<g transform="translate(76.0538, 10.6299)">
-<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
-c25 17 88 50 188 50z" fill="currentColor"/>
+<g transform="translate(75.1567, 30.1143)">
 </g>
 </a>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:175:5:6">
-<g transform="translate(69.9256, 11.7299)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(69.4283, 31.2143)">
 </g>
 </a>
-<g transform="translate(71.1424, 10.0799)">
-<rect x="-0.0875" y="-2.2000" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(70.5448, 29.5643)">
+<rect x="-0.0875" y="-2.2000" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(109.7854, 12.2799)">
-<path transform="scale(0.0040, -0.0040)" d="M27 41l-1 -66v-11c0 -22 1 -44 4 -66c45 38 93 80 93 139c0 33 -14 67 -43 67c-31 0 -52 -30 -53 -63zM-15 -138l-12 595c8 5 18 8 27 8s19 -3 27 -8l-7 -345c25 21 58 34 91 34c52 0 89 -48 89 -102c0 -80 -86 -117 -147 -169c-15 -13 -24 -38 -45 -38
-c-13 0 -23 11 -23 25z" fill="currentColor"/>
+<g transform="translate(106.7963, 31.7643)">
 </g>
-<g transform="translate(112.1521, 10.0799)">
-<rect x="-0.0875" y="-2.1949" width="0.1750" height="4.2088" ry="0.0400" fill="currentColor"/>
+<g transform="translate(109.3775, 29.5643)">
+<rect x="-0.0875" y="-1.0950" width="0.1750" height="3.1750" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:6:7">
-<g transform="translate(33.7159, 10.0799)">
-<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.7113 6.0450C1.8397 6.0234 2.9901 5.7310 4.7113 5.4950L4.7113 5.4950C2.9628 5.5328 1.8125 5.8253 0.7113 6.0450z"/>
+<g transform="translate(35.3243, 29.5643)">
+<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.6567 6.0247C1.7850 6.8534 3.7938 6.5772 4.6567 5.4747L4.6567 5.4747C3.7666 6.3790 1.7578 6.6552 0.6567 6.0247z"/>
 </g>
 </a>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:7:8">
-<g transform="translate(5.6906, 10.0799)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="29.8194" y1="4.8500" x2="31.5354" y2="4.5000"/>
+<g transform="translate(8.5358, 29.5643)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="28.4831" y1="4.8400" x2="30.2979" y2="4.4830"/>
 </g>
 </a>
-<g transform="translate(34.8451, 10.0799)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="7.9762 -0.4600 7.9762 0.0100 0.0400 0.2350 0.0400 -0.2350"/>
+<g transform="translate(36.3533, 29.5643)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="7.7262 -0.4600 7.7262 0.0100 0.0400 0.2350 0.0400 -0.2350"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:27:28">
-<g transform="translate(51.2764, 10.0799)">
-<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.6521 4.9450C2.3199 5.0450 5.9397 5.0450 8.9779 4.9450L8.9779 4.9450C5.9397 4.8450 2.3199 4.8450 0.6521 4.9450z"/>
+<g transform="translate(51.9850, 29.5643)">
+<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.6020 3.2747C2.1963 4.6982 6.7586 4.6982 8.3529 3.2747L8.3529 3.2747C6.7586 4.4982 2.1963 4.4982 0.6020 3.2747z"/>
 </g>
 </a>
-<g transform="translate(58.2837, 7.8799)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="2.5827 -0.0100 2.5827 0.4600 0.0400 0.2350 0.0400 -0.2350"/>
+<g transform="translate(58.4924, 27.3643)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="2.4076 -0.0100 2.4076 0.4600 0.0400 0.2350 0.0400 -0.2350"/>
 </g>
-<g transform="translate(58.2837, 8.7549)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="2.5827 -0.0100 2.5827 0.4600 0.0400 0.2350 0.0400 -0.2350"/>
+<g transform="translate(58.4924, 28.2393)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="2.4076 -0.0100 2.4076 0.4600 0.0400 0.2350 0.0400 -0.2350"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:176:18:19">
-<g transform="translate(107.2177, 10.0799)">
-<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.7157 3.8450C1.7917 3.8226 2.8191 3.5330 4.4334 3.2950L4.4334 3.2950C2.7899 3.3352 1.7624 3.6247 0.7157 3.8450z"/>
+<g transform="translate(104.5235, 29.5643)">
+<path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.6604 3.8247C1.7401 4.6068 3.5893 4.3347 4.3979 3.2747L4.3979 3.2747C3.5602 4.1368 1.7110 4.4089 0.6604 3.8247z"/>
 </g>
 </a>
-<g transform="translate(102.8063, 10.0799)">
-<rect x="-0.0875" y="-3.3000" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(100.4116, 29.5643)">
+<rect x="-0.0875" y="-3.3000" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(93.3837, 7.9199)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0v-250h-16v250h16zM0 0c0 -197 207 -336 207 -533c0 -71 -15 -141 -41 -207c-5 -8 -13 -12 -20 -12c-13 0 -26 11 -23 27c26 61 42 126 42 192c0 103 -94 208 -165 283v250z" fill="currentColor"/>
+<g transform="translate(91.5494, 27.4043)">
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:176:9:10">
-<g transform="translate(95.7114, 10.6299)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(93.8168, 30.1143)">
 </g>
 </a>
-<g transform="translate(96.9281, 10.0799)">
-<rect x="-0.0875" y="-3.3000" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(94.9333, 29.5643)">
+<rect x="-0.0875" y="-3.3000" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:176:12:13">
-<g transform="translate(101.5896, 10.6299)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(99.2951, 30.1143)">
 </g>
 </a>
-<g transform="translate(93.2962, 10.0799)">
-<rect x="-0.0875" y="-2.2000" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(91.4619, 29.5643)">
+<rect x="-0.0875" y="-2.2000" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:176:14:15">
-<g transform="translate(107.2177, 12.8299)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(104.5235, 32.3143)">
 </g>
 </a>
-<g transform="translate(108.4344, 10.0799)">
-<rect x="-0.0875" y="-1.9801" width="0.1750" height="4.5440" ry="0.0400" fill="currentColor"/>
+<g transform="translate(105.6400, 29.5643)">
+<rect x="-0.0875" y="-0.8800" width="0.1750" height="3.5100" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:176:20:21">
-<g transform="translate(110.9354, 12.2799)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(108.2610, 31.7643)">
 </g>
 </a>
-<g transform="translate(34.9326, 10.0799)">
-<rect x="-0.0875" y="-0.0025" width="0.1750" height="4.7663" ry="0.0400" fill="currentColor"/>
+<g transform="translate(36.4408, 29.5643)">
+<rect x="-0.0875" y="-0.0025" width="0.1750" height="4.8325" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:173:7:8">
-<g transform="translate(23.7468, 12.2799)">
-<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
-c25 17 88 50 188 50z" fill="currentColor"/>
+<g transform="translate(25.7925, 31.7643)">
 </g>
 </a>
-<g transform="translate(25.0367, 10.0799)">
-<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.5910" ry="0.0400" fill="currentColor"/>
+<g transform="translate(27.1450, 29.5643)">
+<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.6780" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:2:3">
-<g transform="translate(33.7159, 15.0299)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(35.3243, 34.5143)">
 </g>
 </a>
-<g transform="translate(6.4906, 11.1799)">
-<path transform="scale(0.0040, -0.0040)" d="M266 -635h-6c-108 0 -195 88 -195 197c0 58 53 103 112 103c54 0 95 -47 95 -103c0 -52 -43 -95 -95 -95c-11 0 -21 2 -31 6c26 -39 68 -65 117 -65h4zM461 -203c68 24 113 90 113 164c0 90 -66 179 -173 190c19 -89 48 -242 60 -354zM74 28c0 -145 141 -247 264 -247
-c1 0 47 0 82 6c-7 64 -29 203 -63 364c-79 -8 -124 -61 -124 -119c0 -44 25 -91 81 -123c5 -5 7 -10 7 -15c0 -11 -10 -22 -22 -22c-15 0 -126 62 -126 187c0 88 58 174 160 197c-14 58 -29 117 -46 175c-107 -121 -213 -243 -213 -403zM250 553c-29 96 -52 170 -52 346
-c0 115 55 224 149 292c6 5 14 5 20 0c68 -80 133 -245 133 -358c0 -143 -86 -255 -180 -364c21 -68 39 -138 56 -207c2 0 7 1 13 1c155 0 256 -128 256 -261c0 -113 -74 -212 -180 -246c3 -35 5 -70 5 -105c0 -19 -1 -39 -2 -58c-7 -119 -88 -225 -202 -228l1 43
-c93 2 153 92 159 191c1 18 2 37 2 55c0 31 -1 61 -4 92c-5 -1 -44 -8 -89 -8c-193 0 -333 180 -333 374c0 177 131 306 248 441zM428 916c0 34 1 66 -20 129c-99 -48 -162 -149 -162 -259c0 -52 12 -115 36 -194c80 97 146 198 146 324z" fill="currentColor"/>
+<g transform="translate(9.3348, 30.6643)">
 </g>
-<g transform="translate(3.4371, 6.8052)">
-<text font-family="serif" font-size="1.7459" text-anchor="start" fill="currentColor">
+<g transform="translate(6.6238, 26.2531)">
+<text font-family="Thickmarker" font-size="1.7459" text-anchor="start" fill="currentColor">
 <tspan>81</tspan>
 </text>
 </g>
-<g transform="translate(32.2659, 15.0299)">
-<path transform="scale(0.0040, -0.0040)" d="M0 119c0 8 5 15 13 18l46 17v158c0 10 8 19 18 19s19 -9 19 -19v-145l83 31v158c0 10 9 19 19 19s18 -9 18 -19v-145l32 12c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -16 -13 -19l-46 -16v-160l32 11c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -15 -13 -18l-46 -17
-v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-18 9 -18 19v145l-32 -12c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60c0 8 5 16 13 19l46 16v160l-32 -11c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60zM179 95l-83 -30v-160l83 30v160z" fill="currentColor"/>
+<g transform="translate(33.4827, 34.5143)">
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:173:2:3">
-<g transform="translate(11.4906, 14.4799)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(14.3358, 33.9643)">
 </g>
 </a>
-<g transform="translate(12.7073, 10.0799)">
-<rect x="-0.0875" y="-0.0000" width="0.1750" height="4.2139" ry="0.0400" fill="currentColor"/>
+<g transform="translate(15.4523, 29.5643)">
+<rect x="-0.0875" y="-0.0000" width="0.1750" height="4.2800" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:173:5:6">
-<g transform="translate(17.6187, 13.3799)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(20.0642, 32.8643)">
 </g>
 </a>
-<g transform="translate(18.8354, 10.0799)">
-<rect x="-0.0875" y="-0.5500" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(21.1807, 29.5643)">
+<rect x="-0.0875" y="-0.5500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:23:24">
-<g transform="translate(45.3982, 12.2799)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(46.5067, 31.7643)">
 </g>
 </a>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:26:27">
-<g transform="translate(51.2764, 12.2799)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(51.9850, 31.7643)">
 </g>
 </a>
-<g transform="translate(52.4931, 10.0799)">
-<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(53.1015, 29.5643)">
+<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(46.6149, 10.0799)">
-<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(47.6232, 29.5643)">
+<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:29:30">
-<g transform="translate(57.1545, 11.7299)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(57.4634, 31.2143)">
 </g>
 </a>
-<g transform="translate(58.3712, 10.0799)">
-<rect x="-0.0875" y="-2.1925" width="0.1750" height="3.6564" ry="0.0400" fill="currentColor"/>
+<g transform="translate(58.5799, 29.5643)">
+<rect x="-0.0875" y="-2.1920" width="0.1750" height="3.7220" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:33:34">
-<g transform="translate(59.6022, 12.2799)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(59.7360, 31.7643)">
 </g>
 </a>
-<g transform="translate(60.8189, 10.0799)">
-<rect x="-0.0875" y="-1.9825" width="0.1750" height="3.9964" ry="0.0400" fill="currentColor"/>
+<g transform="translate(60.8525, 29.5643)">
+<rect x="-0.0875" y="-1.9830" width="0.1750" height="4.0630" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:18:19">
-<g transform="translate(37.7159, 14.4799)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(39.3243, 33.9643)">
 </g>
 </a>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:174:21:22">
-<g transform="translate(41.5570, 13.3799)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(42.9155, 32.8643)">
 </g>
 </a>
-<g transform="translate(42.7738, 10.0799)">
-<rect x="-0.0875" y="-0.2225" width="0.1750" height="3.3364" ry="0.0400" fill="currentColor"/>
+<g transform="translate(44.0320, 29.5643)">
+<rect x="-0.0875" y="-0.2225" width="0.1750" height="3.4025" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(38.9326, 10.0799)">
-<rect x="-0.0875" y="-0.1147" width="0.1750" height="4.3286" ry="0.0400" fill="currentColor"/>
+<g transform="translate(40.4408, 29.5643)">
+<rect x="-0.0875" y="-0.1184" width="0.1750" height="4.3984" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 28.8518)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 47.6164)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(5.6906, 27.7518)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 46.5164)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(5.6906, 26.6518)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 45.4164)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(5.6906, 25.5518)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 44.3164)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(5.6906, 24.4518)">
-<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="108.0705" y2="0"/>
+<g transform="translate(8.5358, 43.2164)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="102.3799" y2="0"/>
 </g>
-<g transform="translate(56.3042, 26.6518)">
+<g transform="translate(55.6806, 45.4164)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(113.6210, 26.6518)">
+<g transform="translate(110.7757, 45.4164)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(113.1310, 26.6518)">
+<g transform="translate(110.2857, 45.4164)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(31.8769, 26.6518)">
+<g transform="translate(33.1852, 45.4164)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(89.0448, 26.6518)">
+<g transform="translate(87.4173, 45.4164)">
 <rect x="0.0000" y="-2.2000" width="0.1900" height="4.4000" ry="0.0000" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 23.3518)">
-<rect x="94.0964" y="-0.1050" width="1.9500" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(8.5358, 42.1164)">
+<rect x="88.8151" y="-0.1050" width="1.9537" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(5.6906, 23.3518)">
-<rect x="84.6947" y="-0.1050" width="1.9563" height="0.2100" ry="0.1050" fill="currentColor"/>
+<g transform="translate(8.5358, 42.1164)">
+<rect x="80.1687" y="-0.1050" width="1.8060" height="0.2100" ry="0.1050" fill="currentColor"/>
 </g>
-<g transform="translate(81.2263, 26.6518)">
-<rect x="-0.0875" y="-2.5639" width="0.1750" height="3.5194" ry="0.0400" fill="currentColor"/>
+<g transform="translate(79.8185, 45.4164)">
+<rect x="-0.0875" y="-2.6570" width="0.1750" height="3.6149" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:179:14:15">
-<g transform="translate(77.4858, 24.4518)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(76.3871, 43.2164)">
 </g>
 </a>
-<g transform="translate(77.5733, 26.6518)">
-<rect x="-0.0875" y="-2.0139" width="0.1750" height="3.0334" ry="0.0400" fill="currentColor"/>
+<g transform="translate(76.4746, 45.4164)">
+<rect x="-0.0875" y="-2.1070" width="0.1750" height="3.1241" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(76.0358, 24.4518)">
-<path transform="scale(0.0040, -0.0040)" d="M0 119c0 8 5 15 13 18l46 17v158c0 10 8 19 18 19s19 -9 19 -19v-145l83 31v158c0 10 9 19 19 19s18 -9 18 -19v-145l32 12c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -16 -13 -19l-46 -16v-160l32 11c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -15 -13 -18l-46 -17
-v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-18 9 -18 19v145l-32 -12c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60c0 8 5 16 13 19l46 16v160l-32 -11c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60zM179 95l-83 -30v-160l83 30v160z" fill="currentColor"/>
+<g transform="translate(74.5455, 43.2164)">
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:179:17:18">
-<g transform="translate(81.1388, 23.9018)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(79.7310, 42.6664)">
 </g>
 </a>
-<g transform="translate(61.2613, 26.6518)">
-<rect x="-0.0875" y="-1.4639" width="0.1750" height="3.4389" ry="0.0400" fill="currentColor"/>
+<g transform="translate(60.6020, 45.4164)">
+<rect x="-0.0875" y="-1.5570" width="0.1750" height="3.5320" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:179:19:20">
-<g transform="translate(85.6418, 23.9018)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(84.3235, 42.6664)">
 </g>
 </a>
-<g transform="translate(85.7293, 26.6518)">
-<rect x="-0.0875" y="-2.5639" width="0.1750" height="3.4404" ry="0.0400" fill="currentColor"/>
+<g transform="translate(84.4110, 45.4164)">
+<rect x="-0.0875" y="-2.6570" width="0.1750" height="3.5336" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(64.2268, 25.5518)">
-<path transform="scale(0.0040, -0.0040)" d="M0 119c0 8 5 15 13 18l46 17v158c0 10 8 19 18 19s19 -9 19 -19v-145l83 31v158c0 10 9 19 19 19s18 -9 18 -19v-145l32 12c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -16 -13 -19l-46 -16v-160l32 11c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -15 -13 -18l-46 -17
-v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-18 9 -18 19v145l-32 -12c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60c0 8 5 16 13 19l46 16v160l-32 -11c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60zM179 95l-83 -30v-160l83 30v160z" fill="currentColor"/>
+<g transform="translate(63.2653, 44.3164)">
 </g>
-<g transform="translate(72.9828, 27.7518)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="12.7940 -0.4600 12.7940 0.0100 0.0400 0.2350 0.0400 -0.2350"/>
+<g transform="translate(71.7947, 46.5164)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="12.6638 -0.4600 12.6638 0.0100 0.0400 0.2350 0.0400 -0.2350"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:179:7:8">
-<g transform="translate(65.6768, 25.5518)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(65.1070, 44.3164)">
 </g>
 </a>
-<g transform="translate(65.7643, 26.6518)">
-<rect x="-0.0875" y="-0.9139" width="0.1750" height="2.8889" ry="0.0400" fill="currentColor"/>
+<g transform="translate(65.1945, 45.4164)">
+<rect x="-0.0875" y="-1.0070" width="0.1750" height="2.9820" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:179:10:11">
-<g transform="translate(69.3298, 25.0018)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(68.4508, 43.7664)">
 </g>
 </a>
-<g transform="translate(69.4173, 26.6518)">
-<rect x="-0.0875" y="-1.4639" width="0.1750" height="3.4389" ry="0.0400" fill="currentColor"/>
+<g transform="translate(68.5383, 45.4164)">
+<rect x="-0.0875" y="-1.5570" width="0.1750" height="3.5320" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:179:12:13">
-<g transform="translate(72.9828, 24.4518)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(71.7947, 43.2164)">
 </g>
 </a>
-<g transform="translate(73.0703, 26.6518)">
-<rect x="-0.0875" y="-2.0139" width="0.1750" height="3.1124" ry="0.0400" fill="currentColor"/>
+<g transform="translate(71.8822, 45.4164)">
+<rect x="-0.0875" y="-2.1070" width="0.1750" height="3.2055" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(100.1994, 26.6518)">
-<rect x="-0.0875" y="-3.3000" width="0.1750" height="3.8500" ry="0.0400" fill="currentColor"/>
+<g transform="translate(97.7640, 45.4164)">
+<rect x="-0.0875" y="-3.3543" width="0.1750" height="3.9043" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:180:29:30">
-<g transform="translate(106.1095, 26.6518)">
-<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
-c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+<g transform="translate(103.2587, 45.4164)">
 </g>
 </a>
-<g transform="translate(107.5095, 26.1018)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/>
+<g transform="translate(105.2703, 44.8664)">
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:180:17:18">
-<g transform="translate(100.1119, 23.3518)">
-<path transform="scale(0.0040, -0.0040)" d="M87 51c-2 -2 -3 -4 -3 -6s1 -5 3 -7l109 -120c2 -2 4 -4 7 -4s5 2 7 4l28 31c2 2 3 4 3 6s-1 5 -3 7l-109 120c-2 2 -4 4 -7 4s-5 -2 -7 -4zM0 0c0 11 65 55 155 175c2 2 5 4 8 4c12 0 46 -67 159 -172c2 -2 3 -4 3 -7c0 -11 -65 -55 -155 -175c-2 -2 -4 -4 -7 -4
-c-12 0 -47 67 -160 172c-2 2 -3 4 -3 7z" fill="currentColor"/>
+<g transform="translate(97.6790, 42.1164)">
 </g>
 </a>
-<g transform="translate(61.1738, 28.6268)">
-<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="8.2910 -0.2350 8.2910 0.2350 0.0400 0.2350 0.0400 -0.2350"/>
+<g transform="translate(60.5145, 47.3914)">
+<polygon stroke-linejoin="round" stroke-linecap="round" stroke-width="0.0800" fill="currentColor" stroke="currentColor" points="8.0713 -0.2350 8.0713 0.2350 0.0400 0.2350 0.0400 -0.2350"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:180:2:3">
-<g transform="translate(90.7113, 23.3518)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(89.0055, 42.1164)">
 </g>
 </a>
-<g transform="translate(90.7988, 26.6518)">
-<rect x="-0.0875" y="-3.1139" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(89.0930, 45.4164)">
+<rect x="-0.0875" y="-3.2070" width="0.1750" height="3.7570" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(84.1918, 23.9018)">
-<path transform="scale(0.0040, -0.0040)" d="M0 119c0 8 5 15 13 18l46 17v158c0 10 8 19 18 19s19 -9 19 -19v-145l83 31v158c0 10 9 19 19 19s18 -9 18 -19v-145l32 12c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -16 -13 -19l-46 -16v-160l32 11c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -15 -13 -18l-46 -17
-v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-18 9 -18 19v145l-32 -12c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60c0 8 5 16 13 19l46 16v160l-32 -11c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60zM179 95l-83 -30v-160l83 30v160z" fill="currentColor"/>
+<g transform="translate(82.4818, 42.6664)">
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:180:5:6">
-<g transform="translate(96.4631, 25.0018)">
-<path transform="scale(0.0040, -0.0040)" d="M87 51c-2 -2 -3 -4 -3 -6s1 -5 3 -7l109 -120c2 -2 4 -4 7 -4s5 2 7 4l28 31c2 2 3 4 3 6s-1 5 -3 7l-109 120c-2 2 -4 4 -7 4s-5 -2 -7 -4zM0 0c0 11 65 55 155 175c2 2 5 4 8 4c12 0 46 -67 159 -172c2 -2 3 -4 3 -7c0 -11 -65 -55 -155 -175c-2 -2 -4 -4 -7 -4
-c-12 0 -47 67 -160 172c-2 2 -3 4 -3 7z" fill="currentColor"/>
+<g transform="translate(94.2392, 43.7664)">
 </g>
 </a>
-<g transform="translate(96.5506, 26.6518)">
-<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.8500" ry="0.0400" fill="currentColor"/>
+<g transform="translate(94.3242, 45.4164)">
+<rect x="-0.0875" y="-1.7043" width="0.1750" height="3.9043" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(96.6381, 28.8118)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0h-16v250h16v-250zM0 0v250c97 59 224 148 224 259c0 57 -15 112 -40 163c-3 16 10 27 23 27c7 0 15 -3 20 -11c25 -56 40 -117 40 -179c0 -203 -267 -306 -267 -509z" fill="currentColor"/>
+<g transform="translate(94.4117, 47.5764)">
 </g>
-<g transform="translate(16.0423, 27.7518)">
-<path transform="scale(0.0040, -0.0040)" d="M0 119c0 8 5 15 13 18l46 17v158c0 10 8 19 18 19s19 -9 19 -19v-145l83 31v158c0 10 9 19 19 19s18 -9 18 -19v-145l32 12c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -16 -13 -19l-46 -16v-160l32 11c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -15 -13 -18l-46 -17
-v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-18 9 -18 19v145l-32 -12c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60c0 8 5 16 13 19l46 16v160l-32 -11c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60zM179 95l-83 -30v-160l83 30v160z" fill="currentColor"/>
+<g transform="translate(18.0265, 46.5164)">
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:177:8:9">
-<g transform="translate(23.5792, 26.6518)">
-<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
-c25 17 88 50 188 50z" fill="currentColor"/>
+<g transform="translate(25.4578, 45.4164)">
 </g>
 </a>
-<g transform="translate(23.6667, 26.6518)">
-<rect x="-0.0875" y="0.2590" width="0.1750" height="3.4077" ry="0.0400" fill="currentColor"/>
+<g transform="translate(25.5453, 45.4164)">
+<rect x="-0.0875" y="0.1640" width="0.1750" height="3.5026" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:178:2:3">
-<g transform="translate(33.3977, 28.8518)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(34.6276, 47.6164)">
 </g>
 </a>
-<g transform="translate(34.6144, 26.6518)">
-<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(35.7441, 45.4164)">
+<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:179:5:6">
-<g transform="translate(61.1738, 25.0018)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(60.5145, 43.7664)">
 </g>
 </a>
-<g transform="translate(6.4906, 27.7518)">
-<path transform="scale(0.0040, -0.0040)" d="M266 -635h-6c-108 0 -195 88 -195 197c0 58 53 103 112 103c54 0 95 -47 95 -103c0 -52 -43 -95 -95 -95c-11 0 -21 2 -31 6c26 -39 68 -65 117 -65h4zM461 -203c68 24 113 90 113 164c0 90 -66 179 -173 190c19 -89 48 -242 60 -354zM74 28c0 -145 141 -247 264 -247
-c1 0 47 0 82 6c-7 64 -29 203 -63 364c-79 -8 -124 -61 -124 -119c0 -44 25 -91 81 -123c5 -5 7 -10 7 -15c0 -11 -10 -22 -22 -22c-15 0 -126 62 -126 187c0 88 58 174 160 197c-14 58 -29 117 -46 175c-107 -121 -213 -243 -213 -403zM250 553c-29 96 -52 170 -52 346
-c0 115 55 224 149 292c6 5 14 5 20 0c68 -80 133 -245 133 -358c0 -143 -86 -255 -180 -364c21 -68 39 -138 56 -207c2 0 7 1 13 1c155 0 256 -128 256 -261c0 -113 -74 -212 -180 -246c3 -35 5 -70 5 -105c0 -19 -1 -39 -2 -58c-7 -119 -88 -225 -202 -228l1 43
-c93 2 153 92 159 191c1 18 2 37 2 55c0 31 -1 61 -4 92c-5 -1 -44 -8 -89 -8c-193 0 -333 180 -333 374c0 177 131 306 248 441zM428 916c0 34 1 66 -20 129c-99 -48 -162 -149 -162 -259c0 -52 12 -115 36 -194c80 97 146 198 146 324z" fill="currentColor"/>
+<g transform="translate(9.3348, 46.5164)">
 </g>
-<g transform="translate(3.4371, 23.3771)">
-<text font-family="serif" font-size="1.7459" text-anchor="start" fill="currentColor">
+<g transform="translate(6.1117, 42.0582)">
+<text font-family="Thickmarker" font-size="1.7459" text-anchor="start" fill="currentColor">
 <tspan>85</tspan>
 </text>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:177:2:3">
-<g transform="translate(11.4906, 28.8518)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(14.3358, 47.6164)">
 </g>
 </a>
-<g transform="translate(12.7073, 26.6518)">
-<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(15.4523, 45.4164)">
+<rect x="-0.0875" y="-1.6500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:177:5:6">
-<g transform="translate(17.4923, 27.7518)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(19.8681, 46.5164)">
 </g>
 </a>
-<g transform="translate(18.7091, 26.6518)">
-<rect x="-0.0875" y="-2.7500" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(20.9846, 45.4164)">
+<rect x="-0.0875" y="-2.7500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:178:13:14">
-<g transform="translate(49.0950, 26.1018)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(49.1177, 44.8664)">
 </g>
 </a>
-<g transform="translate(50.8492, 26.1018)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/>
+<g transform="translate(50.8377, 44.8664)">
 </g>
-<g transform="translate(49.1825, 26.6518)">
-<rect x="-0.0875" y="-0.3639" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(49.2052, 45.4164)">
+<rect x="-0.0875" y="-0.4570" width="0.1750" height="3.7570" ry="0.0400" fill="currentColor"/>
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:179:2:3">
-<g transform="translate(57.8250, 26.6518)">
-<path transform="scale(0.0040, -0.0040)" d="M70 205c79 0 46 -98 91 -98c16 0 54 48 61 63c6 12 23 12 28 0l-123 -420c-8 -7 -17 -10 -27 -10s-20 3 -28 10l117 326c-34 -12 -69 -22 -105 -22c-47 0 -87 34 -87 79c0 40 33 72 73 72z" fill="currentColor"/>
+<g transform="translate(57.1230, 45.4164)">
 </g>
 </a>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:178:6:7">
-<g transform="translate(39.3994, 27.7518)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(40.1599, 46.5164)">
 </g>
 </a>
-<g transform="translate(37.9494, 27.7518)">
-<path transform="scale(0.0040, -0.0040)" d="M0 119c0 8 5 15 13 18l46 17v158c0 10 8 19 18 19s19 -9 19 -19v-145l83 31v158c0 10 9 19 19 19s18 -9 18 -19v-145l32 12c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -16 -13 -19l-46 -16v-160l32 11c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -15 -13 -18l-46 -17
-v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-18 9 -18 19v145l-32 -12c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60c0 8 5 16 13 19l46 16v160l-32 -11c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60zM179 95l-83 -30v-160l83 30v160z" fill="currentColor"/>
+<g transform="translate(38.3183, 46.5164)">
 </g>
 <a style="color:inherit;" xlink:href="textedit:///home/runner/work/violin-music_private/violin-music_private/tunes/Gypsy-Jazz/Minor-Swing/Minor-Swing_%5bChristiaan%20van%20Hemert%5d_Improviso.ly:178:10:11">
-<g transform="translate(43.0932, 26.6518)">
-<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+<g transform="translate(43.6340, 45.4164)">
 </g>
 </a>
-<g transform="translate(43.1807, 26.6518)">
-<rect x="-0.0875" y="0.1861" width="0.1750" height="3.4806" ry="0.0400" fill="currentColor"/>
+<g transform="translate(43.7215, 45.4164)">
+<rect x="-0.0875" y="0.0930" width="0.1750" height="3.5737" ry="0.0400" fill="currentColor"/>
 </g>
-<g transform="translate(40.7037, 23.9418)">
-<path transform="scale(0.0040, -0.0040)" d="M0 0v-250h-16v250h16zM0 0c0 -197 207 -336 207 -533c0 -71 -15 -141 -41 -207c-5 -8 -13 -12 -20 -12c-13 0 -26 11 -23 27c26 61 42 126 42 192c0 103 -94 208 -165 283v250z" fill="currentColor"/>
+<g transform="translate(41.3639, 42.7064)">
 </g>
-<g transform="translate(40.6162, 26.6518)">
-<rect x="-0.0875" y="-2.7500" width="0.1750" height="3.6639" ry="0.0400" fill="currentColor"/>
+<g transform="translate(41.2764, 45.4164)">
+<rect x="-0.0875" y="-2.7500" width="0.1750" height="3.7300" ry="0.0400" fill="currentColor"/>
 </g>
 </svg>

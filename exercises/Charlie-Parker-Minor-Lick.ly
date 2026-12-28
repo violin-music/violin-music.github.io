@@ -1,11 +1,11 @@
-\version "2.24.4"
+\version "2.26.0"
 \language "english"
 
 \header {
   title = "Charlie Parker Minor Lick"
   subtitle = "Around the Circle of Fourths"
   subsubtitle = " "
-  composer = "Marc Mouries"
+  composer = "Marc Mouriès"
   genre = "Exercise"
 }
 
@@ -13,7 +13,7 @@
 %#(set-global-staff-size 18)
  
 \paper {
-   fonts = #(make-pango-font-tree   "Copperplate"   "sans-serif"  "monospace" (/ (* staff-height pt) 2.5))
+   property-defaults.fonts.serif = "Copperplate"
    #(set-paper-size "a6")
 }
 

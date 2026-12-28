@@ -3,7 +3,7 @@
 
 \header {
   title = \markup \concat {"A-major pentatonic  " \flat "7"}
-  composer = "Marc Mouries"
+  composer = "Marc Mouriès"
   genre = "Exercise"
 }
 

@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generated": true,
-  "tune_count": 218,
+  "tune_count": 223,
   "tunes": [
     {
       "title": "Carol of the Bells",
@@ -635,11 +635,16 @@
       "svg_files": [
         "Bach_Arioso-1.svg",
         "Bach_Arioso-2.svg",
-        "Bach_Arioso_[Violin].svg"
+        "Bach_Arioso_[Violin].svg",
+        "mutopia_Bach_Arioso-BWV-1056_cello-1.svg",
+        "mutopia_Bach_Arioso-BWV-1056_cello-2.svg",
+        "mutopia_Bach_Arioso-BWV-1056_cello-3.svg",
+        "mutopia_Bach_Arioso-BWV-1056_cello-4.svg"
       ],
       "midi_files": [
         "Bach_Arioso.midi",
-        "Bach_Arioso_[Violin].midi"
+        "Bach_Arioso_[Violin].midi",
+        "mutopia_Bach_Arioso-BWV-1056_cello.midi"
       ],
       "svg": "tunes/Classical/Bach_Arioso-1.svg",
       "midi": "tunes/Classical/Bach_Arioso.midi"
@@ -700,6 +705,14 @@
       "tune_folder": "Bach_BWV-1001_Violin-Sonata-No.1_4_Presto",
       "variants": [
         {
+          "filename": "bwv-1001_4_Presto-Violin_2.ly",
+          "stem": "bwv-1001_4_Presto-Violin_2"
+        },
+        {
+          "filename": "bwv-1001_4_Presto.ly",
+          "stem": "bwv-1001_4_Presto"
+        },
+        {
           "filename": "Bach_Violin-Sonata-No.1_4_Presto_[Practice].ly",
           "stem": "Bach_Violin-Sonata-No.1_4_Presto_[Practice]",
           "arrangement": "Practice"
@@ -707,6 +720,10 @@
         {
           "filename": "bwv1001-presto-practice-sections-untagged.ly",
           "stem": "bwv1001-presto-practice-sections-untagged"
+        },
+        {
+          "filename": "presto_voice.ly",
+          "stem": "presto_voice"
         },
         {
           "filename": "bwv1001-presto-practice-sections.ly",
@@ -717,13 +734,41 @@
           "stem": "Annotation-Styles-Example"
         },
         {
+          "filename": "finger_Patterns_Bach_Presto.ly",
+          "stem": "finger_Patterns_Bach_Presto"
+        },
+        {
           "filename": "Bach_Violin-Sonata-No.1_4_Presto.ly",
           "stem": "Bach_Violin-Sonata-No.1_4_Presto"
+        },
+        {
+          "filename": "test_half_bar.ly",
+          "stem": "test_half_bar"
+        },
+        {
+          "filename": "Presto_after_Bach-old_.ly",
+          "stem": "Presto_after_Bach-old_"
+        },
+        {
+          "filename": "bwv-1001_4_Presto-Bar_123.ly",
+          "stem": "bwv-1001_4_Presto-Bar_123"
+        },
+        {
+          "filename": "test_half_bar_greg.ly",
+          "stem": "test_half_bar_greg"
         },
         {
           "filename": "Bach_Violin-Sonata-No.1_4_Presto_[Fingered].ly",
           "stem": "Bach_Violin-Sonata-No.1_4_Presto_[Fingered]",
           "arrangement": "Fingered"
+        },
+        {
+          "filename": "Presto_after_Bach_(from_latest_nightly_build).ly",
+          "stem": "Presto_after_Bach_(from_latest_nightly_build)"
+        },
+        {
+          "filename": "bwv-1001_4_Presto-Duet.ly",
+          "stem": "bwv-1001_4_Presto-Duet"
         },
         {
           "filename": "bwv1001-presto-practice-sections-v3.ly",
@@ -744,6 +789,26 @@
         "Bach_Violin-Sonata-No.1_4_Presto_[Practice]-4.svg",
         "Bach_Violin-Sonata-No.1_4_Presto_[Practice]-5.svg",
         "Bach_Violin-Sonata-No.1_4_Presto_[Practice]-6.svg",
+        "Presto_after_Bach-old_.svg",
+        "Presto_after_Bach_(from_latest_nightly_build)-1.svg",
+        "Presto_after_Bach_(from_latest_nightly_build)-2.svg",
+        "Presto_after_Bach_(from_latest_nightly_build)-3.svg",
+        "Presto_after_Bach_(from_latest_nightly_build)-4.svg",
+        "bwv-1001_4_Presto-1.svg",
+        "bwv-1001_4_Presto-2.svg",
+        "bwv-1001_4_Presto-Bar_123.svg",
+        "bwv-1001_4_Presto-Duet-1.svg",
+        "bwv-1001_4_Presto-Duet-2.svg",
+        "bwv-1001_4_Presto-Duet-3.svg",
+        "bwv-1001_4_Presto-Duet-4.svg",
+        "bwv-1001_4_Presto-Duet-5.svg",
+        "bwv-1001_4_Presto-Duet-6.svg",
+        "bwv-1001_4_Presto-Duet-7.svg",
+        "bwv-1001_4_Presto-Duet-8.svg",
+        "bwv-1001_4_Presto-Duet-9.svg",
+        "bwv-1001_4_Presto-Violin_2-1.svg",
+        "bwv-1001_4_Presto-Violin_2-2.svg",
+        "bwv-1001_4_Presto-Violin_2-3.svg",
         "bwv1001-presto-practice-sections-1.svg",
         "bwv1001-presto-practice-sections-2.svg",
         "bwv1001-presto-practice-sections-3.svg",
@@ -758,7 +823,11 @@
         "bwv1001-presto-practice-sections-v3-2.svg",
         "bwv1001-presto-practice-sections-v3-3.svg",
         "bwv1001-presto-practice-sections-v3-4.svg",
-        "bwv1001-presto-practice-sections-v3-5.svg"
+        "bwv1001-presto-practice-sections-v3-5.svg",
+        "finger_Patterns_Bach_Presto.svg",
+        "presto_voice.svg",
+        "test_half_bar.svg",
+        "test_half_bar_greg.svg"
       ],
       "midi_files": [
         "Bach_Violin-Sonata-No.1_4_Presto.midi",
@@ -766,6 +835,123 @@
       ],
       "svg": "tunes/Classical/Bach_Violin-Sonata-No.1_4_Presto-1.svg",
       "midi": "tunes/Classical/Bach_Violin-Sonata-No.1_4_Presto.midi"
+    },
+    {
+      "title": "Violin Partita No.3 in E major  BWV 1006",
+      "composer": "Johann Sebastian Bach",
+      "country": "",
+      "country_flag": "🌍",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Bach_BWV-1006_Violin-Partita-No.3_in-E-major",
+      "variants": [
+        {
+          "filename": "bwv-1006_1.ly",
+          "stem": "bwv-1006_1"
+        }
+      ],
+      "svg_files": [
+        "bwv-1006_1-1.svg",
+        "bwv-1006_1-2.svg",
+        "bwv-1006_1-3.svg",
+        "bwv-1006_1-4.svg"
+      ],
+      "midi_files": [
+        "bwv-1006_1.midi"
+      ],
+      "svg": "tunes/Classical/bwv-1006_1-1.svg",
+      "midi": "tunes/Classical/bwv-1006_1.midi"
+    },
+    {
+      "title": "Suite No. 3 in C Major",
+      "composer": "Johann Sebastian Bach",
+      "country": "Germany",
+      "country_flag": "🇩🇪",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Bach_BWV-1009_Cello-Suite-No.3_in-C-major",
+      "variants": [
+        {
+          "filename": "Bach_BWV-1009_5_Bourree.ly",
+          "stem": "Bach_BWV-1009_5_Bourree"
+        },
+        {
+          "filename": "Bach_BWV-1009_1_Prelude.ly",
+          "stem": "Bach_BWV-1009_1_Prelude"
+        },
+        {
+          "filename": "Bach_BWV-1009_4_Sarabande.ly",
+          "stem": "Bach_BWV-1009_4_Sarabande"
+        },
+        {
+          "filename": "Bach_BWV-1009_3_Courante.ly",
+          "stem": "Bach_BWV-1009_3_Courante"
+        },
+        {
+          "filename": "Bach_BWV-1009_6_Gigue.ly",
+          "stem": "Bach_BWV-1009_6_Gigue"
+        },
+        {
+          "filename": "Bach_BWV-1009_2_Allemande.ly",
+          "stem": "Bach_BWV-1009_2_Allemande"
+        }
+      ],
+      "svg_files": [],
+      "midi_files": []
+    },
+    {
+      "title": "Violin Concerto in A Minor, BWV 1041",
+      "composer": "Johann Sebastian Bach",
+      "country": "Germany",
+      "country_flag": "🇩🇪",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Advanced",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Bach_BWV-1041_Violin-Concerto-in-A-minor",
+      "variants": [
+        {
+          "filename": "Bach_BWV-1041_Violin-Concerto-in-A-minor.ly",
+          "stem": "Bach_BWV-1041_Violin-Concerto-in-A-minor"
+        },
+        {
+          "filename": "Bach_BWV-1041_Practice-Trills.ly",
+          "stem": "Bach_BWV-1041_Practice-Trills"
+        }
+      ],
+      "svg_files": [],
+      "midi_files": []
     },
     {
       "title": "Badinerie",
@@ -861,6 +1047,10 @@
         {
           "filename": "Beethoven_Violin_Concerto_(Auer).ly",
           "stem": "Beethoven_Violin_Concerto_(Auer)"
+        },
+        {
+          "filename": "Beethoven_Violin-Concerto.ly",
+          "stem": "Beethoven_Violin-Concerto"
         }
       ],
       "svg_files": [
@@ -875,6 +1065,7 @@
         "Beethoven_Violin_Concerto-9.svg",
         "Beethoven_Violin_Concerto-10.svg",
         "Beethoven_Violin_Concerto-11.svg",
+        "Beethoven_Violin-Concerto.svg",
         "Beethoven_Violin_Concerto_(Auer)-1.svg",
         "Beethoven_Violin_Concerto_(Auer)-2.svg",
         "Beethoven_Violin_Concerto_(Auer)-3.svg",
@@ -890,8 +1081,11 @@
         "Beethoven_Violin_Concerto_(Auer)-13.svg",
         "Beethoven_Violin_Concerto_(Auer)-14.svg"
       ],
-      "midi_files": [],
-      "svg": "tunes/Classical/Beethoven_Violin_Concerto-1.svg"
+      "midi_files": [
+        "Beethoven_Violin-Concerto.midi"
+      ],
+      "svg": "tunes/Classical/Beethoven_Violin_Concerto-1.svg",
+      "midi": "tunes/Classical/Beethoven_Violin-Concerto.midi"
     },
     {
       "title": "Carmen",
@@ -926,8 +1120,22 @@
           "stem": "Bizet_Carmen_Suite-1_Violin-I"
         }
       ],
-      "svg_files": [],
-      "midi_files": []
+      "svg_files": [
+        "Bizet_Carmen_Habanera_Violin-I-1.svg",
+        "Bizet_Carmen_Habanera_Violin-I-2.svg",
+        "Bizet_Carmen_Suite-1_Violin-I-1.svg",
+        "Bizet_Carmen_Suite-1_Violin-I-2.svg",
+        "Bizet_Carmen_Suite-1_Violin-I-3.svg",
+        "Bizet_Carmen_Suite-1_Violin-I-4.svg",
+        "Bizet_Carmen_Suite-1_Violin-I-5.svg",
+        "Bizet_Carmen_Votre-toast_Violin-I-1.svg",
+        "Bizet_Carmen_Votre-toast_Violin-I-2.svg",
+        "Bizet_Carmen_Votre-toast_Violin-I-3.svg",
+        "Bizet_Carmen_Votre-toast_Violin-I-4.svg",
+        "Bizet_Carmen_Votre-toast_Violin-I-5.svg"
+      ],
+      "midi_files": [],
+      "svg": "tunes/Classical/Bizet_Carmen_Habanera_Violin-I-1.svg"
     },
     {
       "title": "Berceuse",
@@ -1188,7 +1396,8 @@
       ],
       "svg_files": [
         "La-Plus-que-Lente_(Marc)-1.svg",
-        "La-Plus-que-Lente_(Marc)-2.svg"
+        "La-Plus-que-Lente_(Marc)-2.svg",
+        "La-Plus-que-Lente_(Marc)-3.svg"
       ],
       "midi_files": [],
       "svg": "tunes/Classical/La-Plus-que-Lente_%28Marc%29-1.svg"
@@ -1258,15 +1467,63 @@
         }
       ],
       "svg_files": [
+        "Dvorak_Humoresque-1.svg",
         "Dvorak_Humoresque_page_1.svg",
+        "Dvorak_Humoresque-2.svg",
         "humoresque-rythm-preview.svg",
         "humoresque-rythm_page_1.svg"
       ],
       "midi_files": [
         "Dvorak_Humoresque.midi"
       ],
-      "svg": "tunes/Classical/Dvorak_Humoresque_page_1.svg",
+      "svg": "tunes/Classical/Dvorak_Humoresque-1.svg",
       "midi": "tunes/Classical/Dvorak_Humoresque.midi"
+    },
+    {
+      "title": "Romantic Pieces, Op. 75",
+      "composer": "Antonín Dvořák",
+      "country": "Czech Republic",
+      "country_flag": "🇨🇿",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Dvorak_Romantic-Pieces",
+      "variants": [
+        {
+          "filename": "Dvorak_Romantic-Pieces.ly",
+          "stem": "Dvorak_Romantic-Pieces"
+        },
+        {
+          "filename": "Dvorak_Romantic-Pieces_No.1_Fingered.ly",
+          "stem": "Dvorak_Romantic-Pieces_No.1_Fingered"
+        },
+        {
+          "filename": "Dvorak_Romantic-Pieces_Violin+Piano.ly",
+          "stem": "Dvorak_Romantic-Pieces_Violin+Piano"
+        },
+        {
+          "filename": "Dvorak_Romantic-Pieces_No.1_Fingered_Review.ly",
+          "stem": "Dvorak_Romantic-Pieces_No.1_Fingered_Review"
+        }
+      ],
+      "svg_files": [
+        "Dvorak_Romantic-Pieces_No.1_Fingered_Review.svg"
+      ],
+      "midi_files": [
+        "Dvorak_Romantic-Pieces_No.1_Fingered_Review.midi"
+      ],
+      "svg": "tunes/Classical/Dvorak_Romantic-Pieces_No.1_Fingered_Review.svg",
+      "midi": "tunes/Classical/Dvorak_Romantic-Pieces_No.1_Fingered_Review.midi"
     },
     {
       "title": "The Mad Lover",
@@ -1965,12 +2222,19 @@
         "Monti-Csardas_[Violin]-2.svg",
         "Monti-Csardas_[Violin]_page_2.svg",
         "Monti-Csardas_[Violin]_page_3.svg",
+        "Monti_Csardas_[Quartet]-1.svg",
         "Monti_Csardas_[Quartet]_page_1.svg",
+        "Monti_Csardas_[Quartet]-2.svg",
         "Monti_Csardas_[Quartet]_page_2.svg",
+        "Monti_Csardas_[Quartet]-3.svg",
         "Monti_Csardas_[Quartet]_page_3.svg",
+        "Monti_Csardas_[Quartet]-4.svg",
         "Monti_Csardas_[Quartet]_page_4.svg",
+        "Monti_Csardas_[Quartet]-5.svg",
         "Monti_Csardas_[Quartet]_page_5.svg",
-        "Monti_Csardas_[Quartet]_page_6.svg"
+        "Monti_Csardas_[Quartet]-6.svg",
+        "Monti_Csardas_[Quartet]_page_6.svg",
+        "Monti_Csardas_[Quartet]-7.svg"
       ],
       "midi_files": [
         "Monti-Csardas_[Violin].midi",
@@ -2480,6 +2744,34 @@
       ],
       "svg": "tunes/Classical/Giacomo-Puccini-Nessun-dorma.svg",
       "midi": "tunes/Classical/Giacomo-Puccini-Nessun-dorma.midi"
+    },
+    {
+      "title": "O Mio Babbino Caro",
+      "composer": "Giacomo Puccini",
+      "country": "Italy",
+      "country_flag": "🇮🇹",
+      "genre": "Classical",
+      "subgenre": "",
+      "category": "Classical",
+      "period": "",
+      "type": "",
+      "key": "",
+      "time_sig": "",
+      "difficulty": "Intermediate",
+      "tags": [],
+      "moods": [],
+      "session_friendliness": "",
+      "notes": "",
+      "genre_folder": "Classical",
+      "tune_folder": "Puccini_O-Mio-Babbino-Caro",
+      "variants": [
+        {
+          "filename": "O-Mio-Babbino-Caro.ly",
+          "stem": "O-Mio-Babbino-Caro"
+        }
+      ],
+      "svg_files": [],
+      "midi_files": []
     },
     {
       "title": "Ma mère l'Oye",
@@ -3137,12 +3429,13 @@
         }
       ],
       "svg_files": [
+        "Vivaldi-Style(Berghain – ROSALÍA).svg",
         "Vivaldi-Style(Berghain – ROSALÍA)_page_1.svg"
       ],
       "midi_files": [
         "Vivaldi-Style(Berghain – ROSALÍA).midi"
       ],
-      "svg": "tunes/Classical/Vivaldi-Style%28Berghain%20%E2%80%93%20ROSAL%C3%8DA%29_page_1.svg",
+      "svg": "tunes/Classical/Vivaldi-Style%28Berghain%20%E2%80%93%20ROSAL%C3%8DA%29.svg",
       "midi": "tunes/Classical/Vivaldi-Style%28Berghain%20%E2%80%93%20ROSAL%C3%8DA%29.midi"
     },
     {
@@ -3475,7 +3768,9 @@
         "Kreutzer_Etude-No.-2_page_1.svg",
         "Kreutzer_Etude-No.-2.svg",
         "Kreutzer_Etude-No.-2_(A).svg",
+        "Kreutzer_Etude-No.-2_(A)-1.svg",
         "Kreutzer_Etude-No.-2_(A)_page_1.svg",
+        "Kreutzer_Etude-No.-2_(A)-2.svg",
         "Kreutzer_Etude-No.-2_[Practice].svg",
         "Kreutzer_Etude-No.-2_[Practice]_page_1.svg",
         "Kreutzer_Etude-No.-2_[Shifting].svg",
@@ -5373,6 +5668,7 @@
         }
       ],
       "svg_files": [
+        "Bella-Ciao_[v2].svg",
         "bella-ciao.svg",
         "bella-ciao_range.svg",
         "bella-ciao_page_1.svg",
@@ -5387,13 +5683,14 @@
         "bella-ciao_(Gm)_page_1.svg"
       ],
       "midi_files": [
+        "Bella-Ciao_[v2].midi",
         "bella-ciao.midi",
         "bella-ciao_(Am).midi",
         "bella-ciao_(Em).midi",
         "bella-ciao_(Gm).midi"
       ],
-      "svg": "tunes/Folk_Italy/bella-ciao.svg",
-      "midi": "tunes/Folk_Italy/bella-ciao.midi"
+      "svg": "tunes/Folk_Italy/Bella-Ciao_%5Bv2%5D.svg",
+      "midi": "tunes/Folk_Italy/Bella-Ciao_%5Bv2%5D.midi"
     },
     {
       "title": "Tarantella Napoletana",
@@ -8037,14 +8334,18 @@
         "Misty-LMOURMW7US-2.svg",
         "Misty_[Grappelli].svg",
         "Misty_[MuseScore]-1.svg",
-        "Misty_[MuseScore]-2.svg"
+        "Misty_[MuseScore]-2.svg",
+        "Misty_[Piano]-1.svg",
+        "Misty_[Piano]-2.svg",
+        "Misty_[Piano]-3.svg"
       ],
       "midi_files": [
         "Misty-LMOURMW7US.midi",
         "Misty.midi",
         "Misty_[As played by Grappelli].midi",
         "Misty_[Grappelli].midi",
-        "Misty_[MuseScore].midi"
+        "Misty_[MuseScore].midi",
+        "Misty_[Piano].midi"
       ],
       "svg": "tunes/Jazz/Misty_%5BAs%20played%20by%20Grappelli%5D.svg",
       "midi": "tunes/Jazz/Misty-LMOURMW7US.midi"
@@ -8255,7 +8556,8 @@
         }
       ],
       "svg_files": [
-        "Latino-Chords.svg"
+        "Latino-Chords.svg",
+        "Latino-chords.svg"
       ],
       "midi_files": [
         "Latino-Chords.midi",
@@ -9040,12 +9342,13 @@
         }
       ],
       "svg_files": [
+        "Violin-Ringtone.svg",
         "Violin-Ringtone_page_1.svg"
       ],
       "midi_files": [
         "Violin-Ringtone.midi"
       ],
-      "svg": "tunes/Pop/Violin-Ringtone_page_1.svg",
+      "svg": "tunes/Pop/Violin-Ringtone.svg",
       "midi": "tunes/Pop/Violin-Ringtone.midi"
     },
     {
